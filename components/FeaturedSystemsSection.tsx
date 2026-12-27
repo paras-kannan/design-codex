@@ -19,10 +19,10 @@ type FeaturedSystemsSectionProps = {
 };
 
 const logoOverrides: Record<string, string> = {
-  carbon: "/carbon-logo.png",
-  "google-material-design": "/system-logos/materialdesign.svg",
-  patternfly: "/system-logos/redhat.svg",
-  "gitlab-design-system-pajamas": "/system-logos/gitlab.svg",
+  "mozilla-protocol": "/system-logos/mozilla.svg",
+  "pinterest-gestalt": "/system-logos/pinterest.svg",
+  vibe: "/system-logos/monday.svg",
+  "twilio-paste": "/system-logos/twilio.svg",
 };
 
 const ICONS: Resource[] = ["React", "Figma", "Tokens"];
@@ -42,13 +42,15 @@ function SystemCard({ system, hidden }: { system: FeaturedSystem; hidden?: boole
   return (
     <li className={styles.item} aria-hidden={hidden || undefined}>
       <Link className={styles.card} href={`/design-systems/${system.id}`} tabIndex={hidden ? -1 : undefined}>
-        <span className={styles.cardTop}>
-          {logo ? (
-            <Image className={styles.logo} src={logo} alt="" width={40} height={40} />
-          ) : (
-            <span className={`${styles.logo} ${styles.logoFallback}`} aria-hidden="true" />
-          )}
-          <ArrowUpRight className={styles.cardArrow} aria-hidden="true" size={18} strokeWidth={1.8} />
+        <ArrowUpRight className={styles.cardArrow} aria-hidden="true" size={18} strokeWidth={1.8} />
+        <span className={styles.art}>
+          <span className={styles.tile}>
+            {logo ? (
+              <Image className={styles.logo} src={logo} alt="" width={60} height={60} />
+            ) : (
+              <span className={`${styles.logo} ${styles.logoFallback}`} aria-hidden="true" />
+            )}
+          </span>
         </span>
         <span className={styles.identity}>
           <span className={styles.name}>{system.name}</span>
@@ -57,7 +59,7 @@ function SystemCard({ system, hidden }: { system: FeaturedSystem; hidden?: boole
         <span className={styles.resources}>
           {resourceList(system).map((resource) => (
             <span className={styles.resource} key={resource}>
-              {ICONS.includes(resource as Resource) && <ResourceIcon resource={resource as Resource} size={13} />}
+              {ICONS.includes(resource as Resource) && <ResourceIcon resource={resource as Resource} size={11} />}
               {resource}
             </span>
           ))}

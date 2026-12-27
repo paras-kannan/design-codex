@@ -1,13 +1,14 @@
 import { getCatalog } from "@/lib/catalog";
+import { getComponentsCatalog } from "@/lib/components-catalog";
 import { Hero } from "@/components/Hero";
 import { InsideCodexSection } from "@/components/InsideCodexSection";
 import { InsideDesignSystemSection } from "@/components/InsideDesignSystemSection";
 import { FeaturedSystemsSection } from "@/components/FeaturedSystemsSection";
+import { ExploreComponentsSection } from "@/components/ExploreComponentsSection";
 
 const editorialFeaturedIds = [
-  "github-primer", "adobe-spectrum", "shopify-polaris", "carbon", "google-material-design",
-  "atlassian-design-system", "fluent-ui", "aws-cloudscape-design-system", "patternfly",
-  "salesforce-lightning-design-system", "gov-uk-design-system", "gitlab-design-system-pajamas",
+  "fluent-ui", "adobe-spectrum", "shopify-polaris", "mozilla-protocol", "pinterest-gestalt",
+  "vibe", "twilio-paste", "atlassian-design-system", "apple-developer-design-guidelines",
 ];
 
 export default function Home() {
@@ -44,6 +45,11 @@ export default function Home() {
     .map((id) => catalog.find((system) => system.id === id))
     .filter((system) => system !== undefined);
 
+  const components = getComponentsCatalog();
+  const exploreComponents = ["progress-indicator", "alert", "dialog"]
+    .map((slug) => components.find((component) => component.slug === slug))
+    .filter((component) => component !== undefined);
+
   return (
     <main className="paper">
       <Hero systems={featuredSystems} />
@@ -51,6 +57,7 @@ export default function Home() {
         systems={catalog}
       />
       <FeaturedSystemsSection systems={editorialFeaturedSystems} totalCount={catalog.length} />
+      <ExploreComponentsSection components={exploreComponents} />
       <InsideDesignSystemSection />
     </main>
   );

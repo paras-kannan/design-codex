@@ -16,9 +16,9 @@ type InsideCodexSectionProps = {
   systems: CodexFieldSystem[];
 };
 
-type StatFilterId = "all" | "react" | "figma" | "tokens" | "github";
+type StatFilterId = "react" | "figma" | "tokens" | "github";
 
-const statIcons: Record<StatFilterId, Resource> = { all: "All", react: "React", figma: "Figma", tokens: "Tokens", github: "GitHub" };
+const statIcons: Record<StatFilterId, Resource> = { react: "React", figma: "Figma", tokens: "Tokens", github: "GitHub" };
 
 type StatFilter = {
   id: StatFilterId;
@@ -33,12 +33,6 @@ export function InsideCodexSection({ systems }: InsideCodexSectionProps) {
   const tokenCount = systems.filter((system) => system.tokens_url || system.token_format).length;
   const githubCount = systems.filter((system) => system.github_repo).length;
   const statFilters: StatFilter[] = [
-    {
-      id: "all",
-      label: "All systems",
-      count: systems.length,
-      ariaLabel: `Show all ${systems.length} systems`,
-    },
     {
       id: "react",
       label: "React",
@@ -66,17 +60,16 @@ export function InsideCodexSection({ systems }: InsideCodexSectionProps) {
   ];
 
   return (
-    <section className={styles.inside} aria-labelledby="inside-codex-title">
-      <p id="inside-codex-title" className={styles.eyebrow}>
-        Inside Design Codex
-      </p>
+    <section className={styles.inside} aria-label="Codex coverage">
 
-      <div className={styles.statFilters} aria-label="Codex coverage">
+      <div className={styles.statFilters}>
         {statFilters.map((filter) => (
-          <div className={styles.statCard} aria-label={filter.ariaLabel} key={filter.id}>
-            <span className={styles.statIcon}><ResourceIcon resource={statIcons[filter.id]} size={18} /></span>
+          <div className={styles.stat} aria-label={filter.ariaLabel} key={filter.id}>
             <span className={`${styles.statNumber} type-research-stat`}>{filter.count}</span>
-            <span className={styles.statLabel}>{filter.label}</span>
+            <span className={styles.statLabel}>
+              <ResourceIcon resource={statIcons[filter.id]} size={14} />
+              {filter.label}
+            </span>
           </div>
         ))}
       </div>

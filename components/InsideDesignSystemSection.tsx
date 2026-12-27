@@ -1,4 +1,4 @@
-import { Accessibility, ArrowRight, Braces, Component, LayoutTemplate, Palette } from "lucide-react";
+import { ArrowRight, Braces, Palette } from "lucide-react";
 import { SpectrumComponentSpecimen } from "./SpectrumComponentSpecimen";
 import { PrimerFormSpecimen } from "./PrimerFormSpecimen";
 import { MaterialAccessibilitySpecimen } from "./MaterialAccessibilitySpecimen";
@@ -50,18 +50,38 @@ export function InsideDesignSystemSection() {
             </div>
           </div>
         </article>
-        <article className={styles.card}>
-          <header className={styles.cardCopy}><span className={styles.cardIcon}><Component size={18} strokeWidth={1.8} aria-hidden="true" /></span><h3>Components</h3><p>See UI building blocks, anatomy, and states.</p><a className={styles.systemSource} href="https://react-spectrum.adobe.com/react-spectrum/">Adobe React Spectrum <ArrowRight size={13} aria-hidden="true" /></a></header>
-          <SpectrumComponentSpecimen />
-        </article>
-        <article className={styles.card}>
-          <header className={styles.cardCopy}><span className={styles.cardIcon}><LayoutTemplate size={18} strokeWidth={1.8} aria-hidden="true" /></span><h3>Patterns</h3><p>Common solutions to recurring user problems.</p><a className={styles.systemSource} href="https://primer.style/product/ui-patterns/forms/">GitHub Primer / Forms <ArrowRight size={13} aria-hidden="true" /></a></header>
-          <PrimerFormSpecimen />
-        </article>
-        <article className={styles.card}>
-          <header className={styles.cardCopy}><span className={styles.cardIcon}><Accessibility size={18} strokeWidth={1.8} aria-hidden="true" /></span><h3>Accessibility</h3><p>Inclusive experiences that work for everyone.</p><a className={styles.systemSource} href="https://m3.material.io/foundations/overview/principles">Material Design / Accessibility <ArrowRight size={13} aria-hidden="true" /></a></header>
-          <MaterialAccessibilitySpecimen />
-        </article>
+        <div className={styles.trio}>
+          <article className={styles.panel}>
+            <div className={styles.demo}>
+              <SpectrumComponentSpecimen />
+            </div>
+            <div className={styles.panelCopy}>
+              <h3>Components</h3>
+              <p>See UI building blocks, anatomy, and states.</p>
+              <a className={styles.systemSource} href="https://react-spectrum.adobe.com/react-spectrum/">Adobe React Spectrum <ArrowRight size={16} aria-hidden="true" /></a>
+            </div>
+          </article>
+          <article className={styles.panel}>
+            <div className={styles.demo}>
+              <PrimerFormSpecimen />
+            </div>
+            <div className={styles.panelCopy}>
+              <h3>Patterns</h3>
+              <p>Common solutions to recurring user problems.</p>
+              <a className={styles.systemSource} href="https://primer.style/product/ui-patterns/forms/">GitHub Primer / Forms <ArrowRight size={16} aria-hidden="true" /></a>
+            </div>
+          </article>
+          <article className={styles.panel}>
+            <div className={styles.demo}>
+              <MaterialAccessibilitySpecimen />
+            </div>
+            <div className={styles.panelCopy}>
+              <h3>Accessibility</h3>
+              <p>Inclusive experiences that work for everyone.</p>
+              <a className={styles.systemSource} href="https://m3.material.io/foundations/overview/principles">Material Design / Accessibility <ArrowRight size={16} aria-hidden="true" /></a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   );

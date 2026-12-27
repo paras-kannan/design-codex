@@ -13,15 +13,6 @@
   overflow: hidden;
 }
 
-.eyebrow {
-  margin: 0 0 var(--space-4);
-  color: var(--atlas-ink, var(--atlas));
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
 .copy {
   width: min(100%, 680px);
   position: relative;
@@ -29,23 +20,28 @@
   display: grid;
   justify-items: center;
   text-align: center;
+  pointer-events: none; /* the empty sides of this box must not block logo hovers */
 }
 
+.copy > * { pointer-events: auto; }
+
 .copy h1 {
-  max-width: 520px;
+  max-width: 600px;
   margin: 0 0 var(--space-4);
+  text-wrap: balance;
   font-size: 40px;
   font-weight: 650;
   letter-spacing: -0.03em;
   line-height: 46px;
 }
 
-.copy > p:not(.eyebrow) {
-  max-width: 640px;
+.copy > p {
+  max-width: 560px;
   margin: 0 0 var(--space-5);
   color: var(--gray-muted);
   font-size: 20px;
   line-height: 32px;
+  text-wrap: balance;
 }
 
 .actions {
@@ -106,12 +102,7 @@
   background-size: 5% 16.6667%;
   mask-image: radial-gradient(ellipse at 50% 50%, #000 0 52%, transparent 78%);
   transform: translate(-50%, -50%);
-  transition: background-size var(--grid-motion);
 }
-
-/* Hovering any logo doubles the grid density (20x6 -> 40x12). */
-.ecosystem:has(.systemLogo:hover)::before,
-.ecosystem:has(.systemLogo:focus-visible)::before { background-size: 2.5% 8.3333%; }
 
 .ecosystem::after {
   content: "";
@@ -185,18 +176,18 @@
   top: 50%;
   z-index: 3;
   display: grid;
-  grid-template-columns: repeat(40, minmax(0, 1fr));
-  grid-template-rows: repeat(12, minmax(0, 1fr));
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+  grid-template-rows: repeat(6, minmax(0, 1fr));
   gap: 0;
   transform: translate(-50%, -50%);
 }
 
-/* Experiment: hovered cell grows inside the grid (tracks resize) and fills white. */
+/* The hovered cell grows to four cells and fills white; the grid and other logos stay put. */
 .systemLogo {
   --accent: var(--atlas);
   --scale: 1;
-  grid-column: var(--gc) / span 2;
-  grid-row: var(--gr) / span 2;
+  grid-column: var(--gc) / span 1;
+  grid-row: var(--gr) / span 1;
   min-width: 0;
   width: 100%;
   height: 100%;
@@ -205,27 +196,26 @@
   place-items: center;
   align-content: center;
   gap: 10px;
-  overflow: hidden;
   isolation: isolate;
   color: var(--foreground);
-  transition: opacity var(--motion-base) ease;
 }
 
 .systemLogo:hover,
 .systemLogo:focus-visible {
-  grid-column: var(--hc) / span 4;
-  grid-row: var(--hr) / span 4;
+  grid-column: var(--hc) / span 2;
+  grid-row: var(--hr) / span 2;
 }
 
-/* White fill grows from the logo's own cell; the hit area itself never animates (no hover flicker). */
+/* White fill grows out of the logo's own cell; the hit area itself never animates (no hover flicker). */
 .systemLogo::before {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: 0 -1px -1px 0; /* cover the closing grid lines too */
   z-index: -1;
+  transform-origin: var(--origin, 50% 50%);
   border-radius: 2px;
   background: var(--card, #fff);
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--atlas) 22%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--atlas) 34%, transparent);
   opacity: 0;
   pointer-events: none;
 }
@@ -233,24 +223,12 @@
 .systemLogo:focus-visible::before { opacity: 1; animation: cellGrow var(--grid-motion) both; }
 @keyframes cellGrow { from { opacity: 0; transform: scale(.5); } }
 
-/* Other logos shrink to sit in the finer grid. */
-.systemIndex:has(.systemLogo:hover) .systemLogo:not(:hover),
-.systemIndex:has(.systemLogo:focus-visible) .systemLogo:not(:focus-visible) { grid-column: var(--sc) / span 1; grid-row: var(--sr) / span 1; }
-.systemIndex:has(.systemLogo:hover) .systemLogo:not(:hover) img,
-.systemIndex:has(.systemLogo:focus-visible) .systemLogo:not(:focus-visible) img { width: calc(22px * var(--scale)); height: calc(22px * var(--scale)); }
-
-.systemIndex:has(.systemLogo:hover) .systemLogo,
-.systemIndex:has(.systemLogo:focus-visible) .systemLogo {
-  opacity: 0.42;
-}
-
 .systemLogo:hover,
 .systemLogo:focus-visible {
   z-index: 4;
   opacity: 1 !important;
   outline: 0;
 }
-
 
 .systemLogo img {
   position: relative;
@@ -282,7 +260,8 @@
 .systemLogo:nth-child(4n + 4) img { animation-duration: 12s; }
 
 .systemMeta {
-  width: 140px;
+  width: 100%;
+  padding: 0 8px;
   display: none;
   justify-items: center;
   gap: 2px;
@@ -296,7 +275,7 @@
 
 .systemMeta strong {
   color: var(--foreground);
-  font-size: 0.9rem;
+  font-size: 0.82rem;
   font-weight: 700;
   line-height: 1.2;
 }
@@ -310,7 +289,7 @@
   text-transform: capitalize;
 }
 
-.systemMeta strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.systemMeta strong { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
 @media (prefers-reduced-motion: no-preference) {
   .copy,
@@ -334,9 +313,27 @@
     min-height: 58svh;
   }
 
+  /* Smaller heading keeps two lines clear of the logos. */
+  .copy h1 {
+    max-width: 490px;
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .copy > p { max-width: 450px; font-size: 18px; line-height: 29px; }
+
   .ecosystem {
     opacity: 0.74;
   }
+}
+
+/* Tablets: the logo grid narrows, so the text narrows with it. */
+@media (min-width: 701px) and (max-width: 900px) {
+  .copy h1 { max-width: 380px; font-size: 32px; line-height: 38px; }
+  .copy > p { max-width: 350px; font-size: 17px; line-height: 28px; }
+  /* Cells are too small for text here. */
+  .systemLogo:hover .systemMeta,
+  .systemLogo:focus-visible .systemMeta { display: none; }
 }
 
 @media (max-width: 700px) {
@@ -351,7 +348,7 @@
     line-height: 39px;
   }
 
-  .copy > p:not(.eyebrow) {
+  .copy > p {
     font-size: 17px;
     line-height: 28px;
   }

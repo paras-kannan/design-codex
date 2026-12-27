@@ -32,18 +32,21 @@ const systemPresentation: Record<string, { logo: string; accent: string; column:
   "shadcn-ui": { logo: "/system-logos/shadcnui.svg", accent: "#111111", column: "5", row: "4", scale: 0.82 },
 };
 
-// Experiment: positions on a 40x12 fine grid (each idle cell = 2x2 fine cells). On hover the lines
-// double in density, other logos shrink, and the hovered logo spans 4x4 fine cells: centred, or grown
-// inward when it sits on an outer edge. Every logo has empty neighbours, so the block never covers another.
-function fineGridPlacement(column?: string, row?: string): Record<string, number> {
+// Logos sit on a 20x6 grid. On hover a logo's cell grows into a 2x2 block of empty cells: away from
+// the hero copy where possible (inward on the outer edges), so it covers neither text nor another logo.
+function gridPlacement(column?: string, row?: string): Record<string, string | number> {
   const c = Number(column), r = Number(row);
   if (!c || !r) return {};
-  const hoverCol = c === 1 ? 1 : c === 20 ? 37 : 2 * c - 2;
-  const hoverRow = r === 1 ? 1 : r === 6 ? 9 : 2 * r - 2;
-  // While another logo is hovered, this one shrinks into the one fine cell (of its 2x2) facing the hero centre.
-  const smallCol = 2 * c - 1 + (c <= 10 ? 1 : 0);
-  const smallRow = 2 * r - 1 + (r <= 3 ? 1 : 0);
-  return { "--gc": 2 * c - 1, "--gr": 2 * r - 1, "--hc": hoverCol, "--hr": hoverRow, "--sc": smallCol, "--sr": smallRow };
+  const growsLeft = c === 20 || (c > 1 && c <= 10);
+  const growsUp = r > 3;
+  return {
+    "--gc": c,
+    "--gr": r,
+    "--hc": growsLeft ? c - 1 : c,
+    "--hr": growsUp ? r - 1 : r,
+    // Corner shared with the original cell, so the fill grows out of it.
+    "--origin": `${growsLeft ? "100%" : "0%"} ${growsUp ? "100%" : "0%"}`,
+  };
 }
 
 export function Hero({
@@ -80,7 +83,7 @@ export function Hero({
                     href={href}
                     style={{
                       "--accent": presentation?.accent ?? "#1868db",
-                      ...fineGridPlacement(presentation?.column, presentation?.row),
+                      ...gridPlacement(presentation?.column, presentation?.row),
                       "--scale": presentation?.scale ?? 1,
                     } as CSSProperties}
                   >
@@ -95,12 +98,11 @@ export function Hero({
             </div>
           </div>
           <div className={styles.copy}>
-            <p className={styles.eyebrow}>Design systems, decoded</p>
-            <h1>Explore the systems behind great products.</h1>
-            <p>Research 155+ design systems across foundations, components, patterns, guidance, and code.</p>
+            <h1>Explore 155+ design systems behind great products.</h1>
+            <p>Discover how leading products approach foundations, components, patterns and code.</p>
             <div className={styles.actions}>
               <Link className={styles.primaryAction} href="/design-systems">
-                Browse systems
+                Browse design systems
               </Link>
             </div>
           </div>

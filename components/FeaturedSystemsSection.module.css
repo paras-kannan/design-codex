@@ -62,7 +62,7 @@
 
 /* Experiment: endless card marquee, moved by JS (drift + manual swipe). Track holds two copies. */
 .marquee {
-  margin: var(--space-5) calc(var(--gutter) * -1) 0;
+  margin: var(--space-5) calc(var(--gutter) * -1) -18px;
   overflow: hidden;
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
 }
@@ -72,7 +72,7 @@
   --gap: 16px;
   width: max-content;
   margin: 0;
-  padding: 6px var(--gutter);
+  padding: 6px var(--gutter) 24px; /* room for the hover lift and shadow */
   display: flex;
   gap: var(--gap);
   list-style: none;
@@ -83,42 +83,109 @@
 .item { flex: 0 0 var(--card-w); }
 
 .card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   height: 100%;
-  min-height: 196px;
-  padding: 20px;
+  min-height: 320px;
+  padding: 24px 14px 20px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  align-items: center;
+  gap: 12px;
   border: 1px solid var(--edge, var(--border));
   border-radius: var(--radius);
   background: var(--card, #fff);
   color: var(--foreground);
-  transition: border-color var(--motion-fast) ease;
+  text-align: center;
+  transition:
+    transform var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) ease,
+    box-shadow var(--motion-fast) ease;
 }
 
+/* Purple tint on hover, fading to white. */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(160deg, var(--atlas-soft, transparent), var(--card, #fff) 60%);
+  opacity: 0;
+  transition: opacity var(--motion-base) ease;
+}
+
+.card:hover::before,
+.card:focus-visible::before { opacity: 1; }
+
+/* Same lift and shadow as the component cards. */
 .card:hover,
-.card:focus-visible { border-color: var(--atlas); outline: 0; }
-.card:focus-visible { box-shadow: 0 0 0 4px color-mix(in srgb, var(--atlas) 20%, transparent); }
+.card:focus-visible {
+  border-color: var(--edge-hover, color-mix(in srgb, var(--ds-brand) 45%, var(--border)));
+  box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent);
+}
+.card:focus-visible { outline: 2px solid var(--atlas); outline-offset: -3px; }
 
-.cardTop { display: flex; align-items: flex-start; justify-content: space-between; }
+@media (prefers-reduced-motion: no-preference) {
+  .card:hover,
+  .card:focus-visible { transform: translateY(-3px); }
+}
 
-.logo { width: 40px; height: 40px; object-fit: contain; }
-.logoFallback { border-radius: 10px; background: var(--atlas-soft, var(--surface)); }
-
-.cardArrow { color: var(--gray-muted); transition: color var(--motion-fast) ease, transform var(--motion-fast) var(--ease-out); }
+.cardArrow { position: absolute; top: 14px; right: 14px; color: var(--gray-muted); transition: color var(--motion-fast) ease, transform var(--motion-fast) var(--ease-out); }
 .card:hover .cardArrow,
 .card:focus-visible .cardArrow { color: var(--atlas-ink, var(--atlas)); transform: translate(2px, -2px); }
 
-.identity { min-width: 0; display: grid; gap: 2px; }
-.name { font-size: 17px; font-weight: 700; line-height: 24px; text-wrap: balance; }
+/* Faint grid that fades out behind the logo tile. */
+.art {
+  position: relative;
+  width: 100%;
+  height: 152px;
+  display: grid;
+  place-items: center;
+}
+
+.art::before {
+  content: "";
+  position: absolute;
+  inset: -8px 0;
+  background:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: center;
+  opacity: .6;
+  mask-image: radial-gradient(closest-side, #000 35%, transparent);
+}
+
+.tile {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--edge, var(--border));
+  border-radius: 28px;
+  background: linear-gradient(160deg, #fff 55%, #f6f3ee);
+  box-shadow:
+    inset 0 1px 0 #fff,
+    inset 0 -3px 6px rgba(60, 45, 20, .05),
+    0 2px 4px rgba(60, 45, 20, .06),
+    0 18px 28px -14px rgba(60, 45, 20, .3);
+}
+
+.logo { width: 60px; height: 60px; object-fit: contain; }
+.logoFallback { border-radius: 14px; background: var(--atlas-soft, var(--surface)); }
+
+.identity { min-width: 0; width: 100%; display: grid; justify-items: center; gap: 4px; }
+/* Two lines reserved so company names line up across cards. */
+.name { min-height: 48px; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; line-height: 24px; text-wrap: balance; }
 .company { color: var(--gray-muted); font-size: 13px; line-height: 20px; }
 
-.resources { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px; }
-.resource { white-space: nowrap; }
-.resource { min-height: 26px; padding: 3px 9px; display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border); border-radius: 999px; color: var(--ds-text-subtle); font-size: 12px; line-height: 18px; }
+.resources { margin-top: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
+.resource { min-height: 20px; padding: 1px 7px; display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--border); border-radius: 999px; background: var(--card, #fff); color: var(--ds-text-subtle); font-size: 11px; line-height: 16px; white-space: nowrap; }
 
 
 @media (max-width: 700px) {
   .header { flex-direction: column; gap: var(--space-2); }
-  .track { --card-w: 216px; }
+  .track { --card-w: 232px; }
 }

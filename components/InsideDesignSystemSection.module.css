@@ -9,6 +9,15 @@
 .grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
 .card { grid-column: span 2; min-width: 0; padding: 24px; border: 1px solid var(--edge, var(--border)); border-radius: var(--radius); background: var(--card, transparent); }
 .wide { grid-column: span 3; }
+/* One outlined box, three columns: demo on top, divider, then copy. */
+.trio { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 1fr auto; overflow: hidden; border: 1px solid var(--edge, var(--border)); border-radius: 20px; background: var(--card, transparent); }
+.panel { min-width: 0; display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; border-left: 1px solid var(--edge, var(--border)); }
+.panel:first-child { border-left: 0; }
+.demo { min-width: 0; display: grid; align-content: center; padding: 32px; }
+.panelCopy { display: flex; flex-direction: column; align-items: flex-start; padding: 32px; border-top: 1px solid var(--edge, var(--border)); }
+.panelCopy h3 { margin: 0; font-size: 18px; font-weight: 500; line-height: 26px; }
+.panelCopy p { margin: 0 0 20px; color: var(--gray-muted); font-size: 16px; line-height: 24px; }
+.panelCopy .systemSource { margin-top: auto; color: var(--foreground); font-size: 15px; }
 .cardCopy { min-height: 68px; margin-bottom: 24px; }
 .cardCopy h3 { font-size: 20px; font-weight: 500; line-height: 28px; margin: 0 0 4px; }
 .cardCopy p { color: var(--gray-muted); font-size: 14px; line-height: 20px; margin: 0; }
@@ -134,6 +143,12 @@
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .card { grid-column: span 1; }
   .wide { grid-column: span 2; }
+}
+@media (max-width: 900px) {
+  .trio { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .panel { grid-row: auto; grid-template-rows: auto auto; border-left: 0; border-top: 1px solid var(--edge, var(--border)); }
+  .panel:first-child { border-top: 0; }
+  .demo, .panelCopy { padding: 24px; }
 }
 @media (max-width: 600px) {
   .grid { grid-template-columns: minmax(0, 1fr); }
