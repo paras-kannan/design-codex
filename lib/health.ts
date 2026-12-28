@@ -4,6 +4,8 @@ const ACTIVE_THRESHOLD_DAYS = 90;
 const SLOWING_THRESHOLD_DAYS = 365;
 
 export function computeHealthLabel(live: LiveData): HealthLabel {
+  // Checked first: a repo can be archived days after its last commit.
+  if (live.archived) return "Archived";
   if (!live.last_commit_at) {
     return "Unknown";
   }

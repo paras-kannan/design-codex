@@ -2,10 +2,15 @@ import assert from "node:assert/strict";
 import { getCatalog } from "../lib/catalog";
 import { matchesFilters, searchComponents, searchSystems, sortSystems, suggestSystems, type CatalogFilters } from "../lib/catalog-filters";
 import { getComponentsCatalog } from "../lib/components-catalog";
+import { computeHealthLabel } from "../lib/health";
 import { TECHNOLOGY_ICONS } from "../lib/technology-icons";
 import { EDITORIAL_PROFILES } from "../lib/editorial-profiles";
 
 const systems = getCatalog();
+const sample = systems.find((system) => system.id === "carbon")!.live;
+const today = new Date().toISOString();
+assert.equal(computeHealthLabel({ ...sample, archived: true, last_commit_at: today }), "Archived");
+assert.equal(computeHealthLabel({ ...sample, archived: false, last_commit_at: today }), "Active");
 const technologies = new Set(systems.flatMap((system) => system.frameworks));
 const filters: CatalogFilters = { query: "", resources: ["figma"], technology: ["React"], guidance: ["accessibility"], bestFor: ["enterprise"], sort: "recommended" };
 
