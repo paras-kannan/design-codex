@@ -93,7 +93,8 @@ function extractCandidateUrls(html: string, baseUrl: string): string[] {
 
 function slugFromUrl(url: string): string {
   const path = new URL(url).pathname.replace(/\/$/, "");
-  return path.split("/").pop() ?? "";
+  // "TextInput" reads as "text input", and "button-v2" is still Button.
+  return (path.split("/").pop() ?? "").replace(/([a-z0-9])([A-Z])/g, "$1-$2").replace(/-v\d+$/, "");
 }
 
 const COMPONENT_INDEX_PATHS = [
@@ -176,7 +177,7 @@ function classifyFailure(diagnostics: CrawlDiagnostics, matchedZero: boolean, ha
   return "unknown";
 }
 
-async function verifyUrl(url: string): Promise<boolean> {
+async function verifyUrl(url: string, ignore404 = false): Promise<boolean> {
   try {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
@@ -184,7 +185,7 @@ async function verifyUrl(url: string): Promise<boolean> {
     clearTimeout(timeout);
     // A dead page that redirects to the site's homepage still answers 200.
     const landedOnHome = res.redirected && new URL(res.url).pathname.replace(/\/$/, "") === "" && new URL(url).pathname.replace(/\/$/, "") !== "";
-    return res.ok && !landedOnHome;
+    return (res.ok || (ignore404 && res.status === 404)) && !landedOnHome;
   } catch {
     return false;
   }
@@ -245,6 +246,7 @@ function classifyMatch(
 async function matchSystem(
   system: DesignSystem,
   candidateUrls: string[],
+  names: Record<string, string>,
 ): Promise<{ relationships: Relationship[]; matchedComponentIds: Set<string> }> {
   const relationships: Relationship[] = [];
   const matchedComponentIds = new Set<string>();
@@ -255,7 +257,7 @@ async function matchSystem(
 
     const byName = new Map<string, { url: string; relationshipType: RelationshipType }>();
     for (const url of candidateUrls) {
-      const slugWords = tokenize(slugFromUrl(url));
+      const slugWords = tokenize(names[url] ?? slugFromUrl(url));
       const relationshipType = classifyMatch(slugWords, primaryWords, aliasWordLists, component.slug);
       if (!relationshipType) continue;
       // "Choice list" is listed as Radio for Polaris, so its ending must not also make it a List.
@@ -263,7 +265,7 @@ async function matchSystem(
       if (claimed && relationshipType === "specialized") continue;
       const displayName = titleCaseWords(slugWords);
       // Keep the first candidate that actually works, so a dead URL never blocks a live one.
-      if (!byName.has(displayName) && await verifyUrl(url)) byName.set(displayName, { url, relationshipType });
+      if (!byName.has(displayName) && await verifyUrl(url, SITES[system.id]?.ignore404)) byName.set(displayName, { url, relationshipType });
     }
 
     for (const [matchedComponentName, match] of byName) {
@@ -356,9 +358,13 @@ async function main() {
     console.log(`Crawling ${system.id}...`);
     try {
       const rule = SITES[system.id];
-      const { candidates: allCandidates, diagnostics } = await collectCandidateUrls(rule?.docsUrl ?? system.site_url);
+      const { candidates: crawled, diagnostics } = await collectCandidateUrls(rule?.docsUrl ?? system.site_url);
+      const pages = rule?.pages && Object.entries(rule.pages).map(([name, page]) => [new URL(page, rule.docsUrl).toString(), name]);
+      // A plain list has numbers for keys, so only a hand-named map gives names.
+      const names: Record<string, string> = pages && !Array.isArray(rule.pages) ? Object.fromEntries(pages) : {};
+      const allCandidates = pages?.map(([url]) => url) ?? crawled;
       const candidates = allCandidates.filter((url) => isAllowed(url, rule) && !TAB_PAGE.test(new URL(url).pathname) && !VERSIONED_PAGE.test(new URL(url).pathname));
-      const { relationships: found } = await matchSystem(system, candidates);
+      const { relationships: found } = await matchSystem(system, candidates, names);
       // Finding nothing where there used to be links means the crawl or its rule
       // is wrong, not that the system lost every component.
       const kept = previousLinks.get(system.id);

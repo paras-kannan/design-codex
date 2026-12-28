@@ -80,6 +80,14 @@
     "source_url": "https://github.com/RocketCommunicationsInc/astro-components"
   },
   {
+    "name": "Astryx",
+    "site_url": "https://astryx.atmeta.com/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/meta/astryx"
+  },
+  {
     "name": "AT UIKIT",
     "site_url": "https://at-ui.github.io/at-ui/#/en",
     "has_components": true,
@@ -208,6 +216,14 @@
     "source_url": "https://github.com/chakra-ui/chakra-ui"
   },
   {
+    "name": "Cisco Momentum",
+    "site_url": "https://momentum.design/en/",
+    "has_components": true,
+    "has_voice_and_tone": true,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/momentum-design/momentum-design"
+  },
+  {
     "name": "City of Boston Fleet",
     "site_url": "https://patterns.boston.gov/",
     "has_components": true,
@@ -270,6 +286,14 @@
     "has_voice_and_tone": true,
     "has_designers_kit": true,
     "source_url": "https://github.com/detfaellesdesignsystem/dkfds-components"
+  },
+  {
+    "name": "Deque Cauldron",
+    "site_url": "https://cauldron.dequelabs.com/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/dequelabs/cauldron"
   },
   {
     "name": "Duet",
@@ -472,6 +496,14 @@
     "source_url": "https://github.com/City-of-Helsinki/helsinki-design-system"
   },
   {
+    "name": "HeroUI",
+    "site_url": "https://heroui.com/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/heroui-inc/heroui"
+  },
+  {
     "name": "HPE Design System",
     "site_url": "https://design-system.hpe.design/",
     "has_components": true,
@@ -502,6 +534,14 @@
     "has_voice_and_tone": true,
     "has_designers_kit": true,
     "source_url": "https://github.com/ibm/carbon-components"
+  },
+  {
+    "name": "Innovaccer Masala",
+    "site_url": "https://design.innovaccer.com/",
+    "has_components": true,
+    "has_voice_and_tone": true,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/innovaccer/design-system"
   },
   {
     "name": "Intuit Harmony",
@@ -550,6 +590,14 @@
     "has_voice_and_tone": false,
     "has_designers_kit": false,
     "source_url": "https://github.com/GetJobber/atlantis"
+  },
+  {
+    "name": "Juspay Blend",
+    "site_url": "https://blend.juspay.design/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/juspay/blend-design-system"
   },
   {
     "name": "Just Eat Takeaway.com PIE Design System",
@@ -752,6 +800,22 @@
     "source_url": "https://github.com/ITS-HCD/nysds"
   },
   {
+    "name": "Nigerian Design System",
+    "site_url": "https://www.design.gov.ng/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": null
+  },
+  {
+    "name": "ONS Design System",
+    "site_url": "https://service-manual.ons.gov.uk/design-system/",
+    "has_components": true,
+    "has_voice_and_tone": true,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/ONSdigital/design-system"
+  },
+  {
     "name": "Ontario Design System",
     "site_url": "https://designsystem.ontario.ca/",
     "has_components": true,
@@ -862,6 +926,14 @@
     "has_voice_and_tone": false,
     "has_designers_kit": false,
     "source_url": "https://github.com/rambler-digital-solutions/rambler-ui"
+  },
+  {
+    "name": "Red Hat Design System",
+    "site_url": "https://ux.redhat.com/",
+    "has_components": true,
+    "has_voice_and_tone": true,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/RedHat-UX/red-hat-design-system"
   },
   {
     "name": "Reshaped",
@@ -1032,6 +1104,14 @@
     "source_url": "https://github.com/Telefonica/mistica"
   },
   {
+    "name": "The Guardian Source",
+    "site_url": "https://theguardian.design/",
+    "has_components": true,
+    "has_voice_and_tone": true,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/guardian/csnx"
+  },
+  {
     "name": "Thumbprint",
     "site_url": "https://thumbprint.design/",
     "has_components": true,
@@ -1094,6 +1174,14 @@
     "has_voice_and_tone": false,
     "has_designers_kit": false,
     "source_url": null
+  },
+  {
+    "name": "UX4G",
+    "site_url": "https://www.ux4g.gov.in/",
+    "has_components": true,
+    "has_voice_and_tone": true,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/ux4g-negd/web_design_system"
   },
   {
     "name": "Visa Product Design System",
@@ -1222,6 +1310,14 @@
     "has_voice_and_tone": false,
     "has_designers_kit": false,
     "source_url": null
+  },
+  {
+    "name": "Web Awesome",
+    "site_url": "https://webawesome.com/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/shoelace-style/webawesome"
   },
   {
     "name": "Workday Canvas",

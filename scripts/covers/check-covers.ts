@@ -17,6 +17,10 @@ async function main() {
   assert.equal(isRightPage({ ...visa, final: visa.requested, title: "Visa", headings: ["Checkbox"] }), false);
   assert.equal(isRightPage({ requested: "https://x.dev/core/text-input", final: "https://x.dev/core/text-input", title: "TextInput", headings: [], name: "Text input" }), true);
 
+  const aadhaar = { requested: "https://x.gov/components/aadhaar-input", final: "https://x.gov/components/aadhaar-input", name: "Aadhaar input" };
+  assert.equal(isRightPage({ ...aadhaar, title: "Input-Aadhaar | UX4G", headings: [] }), true);
+  assert.equal(isRightPage({ ...aadhaar, title: "Input | UX4G", headings: [] }), false);
+
   const canvas = (width: number, height: number) => sharp({ create: { width, height, channels: 3, background: "#ffffff" } });
   const shape = await sharp({ create: { width: 80, height: 32, channels: 3, background: "#0055ff" } }).png().toBuffer();
   assert.equal(await normalizeCover(await canvas(400, 200).png().toBuffer()), null);
