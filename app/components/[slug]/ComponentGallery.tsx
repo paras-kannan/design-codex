@@ -3,6 +3,7 @@
 import { ArrowUpRight, Check, ChevronDown } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useCloseDetailsOnOutsideClick } from "@/lib/use-close-details-outside";
 import type { Implementation } from "@/lib/component-relationships";
 import { Button } from "@/components/Button";
 import { ComponentSpecimen } from "@/components/ComponentSpecimen";
@@ -56,6 +57,8 @@ export function ComponentGallery({ implementations, specimenType }: { implementa
   const [activeTech, setActiveTech] = useState<string[]>([]);
   const [activeFeatures, setActiveFeatures] = useState<string[]>([]);
   const stickySentinelRef = useRef<HTMLDivElement>(null);
+  const controlsRef = useRef<HTMLDivElement>(null);
+  useCloseDetailsOnOutsideClick(controlsRef);
   const [isControlsStuck, setIsControlsStuck] = useState(false);
 
   useEffect(() => {
@@ -80,7 +83,7 @@ export function ComponentGallery({ implementations, specimenType }: { implementa
     <div>
       <div ref={stickySentinelRef} className={styles.stickySentinel} aria-hidden="true" />
       {(techOptions.length > 0 || featureOptions.length > 0) && (
-        <div className={styles.controls} data-stuck={isControlsStuck}>
+        <div ref={controlsRef} className={styles.controls} data-stuck={isControlsStuck}>
           {techOptions.length > 0 && <PillFilter label="Tech" options={techOptions} selected={activeTech} onChange={setActiveTech} />}
           {featureOptions.length > 0 && <PillFilter label="Resources" options={featureOptions} selected={activeFeatures} onChange={setActiveFeatures} />}
           {activeCount > 0 && (

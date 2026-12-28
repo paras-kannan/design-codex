@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useCloseDetailsOnOutsideClick } from "@/lib/use-close-details-outside";
 import { Check, ChevronDown } from "lucide-react";
 import type { CatalogComponent } from "@/lib/components-catalog";
 import { ComponentCard } from "./ComponentCard";
@@ -74,6 +75,8 @@ export function ComponentsGrid({ components }: { components: CatalogComponent[] 
   const [categories, setCategories] = useState<string[]>([]);
   const [sort, setSort] = useState<SortOption>("popular");
   const stickySentinelRef = useRef<HTMLDivElement>(null);
+  const controlsRef = useRef<HTMLDivElement>(null);
+  useCloseDetailsOnOutsideClick(controlsRef);
   const [isControlsStuck, setIsControlsStuck] = useState(false);
 
   useEffect(() => {
@@ -105,7 +108,7 @@ export function ComponentsGrid({ components }: { components: CatalogComponent[] 
   return (
     <section className={styles.section}>
       <div ref={stickySentinelRef} className={styles.stickySentinel} aria-hidden="true" />
-      <div className={styles.controls} data-stuck={isControlsStuck}>
+      <div ref={controlsRef} className={styles.controls} data-stuck={isControlsStuck}>
         <div className={styles.searchWrap}>
           <SearchInput
             aria-label="Search components"
