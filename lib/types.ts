@@ -21,7 +21,7 @@ export type ProductFit =
   | "data-heavy-products"
   | "multi-brand-products";
 
-export type HealthLabel = "Active" | "Slowing" | "Stale" | "Unknown";
+export type HealthLabel = "Active" | "Slowing" | "Stale" | "Archived" | "Unknown";
 
 // Hand-curated once, edited rarely. See docs/data-schema.md.
 export interface CuratedSystem {
@@ -69,6 +69,7 @@ export interface TopIssue {
 // (e.g. no github_repo) or the fetch failed.
 export interface LiveData {
   stars: number | null;
+  archived: boolean | null; // true = the GitHub repo is read-only
   open_issues: number | null; // open issues only, PRs excluded
   issues_enabled: boolean | null; // false = repo has GitHub Issues turned off
   last_commit_at: string | null; // ISO date
