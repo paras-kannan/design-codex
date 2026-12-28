@@ -1,5 +1,6 @@
-import { ArrowUpRight, Bug, CircleDot, MessageSquare, Sparkles } from "lucide-react";
+import { ArrowUpRight, Bug, CircleCheck, CircleDot, CircleSlash, CloudOff, MessageSquare, Sparkles } from "lucide-react";
 import type { TopIssue } from "@/lib/types";
+import { PanelEmptyState } from "./PanelEmptyState";
 import styles from "./WatchOutList.module.css";
 
 function iconFor(labels: string[]) {
@@ -8,31 +9,50 @@ function iconFor(labels: string[]) {
   return <CircleDot size={15} aria-hidden="true" className={styles.iconDefault} />;
 }
 
-export function WatchOutList({ issues, repoUrl }: { issues: TopIssue[] | null; repoUrl: string }) {
+function emptyStateFor(total: number | null, issuesEnabled: boolean | null) {
+  if (issuesEnabled === false) {
+    return <PanelEmptyState icon={CircleSlash} title="Issues are turned off" reason="This team doesn't use GitHub Issues for this repository, so there is nothing to list. Check the documentation for how to report a problem." />;
+  }
+  if (total === 0) {
+    return <PanelEmptyState icon={CircleCheck} tone="positive" title="No open issues" reason="All clear. Nothing reported on GitHub is waiting for a fix right now." />;
+  }
+  return <PanelEmptyState icon={CloudOff} title="Couldn't load issues" reason="GitHub didn't return issue data for this repository at the last refresh. It may have moved or become private. We check again every day." />;
+}
+
+export function WatchOutList({ issues, total, issuesEnabled, repoUrl }: {
+  issues: TopIssue[] | null;
+  total: number | null;
+  issuesEnabled: boolean | null;
+  repoUrl: string;
+}) {
+  const hasIssues = issues !== null && issues.length > 0;
   return (
     <div className={styles.wrap}>
-      <p className={styles.caption}>Most-discussed open issues</p>
-      {issues === null && <p className={styles.unavailable}>Issue data unavailable.</p>}
-      {issues !== null && issues.length === 0 && (
-        <p className={styles.unavailable}>No actively-discussed open issues right now.</p>
+      <div className={styles.header}>
+        <p className={styles.caption}>Most-discussed open issues</p>
+        {hasIssues && total !== null && (
+          <p className={styles.count}>Showing {issues.length} of {total.toLocaleString("en-US")}</p>
+        )}
+      </div>
+      {!hasIssues ? emptyStateFor(total, issuesEnabled) : (
+        <>
+          <ul className={styles.list}>
+            {issues.map((issue) => (
+              <li key={issue.number}>
+                <a href={issue.html_url} target="_blank" rel="noopener noreferrer">
+                  {iconFor(issue.labels ?? [])}
+                  <span className={styles.title}>{issue.title}</span>
+                  <span className={styles.comments}><MessageSquare size={13} aria-hidden="true" />{issue.comments}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a className={styles.viewAll} href={`${repoUrl}/issues`} target="_blank" rel="noopener noreferrer">
+            {total !== null && total > issues.length ? `View all ${total.toLocaleString("en-US")} open issues on GitHub` : "View open issues on GitHub"}
+            <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
+        </>
       )}
-      {issues !== null && issues.length > 0 && (
-        <ul className={styles.list}>
-          {issues.map((issue) => (
-            <li key={issue.number}>
-              <a href={issue.html_url} target="_blank" rel="noopener noreferrer">
-                {iconFor(issue.labels ?? [])}
-                <span className={styles.title}>{issue.title}</span>
-                <span className={styles.comments}><MessageSquare size={13} aria-hidden="true" />{issue.comments}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      )}
-      <a className={styles.viewAll} href={`${repoUrl}/issues`} target="_blank" rel="noopener noreferrer">
-        View all open issues on GitHub
-        <ArrowUpRight size={14} aria-hidden="true" />
-      </a>
     </div>
   );
 }

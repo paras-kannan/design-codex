@@ -382,7 +382,7 @@ export default async function DesignSystemPage({
                   <MaintenanceTrend commits={system.live.commit_activity} />
                 </div>
                 <div className={styles.maintenancePane}>
-                  <WatchOutList issues={system.live.top_issues} repoUrl={`https://github.com/${system.github_repo}`} />
+                  <WatchOutList issues={system.live.top_issues} total={system.live.open_issues} issuesEnabled={system.live.issues_enabled} repoUrl={`https://github.com/${system.github_repo}`} />
                 </div>
               </div>
             </section>
