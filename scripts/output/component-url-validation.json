@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T12:09:14.313Z",
+  "generatedAt": "2026-12-28T11:44:08.663Z",
   "totals": {
     "systemsTotal": 155,
-    "systemsWithAtLeastOneVerifiedComponentUrl": 67,
-    "systemsWithZeroMatches": 88,
+    "systemsWithAtLeastOneVerifiedComponentUrl": 66,
+    "systemsWithZeroMatches": 89,
     "componentsCanonical": 54,
-    "relationshipsFound": 1544,
-    "relationshipsVerified": 1515
+    "relationshipsFound": 1541,
+    "relationshipsVerified": 1541
   },
   "relationships": [
     {
@@ -356,10 +356,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Button",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Button",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Button",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "checkbox",
@@ -367,10 +367,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Checkbox",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Checkbox",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Checkbox",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "text-field",
@@ -378,10 +378,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Input",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Input",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Input",
       "relationshipType": "alias",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "radio",
@@ -389,10 +389,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Radio",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Radio",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Radio",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "switch",
@@ -400,10 +400,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Switch",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Switch",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Switch",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "combobox",
@@ -411,10 +411,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Combobox",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/ComboBox",
+      "componentUrl": "https://atlas.adeven.com/docs/components/ComboBox",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "slider",
@@ -422,10 +422,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Slider",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Slider",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Slider",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "icon",
@@ -433,21 +433,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Icon",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Icon",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Icon",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
-    },
-    {
-      "canonicalComponentId": "logo",
-      "canonicalComponentName": "Logo",
-      "systemId": "adjust-atlas",
-      "systemName": "Atlas",
-      "matchedComponentName": "Logo",
-      "componentUrl": "https://atlas.adjust.com/logo",
-      "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "tile",
@@ -455,10 +444,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Tile",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Tile",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Tile",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "badge",
@@ -466,10 +455,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Badge",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Badge",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Badge",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "accordion",
@@ -477,10 +466,21 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Accordion",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Accordion",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Accordion",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "page-header",
+      "canonicalComponentName": "Page header",
+      "systemId": "adjust-atlas",
+      "systemName": "Atlas",
+      "matchedComponentName": "Page header",
+      "componentUrl": "https://atlas.adeven.com/docs/patterns/page-header",
+      "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "panel",
@@ -488,10 +488,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Panel",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Panel",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Panel",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "page",
@@ -499,10 +499,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Page",
-      "componentUrl": "https://atlas.adjust.com/docs/patterns/page",
+      "componentUrl": "https://atlas.adeven.com/docs/patterns/page",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "spinner",
@@ -510,10 +510,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Spinner",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Spinner",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Spinner",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "alert",
@@ -521,10 +521,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Banner",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Banner",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Banner",
       "relationshipType": "alias",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "toast",
@@ -532,10 +532,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Toast",
-      "componentUrl": "https://atlas.adjust.com/docs/components/Toast",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Toast",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "empty-state",
@@ -543,10 +543,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Empty state",
-      "componentUrl": "https://atlas.adjust.com/docs/patterns/empty-state",
+      "componentUrl": "https://atlas.adeven.com/docs/patterns/empty-state",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "tabs",
@@ -554,10 +554,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Tabs",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Tabs",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Tabs",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "breadcrumbs",
@@ -565,21 +565,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Breadcrumbs",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Breadcrumbs",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Breadcrumbs",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
-    },
-    {
-      "canonicalComponentId": "menu",
-      "canonicalComponentName": "Menu",
-      "systemId": "adjust-atlas",
-      "systemName": "Atlas",
-      "matchedComponentName": "Menu",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Menu",
-      "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "pagination",
@@ -587,10 +576,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Pagination",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Pagination",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Pagination",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "tooltip",
@@ -598,21 +587,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Tooltip",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Tooltip",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Tooltip",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
-    },
-    {
-      "canonicalComponentId": "dialog",
-      "canonicalComponentName": "Dialog",
-      "systemId": "adjust-atlas",
-      "systemName": "Atlas",
-      "matchedComponentName": "Dialog",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Dialog",
-      "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "dialog",
@@ -620,10 +598,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Modal",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Modal",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Modal",
       "relationshipType": "alias",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "table",
@@ -631,10 +609,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Table",
-      "componentUrl": "https://atlas.adjust.com/docs/patterns/table",
+      "componentUrl": "https://atlas.adeven.com/docs/patterns/table",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "list",
@@ -642,10 +620,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "List",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/List",
+      "componentUrl": "https://atlas.adeven.com/docs/components/List",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "grid",
@@ -653,21 +631,10 @@
       "systemId": "adjust-atlas",
       "systemName": "Atlas",
       "matchedComponentName": "Grid",
-      "componentUrl": "https://atlas.adjust.com/visual-regression/Grid",
+      "componentUrl": "https://atlas.adeven.com/docs/components/Grid",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "adjust-atlas",
-      "systemName": "Atlas",
-      "matchedComponentName": "Contributing design tokens",
-      "componentUrl": "https://atlas.adjust.com/docs/contributing/contributing-design-tokens",
-      "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "button",
@@ -1275,17 +1242,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "form",
-      "canonicalComponentName": "Form",
-      "systemId": "aragon-ui",
-      "systemName": "Aragon UI",
-      "matchedComponentName": "Get assistance form",
-      "componentUrl": "https://www.aragon.org/get-assistance-form",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "button",
       "canonicalComponentName": "Button",
       "systemId": "astro-uxds",
@@ -1643,7 +1599,7 @@
       "systemId": "aws-cloudscape-design-system",
       "systemName": "Cloudscape",
       "matchedComponentName": "In flow user input",
-      "componentUrl": "https://cloudscape.design/gen-ai/patterns/in-flow-user-input/",
+      "componentUrl": "https://cloudscape.design/ai/intervening/in-flow-user-input/",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -1950,6 +1906,17 @@
       "canonicalComponentName": "Dialog",
       "systemId": "aws-cloudscape-design-system",
       "systemName": "Cloudscape",
+      "matchedComponentName": "Dialog",
+      "componentUrl": "https://cloudscape.design/components/dialog/",
+      "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "dialog",
+      "canonicalComponentName": "Dialog",
+      "systemId": "aws-cloudscape-design-system",
+      "systemName": "Cloudscape",
       "matchedComponentName": "Modal",
       "componentUrl": "https://cloudscape.design/components/modal/",
       "relationshipType": "alias",
@@ -1986,6 +1953,17 @@
       "matchedComponentName": "List",
       "componentUrl": "https://cloudscape.design/components/list/",
       "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "list",
+      "canonicalComponentName": "List",
+      "systemId": "aws-cloudscape-design-system",
+      "systemName": "Cloudscape",
+      "matchedComponentName": "Option list",
+      "componentUrl": "https://cloudscape.design/components/option-list/",
+      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -6429,17 +6407,6 @@
       "systemName": "KoliBri",
       "matchedComponentName": "Pagination",
       "componentUrl": "https://public-ui.github.io/docs/components/pagination",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "tooltip",
-      "canonicalComponentName": "Tooltip",
-      "systemId": "kolibri",
-      "systemName": "KoliBri",
-      "matchedComponentName": "Tooltip",
-      "componentUrl": "https://public-ui.github.io/docs/components/tooltip",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -15696,6 +15663,17 @@
       "verificationMethod": "http-200"
     },
     {
+      "canonicalComponentId": "avatar-group",
+      "canonicalComponentName": "Avatar group",
+      "systemId": "lemon-squeezy-wedges",
+      "systemName": "Wedges",
+      "matchedComponentName": "Avatar group",
+      "componentUrl": "https://www.lemonsqueezy.com/wedges/docs/components/avatar-group",
+      "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
       "canonicalComponentId": "badge",
       "canonicalComponentName": "Badge",
       "systemId": "lemon-squeezy-wedges",
@@ -15769,17 +15747,6 @@
       "matchedComponentName": "Tooltip",
       "componentUrl": "https://www.lemonsqueezy.com/wedges/docs/components/tooltip",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "lemon-squeezy-wedges",
-      "systemName": "Wedges",
-      "matchedComponentName": "Build email list",
-      "componentUrl": "https://www.lemonsqueezy.com/blog/build-email-list",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },

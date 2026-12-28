@@ -41,7 +41,7 @@ export function getNameDistribution(componentSlug: string): NameDistributionEntr
 
 export function getMatchedSystems(componentSlug: string): MatchedSystem[] {
   return relationships
-    .filter((relationship) => relationship.canonicalComponentId === componentSlug)
+    .filter((relationship) => relationship.canonicalComponentId === componentSlug && relationship.verified)
     .sort((a, b) => a.systemName.localeCompare(b.systemName));
 }
 
