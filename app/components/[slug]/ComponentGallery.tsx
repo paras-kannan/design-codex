@@ -157,7 +157,7 @@ export function ComponentGallery({ implementations, specimenType, componentName 
                   aria-label={`${item.systemName} ${item.matchedComponentName} docs (opens in a new tab)`}
                 >
                   {item.logo ? (
-                    <Image className={styles.logo} src={item.logo} alt="" width={24} height={24} />
+                    <Image className={styles.logo} src={item.logo} alt="" width={88} height={24} />
                   ) : (
                     <span className={`${styles.logo} ${styles.logoFallback}`} aria-hidden="true">{item.systemName.charAt(0)}</span>
                   )}
