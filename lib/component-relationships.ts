@@ -5,6 +5,7 @@ import coverScreenshotsJson from "@/scripts/output/cover-screenshot-matches.json
 import previewBackgroundsJson from "@/scripts/output/preview-backgrounds.json";
 import capturedCoversJson from "@/scripts/output/covers.json";
 import { getCatalog } from "./catalog";
+import { systemLogo } from "./system-logo";
 
 type RelationshipType = "primary" | "alias" | "specialized";
 
@@ -41,7 +42,7 @@ export function getNameDistribution(componentSlug: string): NameDistributionEntr
 
 export function getMatchedSystems(componentSlug: string): MatchedSystem[] {
   return relationships
-    .filter((relationship) => relationship.canonicalComponentId === componentSlug)
+    .filter((relationship) => relationship.canonicalComponentId === componentSlug && relationship.verified)
     .sort((a, b) => a.systemName.localeCompare(b.systemName));
 }
 
@@ -49,6 +50,7 @@ export type Implementation = MatchedSystem & {
   screenshotPath: string | null;
   sourceBackground: string | null;
   previewBackground: string | null;
+  logo: string | null;
   tech: string[];
   features: string[];
 };
@@ -114,6 +116,7 @@ export function getImplementations(componentSlug: string): Implementation[] {
       screenshotPath,
       sourceBackground,
       previewBackground: sourceBackground ?? (screenshotPath ? (PREVIEW_BACKGROUNDS[screenshotPath] ?? null) : null),
+      logo: system ? systemLogo(system) : null,
       tech: system?.frameworks ?? [],
       features: system ? featureTags(system) : [],
     };

@@ -75,7 +75,18 @@ function extractCandidateUrls(html: string, baseUrl: string): string[] {
   // sitemap.xml <loc> entries
   const locRegex = /<loc>([^<]+)<\/loc>/gi;
   while ((match = locRegex.exec(html))) {
-    hrefs.add(match[1].trim());
+    const loc = match[1].trim();
+    // Sitemaps can outlive a domain move. Try the same path on the current host too.
+    try {
+      const moved = new URL(loc);
+      if (moved.hostname !== new URL(baseUrl).hostname) {
+        moved.host = new URL(baseUrl).host;
+        hrefs.add(moved.toString());
+      }
+    } catch {
+      // ignore unparseable locs
+    }
+    hrefs.add(loc);
   }
   return Array.from(hrefs);
 }
@@ -171,7 +182,9 @@ async function verifyUrl(url: string): Promise<boolean> {
     const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
     const res = await fetch(url, { method: "GET", signal: controller.signal, redirect: "follow" });
     clearTimeout(timeout);
-    return res.ok;
+    // A dead page that redirects to the site's homepage still answers 200.
+    const landedOnHome = res.redirected && new URL(res.url).pathname.replace(/\/$/, "") === "" && new URL(url).pathname.replace(/\/$/, "") !== "";
+    return res.ok && !landedOnHome;
   } catch {
     return false;
   }
@@ -246,11 +259,11 @@ async function matchSystem(
       const relationshipType = classifyMatch(slugWords, primaryWords, aliasWordLists, component.slug);
       if (!relationshipType) continue;
       const displayName = titleCaseWords(slugWords);
-      if (!byName.has(displayName)) byName.set(displayName, { url, relationshipType });
+      // Keep the first candidate that actually works, so a dead URL never blocks a live one.
+      if (!byName.has(displayName) && await verifyUrl(url)) byName.set(displayName, { url, relationshipType });
     }
 
     for (const [matchedComponentName, match] of byName) {
-      const verified = await verifyUrl(match.url);
       relationships.push({
         canonicalComponentId: component.slug,
         canonicalComponentName: component.name,
@@ -259,8 +272,8 @@ async function matchSystem(
         matchedComponentName,
         componentUrl: match.url,
         relationshipType: match.relationshipType,
-        verified,
-        verificationMethod: verified ? "http-200" : "unchecked",
+        verified: true,
+        verificationMethod: "http-200",
       });
       matchedComponentIds.add(component.slug);
     }
@@ -312,6 +325,8 @@ function buildNameDistribution(relationships: Relationship[]) {
 // A tab of a component page, like /button/button-code. Its slug ends in "code"
 // or "api", so it would otherwise match the Code or API component.
 const TAB_PAGE = /\/([^/]+)\/\1-(code|api|a11y|accessibility|changelog|usage|design|examples|props)\/?$/;
+// Docs pinned to an old release, like /docs/components/v26.2.1/Button.
+const VERSIONED_PAGE = /\/v\d+(\.\d+)+\//;
 
 async function main() {
   // --system a,b rebuilds only those systems and keeps every other link as is.
@@ -339,7 +354,7 @@ async function main() {
     try {
       const rule = SITES[system.id];
       const { candidates: allCandidates, diagnostics } = await collectCandidateUrls(rule?.docsUrl ?? system.site_url);
-      const candidates = allCandidates.filter((url) => isAllowed(url, rule) && !TAB_PAGE.test(new URL(url).pathname));
+      const candidates = allCandidates.filter((url) => isAllowed(url, rule) && !TAB_PAGE.test(new URL(url).pathname) && !VERSIONED_PAGE.test(new URL(url).pathname));
       const { relationships: found } = await matchSystem(system, candidates);
       // Finding nothing where there used to be links means the crawl or its rule
       // is wrong, not that the system lost every component.

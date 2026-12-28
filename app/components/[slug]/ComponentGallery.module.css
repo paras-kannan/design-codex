@@ -37,14 +37,20 @@
 .wireframe > div { height: 100%; opacity: .75; }
 .wireframeLabel { position: absolute; left: 12px; bottom: 12px; padding: 3px 9px; border: 1px solid var(--edge, var(--border)); border-radius: 999px; background: var(--card, #fff); color: var(--gray-muted); font-size: .72rem; }
 
-.body { padding: 14px; display: grid; gap: 4px; }
-.nameRow { display: flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; width: fit-content; }
-.nameRow:hover .name { text-decoration: underline; }
-.name { font-size: .92rem; font-weight: 650; color: var(--foreground); }
-.linkIcon { color: var(--gray-muted); flex: 0 0 auto; }
-.systemName { margin: 0; color: var(--gray-muted); font-size: .82rem; }
-.tags { margin-top: 4px; display: grid; gap: 2px; }
-.tagLine { margin: 0; color: var(--gray-muted); font-size: .74rem; }
+.body { padding: 14px; display: grid; gap: 10px; }
+.card { position: relative; }
+.nameRow { display: flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; }
+/* The whole card opens the docs, not just the title row. */
+.nameRow::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.nameRow:focus-visible { outline: none; }
+.card:has(.nameRow:focus-visible) { outline: 2px solid var(--atlas, #6d5cff); outline-offset: 2px; }
+.logo { width: auto; max-width: 88px; height: 24px; flex: 0 0 auto; border-radius: 4px; object-fit: contain; }
+.logoFallback { width: 24px; }
+.logoFallback { display: grid; place-items: center; background: var(--gray-subtle); color: var(--gray-muted); font-size: .75rem; font-weight: 650; }
+.name { min-width: 0; font-size: .95rem; font-weight: 650; color: var(--foreground); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card:hover .name { text-decoration: underline; }
+.docsLink { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; flex: 0 0 auto; color: var(--gray-muted); font-size: .78rem; }
+.card:hover .docsLink { color: var(--atlas-ink, var(--foreground)); }
 
 @media (max-width: 900px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
@@ -52,3 +58,13 @@
 @media (max-width: 560px) {
   .grid { grid-template-columns: 1fr; }
 }
+
+.variantTag { position: absolute; top: 12px; left: 12px; z-index: 1; padding: 3px 9px; border: 1px solid var(--edge, var(--border)); border-radius: 999px; background: var(--card, #fff); color: var(--foreground); font-size: .72rem; font-weight: 550; }
+.chips { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; pointer-events: none; }
+.chip { min-height: 26px; padding: 3px 9px; display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border); border-radius: 999px; color: var(--gray-muted); font-size: 12px; white-space: nowrap; pointer-events: auto; }
+.chip svg, .chip img { width: 14px; height: 14px; }
+.chip i { font-style: normal; font-size: 10px; }
+.more { color: var(--gray-muted); opacity: .8; }
+.featureIcons { min-height: 26px; padding: 3px 8px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 999px; color: var(--gray-muted); pointer-events: auto; }
+.featureIcon { display: inline-flex; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

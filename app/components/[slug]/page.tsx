@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { ArrowLeft } from "lucide-react";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/Button";
-import { ComponentSpecimen } from "@/components/ComponentSpecimen";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getComponentsCatalog } from "@/lib/components-catalog";
 import { getImplementations, getNameDistribution } from "@/lib/component-relationships";
@@ -38,11 +37,12 @@ export default async function ComponentDetailPage({
 
   const names = getNameDistribution(slug);
   const implementations = getImplementations(slug);
-  const systemCountLabel = `${component.systemCount} verified design ${component.systemCount === 1 ? "system" : "systems"}`;
+  // Names other than the component's own, so a page never says "also called Button" on Button.
+  const otherNames = names.filter((entry) => entry.name.toLowerCase() !== component.name.toLowerCase());
   const implementationsHeading =
     implementations.length === 0
       ? "Implementations"
-      : `${component.systemCount} design ${component.systemCount === 1 ? "system" : "systems"} · ${implementations.length} ${implementations.length === 1 ? "implementation" : "implementations"}`;
+      : `${component.name} across ${component.systemCount} design ${component.systemCount === 1 ? "system" : "systems"}`;
 
   return (
     <>
@@ -56,43 +56,36 @@ export default async function ComponentDetailPage({
       </nav>
       <main className={`paper ${styles.main}`}>
         <header className={styles.hero}>
-          <div className={styles.specimen}>
-            <ComponentSpecimen type={component.specimenType} />
-          </div>
-          <div className={styles.heroCopy}>
-            <p className={styles.eyebrow}>{component.category}</p>
-            <h1>{component.name}</h1>
-            <p className={styles.description}>{component.description}</p>
-            <p className={styles.count}>{systemCountLabel}</p>
+          <h1>{component.name}</h1>
+          <p className={styles.description}>{component.description}</p>
+          <div className={styles.meta}>
+            <span>{component.category} component</span>
+            {otherNames.length > 0 && (
+              <>
+                <span aria-hidden="true">·</span>
+                <span>Also called</span>
+                <ul className={styles.nameList} aria-label="Other names">
+                  {otherNames.map((entry) => (
+                    <li key={entry.name} className={styles.nameBadge}>{entry.name}</li>
+                  ))}
+                </ul>
+              </>
+            )}
           </div>
         </header>
 
-        <section className={styles.section} aria-labelledby="names-title">
-          <h2 id="names-title">How systems name this</h2>
-          {names.length === 0 ? (
-            <p className={styles.empty}>No verified name data found yet for this component.</p>
-          ) : (
-            <>
-              <p className={styles.tip}>
-                {names.length === 1
-                  ? "Every verified system uses the same name. Search docs with it."
-                  : "Systems use different names for this. Try each one when searching docs or Figma libraries."}
-              </p>
-              <ul className={styles.nameList}>
-                {names.map((entry) => (
-                  <li key={entry.name} className={styles.nameBadge}>{entry.name}</li>
-                ))}
-              </ul>
-            </>
-          )}
-        </section>
 
         <section className={styles.section} aria-labelledby="systems-title">
           <h2 id="systems-title">{implementationsHeading}</h2>
+          {implementations.length > 0 && (
+            <p className={styles.sectionLead}>
+              Each card is one design system&apos;s {component.name.toLowerCase()}. Open a card to see it in that system&apos;s docs.
+            </p>
+          )}
           {implementations.length === 0 ? (
             <p className={styles.empty}>No verified design systems found yet for this component.</p>
           ) : (
-            <ComponentGallery implementations={implementations} specimenType={component.specimenType} />
+            <ComponentGallery implementations={implementations} specimenType={component.specimenType} componentName={component.name} />
           )}
         </section>
       </main>

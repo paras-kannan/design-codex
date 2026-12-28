@@ -109,7 +109,7 @@ export const SITES: Record<string, SiteRule> = {
     css: "body > sl-dialog { display: none !important; }",
   },
   "u-s-cms-gov-design-system": { demo: ".c-storybook-example__iframe" },
-  kolibri: { demo: ".preview" },
+  kolibri: { demo: ".preview", allowPaths: ["/docs/components/"] },
   duet: { demo: ".component-iframe iframe" },
   "aws-cloudscape-design-system": { demo: "[data-testid='preview']" },
   "zendesk-garden": { demo: "[class*='CodeExample___StyledDiv-']" },
@@ -140,5 +140,10 @@ export const SITES: Record<string, SiteRule> = {
   "semi-design": { demo: ".liveCodeDemoCenter" },
   "untitled-ui": { demo: "iframe", skip: "demos are Figma embeds that answer 403 to automated visits" },
   "astro-uxds": { demo: "main", skip: "component pages now redirect to a sign in page" },
-  "adjust-atlas": { demo: "main", skip: "every link redirects to atlas.adeven.com home" },
+  "adjust-atlas": {
+    demo: "main",
+    skip: "every link redirects to atlas.adeven.com home",
+    docsUrl: "https://atlas.adeven.com/",
+    allowPaths: ["/docs/components/", "/docs/patterns/"],
+  },
 };

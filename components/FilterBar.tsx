@@ -1,5 +1,6 @@
 import { Check, ChevronDown, LayoutGrid, List, Search } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
+import { useCloseDetailsOnOutsideClick } from "@/lib/use-close-details-outside";
 import { Button } from "@/components/Button";
 import { MobileFilters, type MobileFilterGroup } from "@/components/MobileFilters";
 import type { DesignSystem } from "@/lib/types";
@@ -90,15 +91,7 @@ export function FilterBar({ systems, filters, onChange, view, onViewChange, resu
     onChange: (selected) => onChange({ ...filters, [group]: selected }),
   }));
 
-  useEffect(() => {
-    const closeOpenMenus = (event: PointerEvent) => {
-      toolbarRef.current?.querySelectorAll<HTMLDetailsElement>("details[open]").forEach((details) => {
-        if (!details.contains(event.target as Node)) details.removeAttribute("open");
-      });
-    };
-    document.addEventListener("pointerdown", closeOpenMenus);
-    return () => document.removeEventListener("pointerdown", closeOpenMenus);
-  }, []);
+  useCloseDetailsOnOutsideClick(toolbarRef);
 
   return (
     <div ref={toolbarRef} className={styles.toolbar}>

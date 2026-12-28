@@ -7,7 +7,8 @@
     "guidance": ["accessibility", "content", "motion", "responsive-design"],
     "best_for": ["public-services", "content-heavy-products"],
     "license": "Proprietary brand guidelines",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-aalto-university.png"
   },
   "Adobe Spectrum": {
     "company": "Adobe",
@@ -33,7 +34,8 @@
     "guidance": ["content", "forms", "navigation", "responsive-design"],
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "Proprietary",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-adjust-atlas.png"
   },
   "Alaska Airlines": {
     "company": "Alaska Airlines",
@@ -44,7 +46,8 @@
     "best_for": ["consumer-products", "commerce"],
     "license": "Apache-2.0",
     "token_format": "CSS custom properties",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-alaska-airlines.png"
   },
   "Alibaba Ant Design": {
     "company": "Ant Group",
@@ -91,7 +94,8 @@
     "guidance": ["accessibility", "forms", "navigation", "responsive-design"],
     "best_for": ["developer-tools"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-aragon-ui.png"
   },
   "Artsy Palette": {
     "company": "Artsy",
@@ -102,7 +106,8 @@
     "guidance": ["forms", "navigation", "responsive-design"],
     "best_for": ["commerce", "content-heavy-products"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-artsy-palette.png"
   },
   "Astro UXDS": {
     "company": "Rocket Communications",
@@ -115,7 +120,8 @@
     "best_for": ["enterprise", "data-heavy-products", "public-services"],
     "license": "Apache-2.0",
     "token_format": "CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-astro-uxds.png"
   },
   "AT UIKIT": {
     "company": "AT-UI",
@@ -126,7 +132,8 @@
     "guidance": ["forms", "navigation"],
     "best_for": ["developer-tools"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-at-uikit.png"
   },
   "Atlassian Design System": {
     "company": "Atlassian",
@@ -149,7 +156,8 @@
     "guidance": ["accessibility", "content", "forms", "internationalization", "navigation", "responsive-design"],
     "best_for": ["public-services", "content-heavy-products"],
     "license": "Open source",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-aurora-government-of-canada.png"
   },
   "AutoGuru Overdrive": {
     "company": "AutoGuru",
@@ -161,7 +169,8 @@
     "guidance": ["forms", "responsive-design"],
     "best_for": ["commerce", "consumer-products"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-autoguru-overdrive.png"
   },
   "AWS Cloudscape Design System": {
     "company": "Amazon Web Services",
@@ -188,7 +197,8 @@
     "best_for": ["consumer-products", "commerce"],
     "license": "Apache-2.0",
     "token_format": "Backpack tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-backpack-skyscanner.png"
   },
   "BBC GEL (Global Experience Language)": {
     "company": "BBC",
@@ -198,7 +208,8 @@
     "guidance": ["accessibility", "content", "motion", "forms", "navigation", "responsive-design"],
     "best_for": ["content-heavy-products", "public-services"],
     "license": "Open Government Licence",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-bbc-gel-global-experience-language.png"
   },
   "Bento DS": {
     "company": "buildo",
@@ -211,7 +222,8 @@
     "best_for": ["enterprise", "multi-brand-products", "developer-tools"],
     "license": "MIT",
     "token_format": "CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-bento-ds.png"
   },
   "Blueprint": {
     "company": "Palantir",
@@ -224,7 +236,8 @@
     "best_for": ["enterprise", "data-heavy-products", "developer-tools"],
     "license": "Apache-2.0",
     "token_format": "Sass and Less variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-blueprint.png"
   },
   "Bold (Bridge Design System)": {
     "company": "Laboratório Bridge",
@@ -235,7 +248,8 @@
     "guidance": ["accessibility", "forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["public-services", "data-heavy-products"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-bold-bridge-design-system.png"
   },
   "Bolt Design System": {
     "company": "Pegasystems",
@@ -246,7 +260,8 @@
     "best_for": ["enterprise", "content-heavy-products"],
     "license": "MIT",
     "token_format": "CSS custom properties",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-bolt-design-system.png"
   },
   "Braid Design System": {
     "company": "SEEK",
@@ -258,7 +273,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-braid-design-system.png"
   },
   "British Gas Nucleus": {
     "company": "British Gas",
@@ -268,7 +284,8 @@
     "guidance": ["accessibility", "content", "motion", "forms", "navigation", "responsive-design"],
     "best_for": ["consumer-products", "commerce", "content-heavy-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-british-gas-nucleus.png"
   },
   "Buzzvil Design System": {
     "company": "Buzzvil",
@@ -277,7 +294,8 @@
     "guidance": ["content", "forms", "internationalization", "navigation", "responsive-design"],
     "best_for": ["consumer-products", "multi-brand-products"],
     "license": "Proprietary",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-buzzvil-design-system.png"
   },
   "Cedar": {
     "company": "REI Co-op",
@@ -290,7 +308,8 @@
     "best_for": ["commerce", "consumer-products"],
     "license": "MIT",
     "token_format": "CSS custom properties",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-cedar.png"
   },
   "Chakra UI": {
     "company": "Chakra Systems",
@@ -315,7 +334,8 @@
     "guidance": ["accessibility", "content", "forms", "navigation", "responsive-design"],
     "best_for": ["public-services", "content-heavy-products"],
     "license": "Open source",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-city-of-boston-fleet.png"
   },
   "Cloudflare": {
     "company": "Cloudflare",
@@ -325,7 +345,8 @@
     "guidance": ["forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "BSD-3-Clause",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-cloudflare.png"
   },
   "Co-op Experience Library": {
     "company": "Co-op",
@@ -337,7 +358,8 @@
     "best_for": ["commerce", "consumer-products", "content-heavy-products"],
     "license": "MIT",
     "token_format": "CSS custom properties",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-co-op-experience-library.png"
   },
   "Contentful Forma 36": {
     "company": "Contentful",
@@ -351,7 +373,8 @@
     "best_for": ["enterprise", "developer-tools", "content-heavy-products"],
     "license": "MIT",
     "token_format": "Forma 36 tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/contentful.svg"
   },
   "Decathlon Design System - Vitamin": {
     "company": "Decathlon",
@@ -364,7 +387,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "CSS design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-decathlon-design-system-vitamin.png"
   },
   "Decentraland UI": {
     "company": "Decentraland",
@@ -375,7 +399,8 @@
     "guidance": ["forms", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["consumer-products", "developer-tools", "commerce"],
     "license": "Apache-2.0",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-decentraland-ui.png"
   },
   "Dell Design System": {
     "company": "Dell Technologies",
@@ -385,7 +410,8 @@
     "best_for": ["enterprise", "commerce", "multi-brand-products"],
     "license": "Proprietary",
     "token_format": "DDS design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-dell-design-system.png"
   },
   "Denmark Common Design System": {
     "company": "Danish Agency for Digital Government and Danish Business Authority",
@@ -397,7 +423,8 @@
     "best_for": ["public-services", "content-heavy-products", "multi-brand-products"],
     "license": "Open source",
     "token_format": "Sass settings and theme variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-denmark-common-design-system.png"
   },
   "Duet": {
     "company": "LocalTapiola and Turva",
@@ -409,7 +436,8 @@
     "best_for": ["enterprise", "consumer-products", "public-services"],
     "license": "MIT",
     "token_format": "Duet design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-duet.png"
   },
   "Duolingo": {
     "company": "Duolingo",
@@ -418,7 +446,8 @@
     "guidance": ["content", "motion", "internationalization", "responsive-design"],
     "best_for": ["consumer-products", "content-heavy-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-duolingo.png"
   },
   "eBay Evo": {
     "company": "eBay",
@@ -431,7 +460,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "Proprietary",
     "token_format": "Core, semantic, and component tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-ebay-evo.png"
   },
   "Elastic UI Framework": {
     "company": "Elastic",
@@ -443,7 +473,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "Elastic-2.0 OR SSPL-1.0",
     "token_format": "Elastic theme tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-elastic-ui-framework.png"
   },
   "ENGIE Fluid Design System": {
     "company": "ENGIE",
@@ -456,7 +487,8 @@
     "best_for": ["enterprise", "multi-brand-products", "data-heavy-products"],
     "license": "Open source",
     "token_format": "CSS, JSON and TypeScript tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-engie-fluid-design-system.png"
   },
   "Enel": {
     "company": "Enel X",
@@ -465,7 +497,8 @@
     "guidance": ["accessibility", "forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["enterprise", "consumer-products", "data-heavy-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-enel.png"
   },
   "Enigma Boundless": {
     "company": "Enigma",
@@ -476,7 +509,8 @@
     "guidance": ["forms", "navigation", "responsive-design"],
     "best_for": ["enterprise", "developer-tools"],
     "license": "MIT",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-enigma-boundless.png"
   },
   "Esri Calcite": {
     "company": "Esri",
@@ -489,7 +523,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "Apache-2.0",
     "token_format": "Calcite design tokens and CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-esri-calcite.png"
   },
   "Brand Estonia": {
     "company": "Estonia",
@@ -498,7 +533,8 @@
     "guidance": ["accessibility", "content", "internationalization", "navigation", "responsive-design"],
     "best_for": ["public-services", "content-heavy-products", "multi-brand-products"],
     "license": "Government brand guidelines",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-brand-estonia.png"
   },
   "Evergreen": {
     "company": "Segment",
@@ -510,7 +546,8 @@
     "guidance": ["accessibility", "forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "MIT",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-evergreen.png"
   },
   "Firefox Photon Design System": {
     "company": "Mozilla",
@@ -521,7 +558,8 @@
     "guidance": ["accessibility", "content", "motion", "forms", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["consumer-products", "content-heavy-products"],
     "license": "Open source",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-firefox-photon-design-system.png"
   },
   "Flowbite Design System": {
     "company": "Themesberg",
@@ -535,7 +573,8 @@
     "best_for": ["developer-tools", "consumer-products", "commerce"],
     "license": "MIT",
     "token_format": "Tailwind theme variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-flowbite-design-system.png"
   },
   "Fluent UI": {
     "company": "Microsoft",
@@ -563,7 +602,8 @@
     "best_for": ["consumer-products", "content-heavy-products", "commerce"],
     "license": "MIT",
     "token_format": "Sass settings and variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-foundation.png"
   },
   "French Government Design System": {
     "company": "French Government",
@@ -575,7 +615,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "MIT with French State brand restrictions",
     "token_format": "Sass and CSS design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-french-government-design-system.png"
   },
   "FutureLearn Pattern Library": {
     "company": "FutureLearn",
@@ -584,7 +625,8 @@
     "guidance": ["accessibility", "content", "forms", "internationalization", "navigation", "responsive-design"],
     "best_for": ["content-heavy-products", "consumer-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-futurelearn-pattern-library.png"
   },
   "GitHub Primer": {
     "company": "GitHub",
@@ -620,7 +662,8 @@
     "best_for": ["consumer-products", "commerce", "multi-brand-products"],
     "license": "Proprietary",
     "token_format": "Configurable visual atoms",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-goodbarber-design-system.png"
   },
   "Google Material Design": {
     "company": "Google",
@@ -660,7 +703,8 @@
     "best_for": ["consumer-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Yoga system decisions",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-gympass-yoga.png"
   },
   "HashiCorp Helios": {
     "company": "HashiCorp",
@@ -673,7 +717,8 @@
     "best_for": ["developer-tools", "enterprise", "data-heavy-products"],
     "license": "MPL-2.0",
     "token_format": "Helios design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/hashicorp.svg"
   },
   "Heroku Purple3": {
     "company": "Heroku",
@@ -682,7 +727,8 @@
     "guidance": ["forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["developer-tools", "enterprise", "data-heavy-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-heroku-purple3.png"
   },
   "Helsinki Design System": {
     "company": "City of Helsinki",
@@ -693,7 +739,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "Open source",
     "token_format": "Helsinki design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-helsinki-design-system.png"
   },
   "HPE Design System": {
     "company": "Hewlett Packard Enterprise",
@@ -705,7 +752,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "JSON design tokens and JavaScript theme objects",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-hpe-design-system.png"
   },
   "HubSpot Canvas": {
     "company": "HubSpot",
@@ -715,7 +763,8 @@
     "guidance": ["content", "forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["enterprise", "commerce", "content-heavy-products"],
     "license": "Open source",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-hubspot-canvas.png"
   },
   "Hudl Design System": {
     "company": "Hudl",
@@ -725,7 +774,8 @@
     "best_for": ["consumer-products", "data-heavy-products"],
     "license": "Proprietary",
     "token_format": "Sass design variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-hudl-design-system.png"
   },
   "IBM Carbon": {
     "company": "IBM",
@@ -749,7 +799,8 @@
     "best_for": ["enterprise", "commerce", "data-heavy-products", "multi-brand-products"],
     "license": "Proprietary",
     "token_format": "Harmony design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-intuit-harmony.png"
   },
   "Italia Design System": {
     "company": "Designers Italia",
@@ -761,7 +812,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "BSD-3-Clause",
     "token_format": "Sass settings and variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-italia-design-system.png"
   },
   "INPS Sirio": {
     "company": "Italian National Social Security Institute",
@@ -772,7 +824,8 @@
     "best_for": ["public-services", "content-heavy-products", "data-heavy-products"],
     "license": "MIT",
     "token_format": "Sirio Sass design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-inps-sirio.png"
   },
   "JB Design System": {
     "company": "JB Design System",
@@ -784,7 +837,8 @@
     "best_for": ["developer-tools", "multi-brand-products"],
     "license": "Open source",
     "token_format": "CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-jb-design-system.png"
   },
   "JetBrains Ring UI": {
     "company": "JetBrains",
@@ -795,7 +849,8 @@
     "guidance": ["accessibility", "forms", "data-visualization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["developer-tools", "enterprise", "data-heavy-products"],
     "license": "Apache-2.0",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-jetbrains-ring-ui.png"
   },
   "Jobber": {
     "company": "Jobber",
@@ -808,7 +863,8 @@
     "best_for": ["enterprise", "commerce", "data-heavy-products"],
     "license": "MIT",
     "token_format": "Semantic CSS tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-jobber.png"
   },
   "Just Eat Takeaway.com PIE Design System": {
     "company": "Just Eat Takeaway.com",
@@ -821,7 +877,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "CSS design-token variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-just-eat-takeaway-com-pie-design-system.png"
   },
   "Kaizen": {
     "company": "Culture Amp",
@@ -832,7 +889,8 @@
     "best_for": ["enterprise", "data-heavy-products"],
     "license": "MIT",
     "token_format": "Kaizen design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-kaizen.png"
   },
   "KoliBri": {
     "company": "Informationstechnikzentrum Bund",
@@ -844,7 +902,8 @@
     "best_for": ["public-services", "developer-tools", "multi-brand-products"],
     "license": "EUPL-1.2",
     "token_format": "Theme packages and CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-kolibri.png"
   },
   "Kontur": {
     "company": "Kontur",
@@ -856,7 +915,8 @@
     "best_for": ["enterprise", "data-heavy-products"],
     "license": "MIT",
     "token_format": "React theme variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-kontur.png"
   },
   "Korea Design System": {
     "company": "Ministry of the Interior and Safety, South Korea",
@@ -867,7 +927,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "Government open data terms",
     "token_format": "Primitive, semantic, and component JSON tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-korea-design-system.png"
   },
   "Kiwi.com Orbit": {
     "company": "Kiwi.com",
@@ -880,7 +941,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Orbit design tokens and Tailwind preset",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-kiwi-com-orbit.png"
   },
   "Lexicon": {
     "company": "Liferay",
@@ -892,7 +954,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "BSD-3-Clause",
     "token_format": "Sass variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-lexicon.png"
   },
   "Louder Than Ten Manual": {
     "company": "Louder Than Ten",
@@ -901,7 +964,8 @@
     "guidance": ["content", "forms", "navigation", "responsive-design"],
     "best_for": ["content-heavy-products", "public-services"],
     "license": "Public reference",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-louder-than-ten-manual.png"
   },
   "Mail.ru Group Paradigm": {
     "company": "VK",
@@ -910,7 +974,8 @@
     "guidance": ["content", "motion", "forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["consumer-products", "enterprise", "multi-brand-products"],
     "license": "Proprietary",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-mail-ru-group-paradigm.png"
   },
   "Mantine": {
     "company": "Mantine",
@@ -923,7 +988,8 @@
     "best_for": ["developer-tools", "enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "TypeScript theme objects and CSS variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/mantine.svg"
   },
   "Marvel Styleguide": {
     "company": "Marvel",
@@ -932,7 +998,8 @@
     "guidance": ["forms", "navigation", "responsive-design"],
     "best_for": ["developer-tools", "consumer-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-marvel-styleguide.png"
   },
   "Material Minimal": {
     "company": "MDBootstrap",
@@ -944,7 +1011,8 @@
     "best_for": ["consumer-products", "commerce", "multi-brand-products"],
     "license": "MIT core with commercial add-ons",
     "token_format": "Bootstrap Sass variables and utilities",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-material-minimal.png"
   },
   "MaterializeCSS": {
     "company": "Materialize",
@@ -956,7 +1024,8 @@
     "best_for": ["consumer-products", "developer-tools"],
     "license": "MIT",
     "token_format": "Sass variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-materializecss.png"
   },
   "Mesh Design System": {
     "company": "nib Group",
@@ -968,7 +1037,8 @@
     "best_for": ["enterprise", "consumer-products", "multi-brand-products"],
     "license": "Open source packages",
     "token_format": "CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-mesh-design-system.png"
   },
   "Microsoft Fluent": {
     "company": "Microsoft",
@@ -991,7 +1061,8 @@
     "guidance": ["accessibility", "content", "forms", "data-visualization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["data-heavy-products", "enterprise", "developer-tools"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-mixpanel-design-system.png"
   },
   "MongoDB Design System": {
     "company": "MongoDB",
@@ -1003,7 +1074,8 @@
     "best_for": ["developer-tools", "enterprise", "data-heavy-products"],
     "license": "Apache-2.0",
     "token_format": "LeafyGreen design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/mongodb.svg"
   },
   "Monzo Tone of Voice": {
     "company": "Monzo",
@@ -1012,7 +1084,8 @@
     "guidance": ["accessibility", "content", "internationalization"],
     "best_for": ["consumer-products", "content-heavy-products"],
     "license": "Proprietary",
-    "theming": "none"
+    "theming": "none",
+    "logo_path": "/system-logos/monzo.svg"
   },
   "Morningstar Design System": {
     "company": "Morningstar",
@@ -1021,7 +1094,8 @@
     "guidance": ["accessibility", "content", "forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["data-heavy-products", "enterprise", "content-heavy-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-morningstar-design-system.png"
   },
   "Mozilla Protocol": {
     "company": "Mozilla",
@@ -1033,7 +1107,8 @@
     "best_for": ["content-heavy-products", "consumer-products"],
     "license": "MPL-2.0",
     "token_format": "Sass variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/mozilla.svg"
   },
   "NationBuilder Radius": {
     "company": "NationBuilder",
@@ -1042,7 +1117,8 @@
     "guidance": ["accessibility", "forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["enterprise", "public-services", "data-heavy-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-nationbuilder-radius.png"
   },
   "NHS.UK Service Manual": {
     "company": "NHS England",
@@ -1054,7 +1130,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "MIT",
     "token_format": "Sass settings and variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-nhs-uk-service-manual.png"
   },
   "Nordhealth": {
     "company": "Nordhealth",
@@ -1066,7 +1143,8 @@
     "best_for": ["enterprise", "public-services", "data-heavy-products"],
     "license": "Proprietary",
     "token_format": "Nord design tokens and theme packages",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-nordhealth.png"
   },
   "NSW Design System": {
     "company": "NSW Government",
@@ -1078,7 +1156,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "ISC",
     "token_format": "Sass settings and variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-nsw-design-system.png"
   },
   "New York State Design System": {
     "company": "New York State",
@@ -1091,7 +1170,8 @@
     "best_for": ["public-services", "content-heavy-products", "multi-brand-products"],
     "license": "Open source",
     "token_format": "Primitive, semantic, and theme CSS tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-new-york-state-design-system.png"
   },
   "Ontario Design System": {
     "company": "Government of Ontario",
@@ -1104,7 +1184,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "Open Government Licence – Ontario",
     "token_format": "Sass variables and design-token packages",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-ontario-design-system.png"
   },
   "Orange Unified Design System": {
     "company": "Orange",
@@ -1117,7 +1198,8 @@
     "best_for": ["enterprise", "consumer-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "OUDS design tokens and CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-orange-unified-design-system.png"
   },
   "Oracle Redwood": {
     "company": "Oracle",
@@ -1127,7 +1209,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "Proprietary",
     "token_format": "Redwood theme tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-oracle-redwood.png"
   },
   "Privy Persona Design System": {
     "company": "Privy",
@@ -1137,7 +1220,8 @@
     "guidance": ["accessibility", "content", "forms", "navigation", "responsive-design"],
     "best_for": ["commerce", "consumer-products"],
     "license": "Open source",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-privy-persona-design-system.png"
   },
   "Persona Design System": {
     "company": "Persona Identities",
@@ -1146,7 +1230,8 @@
     "guidance": ["accessibility", "content", "forms", "navigation", "responsive-design"],
     "best_for": ["enterprise", "developer-tools", "consumer-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-persona-design-system.png"
   },
   "PatternFly": {
     "company": "Red Hat",
@@ -1173,7 +1258,8 @@
     "best_for": ["content-heavy-products", "enterprise", "data-heavy-products"],
     "license": "Apache-2.0",
     "token_format": "Pharos design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-pharos-jstor-s-design-system.png"
   },
   "Pinterest Gestalt": {
     "company": "Pinterest",
@@ -1185,7 +1271,8 @@
     "best_for": ["consumer-products", "commerce", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "Gestalt design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-pinterest-gestalt.png"
   },
   "Pluralsight Design System": {
     "company": "Pluralsight",
@@ -1196,7 +1283,8 @@
     "best_for": ["content-heavy-products", "consumer-products", "enterprise"],
     "license": "MIT",
     "token_format": "Pluralsight design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-pluralsight-design-system.png"
   },
   "Porsche Design System": {
     "company": "Porsche",
@@ -1210,7 +1298,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "Porsche design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/porsche.svg"
   },
   "Priceline Design System": {
     "company": "Priceline",
@@ -1222,7 +1311,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Theme primitives",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-priceline-design-system.png"
   },
   "Radix": {
     "company": "WorkOS",
@@ -1248,7 +1338,8 @@
     "best_for": ["commerce", "enterprise", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Blade design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-razorpay-blade.png"
   },
   "Ratio": {
     "company": "Rambler",
@@ -1259,7 +1350,8 @@
     "guidance": ["forms", "navigation", "responsive-design"],
     "best_for": ["content-heavy-products", "consumer-products"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-ratio.png"
   },
   "Reshaped": {
     "company": "Reshaped",
@@ -1270,7 +1362,8 @@
     "best_for": ["developer-tools", "enterprise", "multi-brand-products"],
     "license": "Commercial with free tier",
     "token_format": "Semantic CSS design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-reshaped.png"
   },
   "Salesforce Lightning Design System": {
     "company": "Salesforce",
@@ -1295,7 +1388,8 @@
     "guidance": ["accessibility", "forms", "navigation", "responsive-design"],
     "best_for": ["commerce", "consumer-products", "content-heavy-products"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-sage-by-kajabi.png"
   },
   "Samsung Design System": {
     "company": "Samsung Electronics",
@@ -1304,7 +1398,8 @@
     "guidance": ["accessibility", "content", "motion", "data-visualization", "internationalization", "responsive-design"],
     "best_for": ["consumer-products", "multi-brand-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-samsung-design-system.png"
   },
   "SAP Fiori": {
     "company": "SAP",
@@ -1315,7 +1410,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "SAP design guidelines",
     "token_format": "Reference, base, and component tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-sap-fiori.png"
   },
   "SAP OpenUI": {
     "company": "SAP",
@@ -1326,7 +1422,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "Apache-2.0",
     "token_format": "SAP theme parameters",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-sap-openui.png"
   },
   "Scania Digital Design System": {
     "company": "Scania",
@@ -1338,7 +1435,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Tegel design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-scania-digital-design-system.png"
   },
   "Scottish Government Design System": {
     "company": "Scottish Government",
@@ -1350,7 +1448,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "MIT code; Open Government Licence v3.0 content",
     "token_format": "Sass settings and variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-scottish-government-design-system.png"
   },
   "Seeds": {
     "company": "Sprout Social",
@@ -1360,7 +1459,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "Proprietary",
     "token_format": "Seeds design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-seeds.png"
   },
   "Semi Design": {
     "company": "ByteDance",
@@ -1372,7 +1472,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Semi design tokens and CSS variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/bytedance.svg"
   },
   "Semrush Intergalactic Design System": {
     "company": "Semrush",
@@ -1384,7 +1485,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "MIT",
     "token_format": "Intergalactic design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/semrush.svg"
   },
   "Shoelace": {
     "company": "Font Awesome",
@@ -1396,7 +1498,8 @@
     "best_for": ["developer-tools", "multi-brand-products"],
     "license": "MIT",
     "token_format": "CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/fontawesome.svg"
   },
   "Shopify Polaris": {
     "company": "Shopify",
@@ -1433,7 +1536,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Siemens iX design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/siemens.svg"
   },
   "Singapore Government Design System": {
     "company": "Government Technology Agency of Singapore",
@@ -1445,7 +1549,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "MIT",
     "token_format": "SGDS design tokens and utilities",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-singapore-government-design-system.png"
   },
   "Stacks – Stack Overflow": {
     "company": "Stack Overflow",
@@ -1457,7 +1562,8 @@
     "best_for": ["developer-tools", "content-heavy-products", "data-heavy-products"],
     "license": "MIT",
     "token_format": "Less variables and CSS utilities",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-stacks-stack-overflow.png"
   },
   "Strapi Design System": {
     "company": "Strapi",
@@ -1469,7 +1575,8 @@
     "best_for": ["developer-tools", "enterprise", "content-heavy-products"],
     "license": "MIT",
     "token_format": "Strapi theme tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-strapi-design-system.png"
   },
   "SumUp Circuit": {
     "company": "SumUp",
@@ -1484,7 +1591,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "Circuit design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-sumup-circuit.png"
   },
   "Teambition Clarity Design": {
     "company": "Teambition",
@@ -1493,7 +1601,8 @@
     "guidance": ["forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["enterprise", "data-heavy-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-teambition-clarity-design.png"
   },
   "Telefónica Mística": {
     "company": "Telefónica",
@@ -1505,7 +1614,8 @@
     "best_for": ["enterprise", "consumer-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "Semantic Mística design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-telef-nica-m-stica.png"
   },
   "Thumbprint": {
     "company": "Thumbtack",
@@ -1516,7 +1626,8 @@
     "guidance": ["accessibility", "forms", "navigation", "responsive-design"],
     "best_for": ["commerce", "consumer-products"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-thumbprint.png"
   },
   "Twilio Paste": {
     "company": "Twilio",
@@ -1529,7 +1640,8 @@
     "best_for": ["enterprise", "developer-tools", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Paste semantic design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-twilio-paste.png"
   },
   "Uber's Base Web": {
     "company": "Uber",
@@ -1541,7 +1653,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Theme primitives and semantic tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-uber-s-base-web.png"
   },
   "Ubuntu Vanilla framework": {
     "company": "Canonical",
@@ -1553,7 +1666,8 @@
     "best_for": ["enterprise", "developer-tools", "content-heavy-products", "multi-brand-products"],
     "license": "LGPL-3.0",
     "token_format": "Sass settings and theme maps",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-ubuntu-vanilla-framework.png"
   },
   "Uiverse": {
     "company": "Uiverse",
@@ -1563,7 +1677,8 @@
     "guidance": ["motion", "forms", "dark-mode", "responsive-design"],
     "best_for": ["developer-tools", "consumer-products"],
     "license": "MIT",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-uiverse.png"
   },
   "Untitled UI": {
     "company": "Untitled UI",
@@ -1574,7 +1689,8 @@
     "best_for": ["developer-tools", "consumer-products", "multi-brand-products"],
     "license": "Commercial Figma kit; MIT React components",
     "token_format": "Figma variables and CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-untitled-ui.png"
   },
   "U.S. Web Design Standards": {
     "company": "U.S. General Services Administration",
@@ -1586,7 +1702,8 @@
     "best_for": ["public-services", "content-heavy-products", "data-heavy-products"],
     "license": "CC0-1.0 with attributed third-party assets",
     "token_format": "USWDS design tokens and Sass settings",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-u-s-web-design-standards.png"
   },
   "U.S. CMS.gov Design System": {
     "company": "Centers for Medicare & Medicaid Services",
@@ -1598,7 +1715,8 @@
     "best_for": ["public-services", "content-heavy-products", "data-heavy-products"],
     "license": "CC0-1.0",
     "token_format": "CMS theme tokens and Sass variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-u-s-cms-gov-design-system.png"
   },
   "Visa Product Design System": {
     "company": "Visa",
@@ -1608,7 +1726,8 @@
     "best_for": ["enterprise", "commerce", "multi-brand-products"],
     "license": "Proprietary",
     "token_format": "VPDS design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/visa.svg"
   },
   "Vibe": {
     "company": "monday.com",
@@ -1620,7 +1739,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "MIT",
     "token_format": "CSS variables and Sass foundations",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-vibe.png"
   },
   "VMware Clarity Design System": {
     "company": "Broadcom",
@@ -1632,7 +1752,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Clarity design tokens and CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-vmware-clarity-design-system.png"
   },
   "VTEX Styleguide": {
     "company": "VTEX",
@@ -1643,7 +1764,8 @@
     "guidance": ["forms", "data-visualization", "navigation", "responsive-design"],
     "best_for": ["commerce", "enterprise", "data-heavy-products"],
     "license": "Unspecified",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-vtex-styleguide.png"
   },
   "Vue Design System": {
     "company": "Vue Design System contributors",
@@ -1654,7 +1776,8 @@
     "best_for": ["developer-tools", "multi-brand-products"],
     "license": "MIT",
     "token_format": "YAML design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-vue-design-system.png"
   },
   "Ray by WeWork": {
     "company": "WeWork",
@@ -1665,7 +1788,8 @@
     "guidance": ["accessibility", "forms", "internationalization", "navigation", "responsive-design"],
     "best_for": ["consumer-products", "content-heavy-products"],
     "license": "Apache-2.0",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-ray-by-wework.png"
   },
   "Welcome UI": {
     "company": "Welcome to the Jungle",
@@ -1677,7 +1801,8 @@
     "best_for": ["enterprise", "consumer-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Theme object and semantic scales",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/welcometothejungle.svg"
   },
   "Wikimedia Codex": {
     "company": "Wikimedia Foundation",
@@ -1689,7 +1814,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "Open source",
     "token_format": "Codex design tokens and CSS custom properties",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-wikimedia-codex.png"
   },
   "W3C Design System": {
     "company": "World Wide Web Consortium",
@@ -1700,7 +1826,8 @@
     "best_for": ["public-services", "content-heavy-products", "developer-tools"],
     "license": "W3C Software and Document License",
     "token_format": "Sass variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-w3c-design-system.png"
   },
   "Agriculture Design System": {
     "company": "Australian Government Department of Agriculture, Fisheries and Forestry",
@@ -1713,7 +1840,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "MIT",
     "token_format": "Semantic design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-agriculture-design-system.png"
   },
   "Datadog DRUIDS": {
     "company": "Datadog",
@@ -1723,7 +1851,8 @@
     "best_for": ["data-heavy-products", "enterprise", "developer-tools"],
     "license": "Proprietary",
     "token_format": "CSS environment variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-datadog-druids.png"
   },
   "Lemon Squeezy Wedges": {
     "company": "Lemon Squeezy",
@@ -1735,7 +1864,8 @@
     "best_for": ["commerce", "developer-tools", "consumer-products"],
     "license": "MIT",
     "token_format": "Tailwind theme configuration",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/lemonsqueezy.svg"
   },
   "Michelin Motion": {
     "company": "Michelin",
@@ -1745,7 +1875,8 @@
     "best_for": ["enterprise", "consumer-products", "multi-brand-products"],
     "license": "Proprietary documentation",
     "token_format": "Motion design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-michelin-motion.png"
   },
   "NICE Design System": {
     "company": "National Institute for Health and Care Excellence",
@@ -1757,7 +1888,8 @@
     "best_for": ["public-services", "content-heavy-products"],
     "license": "MIT",
     "token_format": "Sass variables and functions",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-nice-design-system.png"
   },
   "WMCA Design System": {
     "company": "West Midlands Combined Authority",
@@ -1768,7 +1900,8 @@
     "guidance": ["accessibility", "content", "forms", "navigation", "responsive-design"],
     "best_for": ["public-services", "content-heavy-products"],
     "license": "MIT",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-wmca-design-system.png"
   },
   "Vercel": {
     "company": "Vercel",
@@ -1778,7 +1911,8 @@
     "best_for": ["developer-tools", "enterprise", "data-heavy-products"],
     "license": "Proprietary documentation; selected assets open source",
     "token_format": "Geist semantic design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/vercel.svg"
   },
   "Workday Canvas": {
     "company": "Workday",
@@ -1790,7 +1924,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "Canvas semantic design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/cover-workday-canvas.png"
   },
   "Yelp Styleguide": {
     "company": "Yelp",
@@ -1799,7 +1934,8 @@
     "guidance": ["accessibility", "content", "forms", "internationalization", "navigation", "responsive-design"],
     "best_for": ["commerce", "consumer-products", "content-heavy-products"],
     "license": "Proprietary",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/cover-yelp-styleguide.png"
   },
   "Zendesk Garden": {
     "company": "Zendesk",
@@ -1811,6 +1947,7 @@
     "best_for": ["enterprise", "content-heavy-products", "data-heavy-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "Garden semantic theme tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/zendesk.svg"
   }
 }

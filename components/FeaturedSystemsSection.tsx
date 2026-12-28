@@ -7,6 +7,7 @@ import { useEffect, useRef } from "react";
 import { ResourceIcon, type Resource } from "./ResourceIcon";
 import type { DesignSystem } from "@/lib/types";
 import styles from "./FeaturedSystemsSection.module.css";
+import { systemLogo } from "@/lib/system-logo";
 
 type FeaturedSystem = Pick<
   DesignSystem,
@@ -16,13 +17,6 @@ type FeaturedSystem = Pick<
 type FeaturedSystemsSectionProps = {
   systems: FeaturedSystem[];
   totalCount: number;
-};
-
-const logoOverrides: Record<string, string> = {
-  carbon: "/carbon-logo.png",
-  "google-material-design": "/system-logos/materialdesign.svg",
-  patternfly: "/system-logos/redhat.svg",
-  "gitlab-design-system-pajamas": "/system-logos/gitlab.svg",
 };
 
 const ICONS: Resource[] = ["React", "Figma", "Tokens"];
@@ -38,7 +32,7 @@ function resourceList(system: FeaturedSystem) {
 const DRIFT_SPEED = 30; // px per second while idle
 
 function SystemCard({ system, hidden }: { system: FeaturedSystem; hidden?: boolean }) {
-  const logo = logoOverrides[system.id] ?? system.logo_path;
+  const logo = systemLogo(system);
   return (
     <li className={styles.item} aria-hidden={hidden || undefined}>
       <Link className={styles.card} href={`/design-systems/${system.id}`} tabIndex={hidden ? -1 : undefined}>
