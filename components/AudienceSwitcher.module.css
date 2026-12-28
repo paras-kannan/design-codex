@@ -1,0 +1,12 @@
+.switcher { width: fit-content; margin-bottom: var(--space-5); padding: 4px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; border: 1px solid var(--border-hover); border-radius: 999px; background: var(--gray-subtle); }
+.switcher button { min-height: 44px; padding: 0 var(--space-5); display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); border: 0; border-radius: 999px; background: transparent; color: var(--foreground); cursor: pointer; font: inherit; font-size: .95rem; font-weight: 500; transition: background var(--motion-fast) ease, color var(--motion-fast) ease; }
+.switcher button:hover { color: var(--atlas-ink, var(--atlas)); }
+.switcher button:focus-visible { outline: 2px solid var(--atlas); outline-offset: 2px; }
+.switcher button[aria-pressed="true"] { background: var(--card, var(--background)); color: var(--atlas-ink, var(--atlas)); box-shadow: 0 1px 3px rgb(0 0 0 / .14); }
+@media (max-width: 640px) {
+  .switcher { width: 100%; }
+  .switcher button { padding: 0 var(--space-2); white-space: nowrap; }
+}
+@media (max-width: 370px) {
+  .switcher button { padding: 0 4px; gap: 6px; font-size: .84rem; }
+}

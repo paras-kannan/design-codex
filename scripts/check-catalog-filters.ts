@@ -129,7 +129,7 @@ assert.equal(systems.find((system) => system.id === "lemon-squeezy-wedges")?.nam
 assert.equal(systems.find((system) => system.id === "michelin-motion")?.name, "Motion");
 assert.equal(systems.find((system) => system.id === "nice-design-system")?.npm_package, "@nice-digital/design-system");
 assert.deepEqual(systems.find((system) => system.id === "aalto-university")?.frameworks, ["React", "HTML", "CSS"]);
-assert.equal(systems.find((system) => system.id === "adjust-atlas")?.github_repo, "adjust/atlas");
+assert.equal(systems.find((system) => system.id === "adjust-atlas")?.github_repo, null);
 assert.equal(systems.find((system) => system.id === "bbc-gel-global-experience-language")?.site_url, "https://bbc.github.io/gel/");
 assert.equal(systems.find((system) => system.id === "british-gas-nucleus")?.github_repo, "centrica-engineering/nucleus-docs");
 assert.ok(["carbon", "patternfly", "google-material-design", "twilio-paste", "contentful-forma-36"].every((id) => systems.find((system) => system.id === id)?.figma_url));

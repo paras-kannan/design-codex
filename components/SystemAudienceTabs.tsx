@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { AudienceSwitcher, type Audience } from "./AudienceSwitcher";
 import { CodeSnippet } from "./CodeSnippet";
 import type { EditorialProfile } from "@/lib/editorial-profiles";
 import styles from "./CarbonAudienceTabs.module.css";
@@ -18,7 +19,7 @@ export function SystemAudienceTabs({ systemName, audience, metrics }: {
   audience: EditorialProfile["audience"];
   metrics: Metrics;
 }) {
-  const [active, setActive] = useState<"design" | "developer">("design");
+  const [active, setActive] = useState<Audience>("design");
   const panel = audience[active];
 
   return (
@@ -26,11 +27,8 @@ export function SystemAudienceTabs({ systemName, audience, metrics }: {
       <p className={styles.eyebrow}>Use {systemName}</p>
       <div className={styles.heading}>
         <h2 id="audience-title">Choose your perspective</h2>
-        <div className={styles.tabs} aria-label="Audience">
-          <button aria-pressed={active === "design"} onClick={() => setActive("design")}>Design</button>
-          <button aria-pressed={active === "developer"} onClick={() => setActive("developer")}>Developer</button>
-        </div>
       </div>
+      <AudienceSwitcher value={active} onChange={setActive} />
       <div className={styles.panel}>
         <div><h3>{panel.title}</h3><p>{panel.description}</p></div>
         {active === "developer" && (

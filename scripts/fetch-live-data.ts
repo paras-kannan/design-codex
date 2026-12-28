@@ -1,7 +1,7 @@
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { getCatalog } from "../lib/catalog";
-import type { CommitWeek, CuratedSystem, LiveData, LiveDataMap, TopIssue } from "../lib/types";
+import type { CommitWeek, CuratedSystem, LiveData, LiveDataMap } from "../lib/types";
 
 const LIVE_PATH = path.join(process.cwd(), "data", "live.json");
 
@@ -14,6 +14,7 @@ const GITHUB_HEADERS: Record<string, string> = {
 const EMPTY_LIVE: LiveData = {
   stars: null,
   open_issues: null,
+  issues_enabled: null,
   last_commit_at: null,
   contributors_count: null,
   latest_release_tag: null,
@@ -44,36 +45,57 @@ async function fetchCommitActivity(repo: string): Promise<CommitWeek[] | null> {
    .map((week) => ({ week: new Date(week.week * 1000).toISOString().slice(0, 10), commits: week.total, days: week.days }));
 }
 
-async function fetchTopIssues(repo: string): Promise<TopIssue[] | null> {
-  const res = await fetch(
-    `https://api.github.com/repos/${repo}/issues?state=open&sort=comments&direction=desc&per_page=10`,
-    { headers: GITHUB_HEADERS },
-  );
-  if (!res.ok) return null;
+const ISSUES_QUERY = `query($owner: String!, $name: String!) {
+  repository(owner: $owner, name: $name) {
+    hasIssuesEnabled
+    issues(states: OPEN, first: 3, orderBy: { field: COMMENTS, direction: DESC }) {
+      totalCount
+      nodes { number title url comments { totalCount } labels(first: 10) { nodes { name } } }
+    }
+  }
+}`;
 
-  const items: Array<{
-    number: number;
-    title: string;
-    comments: number;
-    html_url: string;
-    pull_request?: unknown;
-    labels: Array<{ name: string } | string>;
-  }> = await res.json();
+type IssuesRepository = {
+  hasIssuesEnabled: boolean;
+  issues: {
+    totalCount: number;
+    nodes: Array<{
+      number: number;
+      title: string;
+      url: string;
+      comments: { totalCount: number };
+      labels: { nodes: Array<{ name: string }> } | null;
+    }>;
+  };
+};
 
-  if (!Array.isArray(items)) return null;
+// GraphQL, because REST counts pull requests as issues. Needs GITHUB_TOKEN; without one these fields stay null.
+async function fetchIssues(repo: string): Promise<Pick<LiveData, "open_issues" | "issues_enabled" | "top_issues">> {
+  const [owner, name] = repo.split("/");
+  const res = await fetch("https://api.github.com/graphql", {
+    method: "POST",
+    headers: { ...GITHUB_HEADERS, "Content-Type": "application/json" },
+    body: JSON.stringify({ query: ISSUES_QUERY, variables: { owner, name } }),
+  });
+  const body: { data?: { repository: IssuesRepository | null } } | null = res.ok ? await res.json() : null;
+  const repository = body?.data?.repository;
+  if (!repository) {
+    console.warn(`[${repo}] issue fetch failed: ${res.status}`);
+    return { open_issues: null, issues_enabled: null, top_issues: null };
+  }
+  if (!repository.hasIssuesEnabled) return { open_issues: null, issues_enabled: false, top_issues: null };
 
-  return items
-    .filter((item) => !("pull_request" in item))
-    .slice(0, 3)
-    .map((item) => ({
-      number: item.number,
-      title: item.title,
-      comments: item.comments,
-      html_url: item.html_url,
-      labels: Array.isArray(item.labels)
-        ? item.labels.map((label) => (typeof label === "string" ? label : label.name))
-        : [],
-    }));
+  return {
+    open_issues: repository.issues.totalCount,
+    issues_enabled: true,
+    top_issues: repository.issues.nodes.map((issue) => ({
+      number: issue.number,
+      title: issue.title,
+      comments: issue.comments.totalCount,
+      html_url: issue.url,
+      labels: issue.labels?.nodes.map((label) => label.name) ?? [],
+    })),
+  };
 }
 
 async function fetchGithubData(repo: string): Promise<Partial<LiveData>> {
@@ -113,20 +135,19 @@ async function fetchGithubData(repo: string): Promise<Partial<LiveData>> {
     latest_release_at = releaseData.published_at ?? null;
   }
 
-  const [commit_activity, top_issues] = await Promise.all([
+  const [commit_activity, issues] = await Promise.all([
     fetchCommitActivity(repo),
-    fetchTopIssues(repo),
+    fetchIssues(repo),
   ]);
 
   return {
     stars: repoData.stargazers_count ?? null,
-    open_issues: repoData.open_issues_count ?? null,
     last_commit_at: repoData.pushed_at ?? null,
     contributors_count,
     latest_release_tag,
     latest_release_at,
     commit_activity,
-    top_issues,
+    ...issues,
   };
 }
 
@@ -179,10 +200,15 @@ async function fetchOne(system: CuratedSystem): Promise<LiveData> {
 async function main() {
   const systems: CuratedSystem[] = getCatalog();
 
+  const previous: LiveDataMap = JSON.parse(await readFile(LIVE_PATH, "utf8"));
+
   const live: LiveDataMap = {};
   for (const system of systems) {
     console.log(`Fetching ${system.id}...`);
-    live[system.id] = await fetchOne(system);
+    const fresh = await fetchOne(system);
+    // GitHub answers 202 while it computes commit stats. Keep the last known history instead of blanking it.
+    if (fresh.stars !== null) fresh.commit_activity ??= previous[system.id]?.commit_activity ?? null;
+    live[system.id] = fresh;
     // Stay well under GitHub's unauthenticated/authenticated rate limits.
     await new Promise((resolve) => setTimeout(resolve, 500));
   }
