@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, useState, type SyntheticEvent } from "react";
 import { createPortal } from "react-dom";
+import { CloudOff, GitCommitHorizontal } from "lucide-react";
 import type { CommitWeek } from "@/lib/types";
+import { PanelEmptyState } from "./PanelEmptyState";
 import styles from "./MaintenanceTrend.module.css";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -55,17 +57,19 @@ export function MaintenanceTrend({ commits: rawCommits }: { commits: CommitWeek[
   }, [tip]);
 
   const commits = rawCommits?.filter((week) => typeof week.week === "string") ?? null;
-  if (!commits || commits.length === 0) {
+  const totalCommits = commits?.reduce((sum, week) => sum + week.commits, 0) ?? 0;
+  if (!commits || commits.length === 0 || totalCommits === 0) {
     return (
       <div className={styles.wrap}>
         <p className={styles.caption}>Commit activity, last 12 months</p>
-        <p className={styles.unavailable}>Commit history unavailable.</p>
+        {commits && commits.length > 0
+          ? <PanelEmptyState icon={GitCommitHorizontal} title="No commits in the last 12 months" reason="The main branch hasn't changed in a year. The project may be finished, paused, or moved somewhere else, so check before you adopt it." />
+          : <PanelEmptyState icon={CloudOff} title="Couldn't load commit history" reason="GitHub didn't return commit data for this repository at the last refresh. It may have moved, become private, or still be processing. We check again every day." />}
       </div>
     );
   }
 
   const max = Math.max(...commits.flatMap((week) => week.days ?? []), 1);
-  const totalCommits = commits.reduce((sum, week) => sum + week.commits, 0);
 
   // Label the first week of each month. A partial leading month would collide with the next label.
   const labels = new Map<number, string>();
@@ -115,7 +119,7 @@ export function MaintenanceTrend({ commits: rawCommits }: { commits: CommitWeek[
       {/* Portal to body: the section's reveal animation transform would otherwise anchor position: fixed to it. */}
       {tip && createPortal(<span role="tooltip" className={styles.tooltip} style={{ left: tip.x, top: tip.y }}>{tip.text}</span>, document.body)}
       <div className={styles.footer}>
-        <p className={styles.total}>{totalCommits} commits in the last year</p>
+        <p className={styles.total}>{totalCommits.toLocaleString("en-US")} {totalCommits === 1 ? "commit" : "commits"} in the last year</p>
         <div className={styles.legend}>
           <span>less</span>
           {[0, 1, 2, 3, 4].map((level) => (

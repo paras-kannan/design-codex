@@ -69,7 +69,8 @@ export interface TopIssue {
 // (e.g. no github_repo) or the fetch failed.
 export interface LiveData {
   stars: number | null;
-  open_issues: number | null;
+  open_issues: number | null; // open issues only, PRs excluded
+  issues_enabled: boolean | null; // false = repo has GitHub Issues turned off
   last_commit_at: string | null; // ISO date
   contributors_count: number | null;
   latest_release_tag: string | null;

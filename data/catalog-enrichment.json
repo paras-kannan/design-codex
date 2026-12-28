@@ -27,7 +27,7 @@
   "Adjust Atlas": {
     "company": "Adjust",
     "description": "Adjust’s shared foundations, components, patterns, and resources for its growing product suite.",
-    "github_repo": "adjust/atlas",
+    "github_repo": null,
     "figma_url": "https://www.figma.com/file/O2xgcUkcriB0pErUGnA795/Atlas-Core?type=design",
     "tokens_url": "https://atlas.adeven.com/docs/design-tokens/introduction",
     "frameworks": ["React", "Sass", "JavaScript"],
@@ -112,7 +112,7 @@
   "Astro UXDS": {
     "company": "Rocket Communications",
     "description": "A space-focused UX system with accessible patterns, design tokens, Figma resources, and Stencil web components.",
-    "github_repo": "RocketCommunicationsInc/astro-components",
+    "github_repo": "RocketCommunicationsInc/astro",
     "npm_package": "@astrouxds/astro-web-components",
     "frameworks": ["Web Components"],
     "tokens_url": "https://www.astrouxds.com/design-tokens/",
@@ -254,7 +254,7 @@
   "Bolt Design System": {
     "company": "Pegasystems",
     "description": "A shared visual foundation with separate React and Twig implementations for applications and content-driven Drupal sites.",
-    "github_repo": "boltdesignsystem/bolt",
+    "github_repo": null,
     "frameworks": ["React", "Twig", "Web Components"],
     "guidance": ["accessibility", "content", "forms", "navigation", "responsive-design"],
     "best_for": ["enterprise", "content-heavy-products"],
@@ -351,7 +351,7 @@
   "Co-op Experience Library": {
     "company": "Co-op",
     "description": "A broad reference covering accessible content, design foundations, components, patterns, and ways of working at Co-op.",
-    "github_repo": "coopdigital/experience-library",
+    "github_repo": null,
     "npm_package": "@coopdigital/foundations",
     "frameworks": ["HTML", "CSS"],
     "guidance": ["accessibility", "content", "motion", "forms", "navigation", "responsive-design"],
@@ -855,7 +855,7 @@
   "Jobber": {
     "company": "Jobber",
     "description": "Jobber’s Atlantis system combines accessible React components, semantic tokens, content standards, and responsive patterns for service-business software.",
-    "github_repo": "GetJobber/atlantis",
+    "github_repo": null,
     "npm_package": "@jobber/components",
     "frameworks": ["React", "React Native"],
     "tokens_url": "https://atlantis.getjobber.com/design/colors",
@@ -1190,7 +1190,7 @@
   "Orange Unified Design System": {
     "company": "Orange",
     "description": "Orange’s cross-platform system of brand themes, accessible components, tokens, and implementation guidance for web and native products.",
-    "github_repo": "Orange-OpenSource/ouds-web",
+    "github_repo": "Orange-OpenSource/Orange-Boosted-Bootstrap",
     "npm_package": "@ouds/web-orange",
     "frameworks": ["HTML", "Sass", "CSS", "JavaScript", "Android", "iOS", "Flutter"],
     "tokens_url": "https://unified-design-system.orange.com/",

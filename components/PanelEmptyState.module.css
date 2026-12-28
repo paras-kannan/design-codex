@@ -1,0 +1,5 @@
+.empty { min-height: 150px; padding: var(--space-4) 0; display: grid; place-content: center; justify-items: center; text-align: center; }
+.empty > svg { margin-bottom: var(--space-3); color: var(--gray-muted); }
+.empty[data-tone="positive"] > svg { color: #079455; }
+.title { margin: 0; color: var(--foreground); font-size: .95rem; font-weight: 600; }
+.reason { max-width: 390px; margin: .4rem 0 0; color: var(--gray-muted); font-size: .84rem; line-height: 1.5; }
