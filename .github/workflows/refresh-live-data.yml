@@ -5,6 +5,10 @@ on:
     - cron: "0 6 * * *" # daily at 06:00 UTC
   workflow_dispatch: {}
 
+# A second run waits for the first, so two runs never push at the same time.
+concurrency:
+  group: refresh-live-data
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -12,13 +16,14 @@ jobs:
       contents: read
     steps:
       # Deploy key is on the protect-main bypass list, so this job can push to main.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
+          ref: main # a run that waited must start from the newest main
           ssh-key: ${{ secrets.DEPLOY_KEY }}
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
 
       - run: npm ci
 
