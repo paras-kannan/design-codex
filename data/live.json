@@ -9,7 +9,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:06.647Z",
+    "fetched_at": "2026-12-28T15:05:23.842Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -23,7 +23,7 @@
     "latest_release_at": "2026-12-02T17:20:59Z",
     "npm_weekly_downloads": 1798394,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:07.149Z",
+    "fetched_at": "2026-12-28T15:05:24.343Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -745,7 +745,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:09.636Z",
+    "fetched_at": "2026-12-28T15:05:26.164Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -759,7 +759,7 @@
     "latest_release_at": "2026-10-08T19:13:02Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:10.397Z",
+    "fetched_at": "2026-12-28T15:05:26.665Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -1465,7 +1465,7 @@
     ]
   },
   "alibaba-ant-design": {
-    "stars": 100819,
+    "stars": 100818,
     "open_issues": 962,
     "issues_enabled": true,
     "last_commit_at": "2026-12-28T13:44:33Z",
@@ -1474,7 +1474,7 @@
     "latest_release_at": "2026-12-24T13:52:17Z",
     "npm_weekly_downloads": 5342185,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:12.310Z",
+    "fetched_at": "2026-12-28T15:05:28.124Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -2197,7 +2197,7 @@
     "latest_release_at": "2026-12-04T14:57:39Z",
     "npm_weekly_downloads": 558765,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:14.491Z",
+    "fetched_at": "2026-12-28T15:05:29.876Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -2864,10 +2864,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -2921,7 +2921,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:16.620Z",
+    "fetched_at": "2026-12-28T15:05:31.799Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -2935,7 +2935,7 @@
     "latest_release_at": "2021-08-17T14:24:08Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:17.120Z",
+    "fetched_at": "2026-12-28T15:05:32.299Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -3654,7 +3654,7 @@
     "latest_release_at": "2026-10-10T02:36:02Z",
     "npm_weekly_downloads": 23530,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:18.983Z",
+    "fetched_at": "2026-12-28T15:05:33.870Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -4358,16 +4358,16 @@
     ]
   },
   "astro-uxds": {
-    "stars": null,
+    "stars": 159,
     "open_issues": 2,
     "issues_enabled": true,
-    "last_commit_at": null,
-    "contributors_count": null,
-    "latest_release_tag": null,
-    "latest_release_at": null,
+    "last_commit_at": "2026-10-29T13:47:24Z",
+    "contributors_count": 35,
+    "latest_release_tag": "v8.0.1",
+    "latest_release_at": "2026-10-29T13:48:04Z",
     "npm_weekly_downloads": 6923,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:21.070Z",
+    "fetched_at": "2026-12-28T15:05:35.929Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -4396,7 +4396,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 662,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:21.956Z",
+    "fetched_at": "2026-12-28T15:05:37.882Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -5111,7 +5111,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 393815,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:24.034Z",
+    "fetched_at": "2026-12-28T15:05:39.991Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -5125,7 +5125,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:24.785Z",
+    "fetched_at": "2026-12-28T15:05:40.808Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -5849,7 +5849,7 @@
     "latest_release_at": "2026-12-26T10:38:22Z",
     "npm_weekly_downloads": 17809,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:27.399Z",
+    "fetched_at": "2026-12-28T15:05:43.031Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -6554,13 +6554,13 @@
     "stars": 2715,
     "open_issues": 51,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-28T13:55:32Z",
+    "last_commit_at": "2026-12-28T14:34:22Z",
     "contributors_count": 96,
     "latest_release_tag": "3.0.1442",
     "latest_release_at": "2026-12-23T06:17:34Z",
     "npm_weekly_downloads": 249097,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:29.552Z",
+    "fetched_at": "2026-12-28T15:05:45.119Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -7279,7 +7279,7 @@
     "latest_release_at": "2026-08-04T08:08:02Z",
     "npm_weekly_downloads": 2207,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:31.588Z",
+    "fetched_at": "2026-12-28T15:05:47.354Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -7970,7 +7970,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:33.781Z",
+    "fetched_at": "2026-12-28T15:05:49.522Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -8691,7 +8691,7 @@
     "latest_release_at": "2026-07-29T10:15:37Z",
     "npm_weekly_downloads": 278,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:35.655Z",
+    "fetched_at": "2026-12-28T15:05:51.036Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -9400,7 +9400,7 @@
     ]
   },
   "blueprint": {
-    "stars": 22323,
+    "stars": 22324,
     "open_issues": 799,
     "issues_enabled": true,
     "last_commit_at": "2026-12-24T12:13:45Z",
@@ -9409,7 +9409,7 @@
     "latest_release_at": "2026-12-17T15:23:37Z",
     "npm_weekly_downloads": 392844,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:37.701Z",
+    "fetched_at": "2026-12-28T15:05:52.989Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -10137,7 +10137,7 @@
     "latest_release_at": "2026-11-17T17:38:58Z",
     "npm_weekly_downloads": 414,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:39.799Z",
+    "fetched_at": "2026-12-28T15:05:54.681Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -10854,7 +10854,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:42.046Z",
+    "fetched_at": "2026-12-28T15:05:56.531Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -10868,7 +10868,7 @@
     "latest_release_at": "2026-12-23T22:11:28Z",
     "npm_weekly_downloads": 20168,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:42.688Z",
+    "fetched_at": "2026-12-28T15:05:57.031Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -11567,7 +11567,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:45.482Z",
+    "fetched_at": "2026-12-28T15:05:59.668Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -12289,7 +12289,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:47.485Z",
+    "fetched_at": "2026-12-28T15:06:01.320Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -12303,7 +12303,7 @@
     "latest_release_at": "2026-06-08T23:49:08Z",
     "npm_weekly_downloads": 1330,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:47.986Z",
+    "fetched_at": "2026-12-28T15:06:01.820Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -12994,7 +12994,7 @@
     "latest_release_at": "2026-11-03T15:58:32Z",
     "npm_weekly_downloads": 1782626,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:50.050Z",
+    "fetched_at": "2026-12-28T15:06:04.188Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -13707,7 +13707,7 @@
     "latest_release_at": "2026-08-31T19:58:09Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:51.948Z",
+    "fetched_at": "2026-12-28T15:06:05.817Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -14411,7 +14411,7 @@
     ]
   },
   "cloudflare": {
-    "stars": 1289,
+    "stars": 1288,
     "open_issues": 1,
     "issues_enabled": true,
     "last_commit_at": "2019-04-14T22:52:40Z",
@@ -14420,7 +14420,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:53.981Z",
+    "fetched_at": "2026-12-28T15:06:07.459Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -15119,7 +15119,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 529,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:55.810Z",
+    "fetched_at": "2026-12-28T15:06:08.897Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -15133,7 +15133,7 @@
     "latest_release_at": "2026-12-18T10:13:31Z",
     "npm_weekly_downloads": 138031,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:56.685Z",
+    "fetched_at": "2026-12-28T15:06:09.610Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -15857,7 +15857,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 249,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:00:58.532Z",
+    "fetched_at": "2026-12-28T15:06:11.382Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -16582,7 +16582,7 @@
     "latest_release_at": "2026-10-28T18:48:40Z",
     "npm_weekly_downloads": 6356,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:00.678Z",
+    "fetched_at": "2026-12-28T15:06:13.322Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -17298,7 +17298,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:02.916Z",
+    "fetched_at": "2026-12-28T15:06:14.937Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -17312,7 +17312,7 @@
     "latest_release_at": "2026-11-05T13:45:07Z",
     "npm_weekly_downloads": 1635,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:03.417Z",
+    "fetched_at": "2026-12-28T15:06:15.438Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -18025,7 +18025,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 10602,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:05.421Z",
+    "fetched_at": "2026-12-28T15:06:17.288Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -18039,7 +18039,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:06.156Z",
+    "fetched_at": "2026-12-28T15:06:17.974Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -18053,7 +18053,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:06.657Z",
+    "fetched_at": "2026-12-28T15:06:18.475Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -18061,13 +18061,13 @@
     "stars": 6391,
     "open_issues": 236,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-28T12:50:45Z",
+    "last_commit_at": "2026-12-28T14:18:30Z",
     "contributors_count": 335,
     "latest_release_tag": "@elastic/eslint-plugin-eui@4.1.0",
     "latest_release_at": "2026-12-15T10:50:31Z",
     "npm_weekly_downloads": 125905,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:07.157Z",
+    "fetched_at": "2026-12-28T15:06:18.976Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -18734,10 +18734,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 5,
         "days": [
           0,
-          0,
+          5,
           0,
           0,
           0,
@@ -18788,7 +18788,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 4239,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:09.350Z",
+    "fetched_at": "2026-12-28T15:06:20.669Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -18802,7 +18802,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:10.135Z",
+    "fetched_at": "2026-12-28T15:06:21.678Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -18816,7 +18816,7 @@
     "latest_release_at": "2017-06-06T04:49:06Z",
     "npm_weekly_downloads": 2258,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:10.636Z",
+    "fetched_at": "2026-12-28T15:06:22.179Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -19529,7 +19529,7 @@
     "latest_release_at": "2026-11-30T22:47:06Z",
     "npm_weekly_downloads": 343417,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:12.631Z",
+    "fetched_at": "2026-12-28T15:06:23.813Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -20273,7 +20273,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:14.781Z",
+    "fetched_at": "2026-12-28T15:06:26.298Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -20287,7 +20287,7 @@
     "latest_release_at": "2023-06-21T19:59:06Z",
     "npm_weekly_downloads": 11854,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:15.282Z",
+    "fetched_at": "2026-12-28T15:06:26.799Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -21002,7 +21002,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:17.173Z",
+    "fetched_at": "2026-12-28T15:06:28.384Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -21016,7 +21016,7 @@
     "latest_release_at": "2026-12-05T12:34:44Z",
     "npm_weekly_downloads": 741666,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:17.674Z",
+    "fetched_at": "2026-12-28T15:06:28.885Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -21724,8 +21724,8 @@
     ]
   },
   "fluent-ui": {
-    "stars": 20495,
-    "open_issues": 423,
+    "stars": 20496,
+    "open_issues": 422,
     "issues_enabled": true,
     "last_commit_at": "2026-12-28T03:54:33Z",
     "contributors_count": 987,
@@ -21733,7 +21733,7 @@
     "latest_release_at": "2026-11-25T01:42:12Z",
     "npm_weekly_downloads": 705266,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:19.531Z",
+    "fetched_at": "2026-12-28T15:06:30.335Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -22458,7 +22458,7 @@
     "latest_release_at": "2024-09-27T20:00:30Z",
     "npm_weekly_downloads": 106248,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:21.412Z",
+    "fetched_at": "2026-12-28T15:06:31.949Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -23176,7 +23176,7 @@
     "latest_release_at": "2026-10-12T18:18:55Z",
     "npm_weekly_downloads": 45356,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:24.162Z",
+    "fetched_at": "2026-12-28T15:06:34.508Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -23893,7 +23893,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:26.437Z",
+    "fetched_at": "2026-12-28T15:06:36.407Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -23907,7 +23907,7 @@
     "latest_release_at": "2026-12-16T23:54:34Z",
     "npm_weekly_downloads": 60568,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:26.938Z",
+    "fetched_at": "2026-12-28T15:06:36.908Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -24631,7 +24631,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 72179,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:28.812Z",
+    "fetched_at": "2026-12-28T15:06:38.835Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -24645,7 +24645,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:29.441Z",
+    "fetched_at": "2026-12-28T15:06:39.631Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -24659,7 +24659,7 @@
     "latest_release_at": "2026-07-15T14:38:06Z",
     "npm_weekly_downloads": 135085,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:29.941Z",
+    "fetched_at": "2026-12-28T15:06:40.131Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -25377,7 +25377,7 @@
     "latest_release_at": "2026-10-15T10:17:05Z",
     "npm_weekly_downloads": 207213,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:31.731Z",
+    "fetched_at": "2026-12-28T15:06:42.254Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -26100,7 +26100,7 @@
     "latest_release_at": "2026-12-22T13:44:45Z",
     "npm_weekly_downloads": 1912,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:33.639Z",
+    "fetched_at": "2026-12-28T15:06:44.564Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -26819,7 +26819,7 @@
     "latest_release_at": "2026-11-09T21:25:07Z",
     "npm_weekly_downloads": 5599,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:35.974Z",
+    "fetched_at": "2026-12-28T15:06:46.737Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -27525,7 +27525,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:38.078Z",
+    "fetched_at": "2026-12-28T15:06:48.827Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -27539,7 +27539,7 @@
     "latest_release_at": "2026-12-23T11:18:45Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:38.578Z",
+    "fetched_at": "2026-12-28T15:06:49.327Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -28193,12 +28193,12 @@
       },
       {
         "week": "2026-12-20",
-        "commits": 7,
+        "commits": 9,
         "days": [
           0,
           0,
           3,
-          4,
+          6,
           0,
           0,
           0
@@ -28256,7 +28256,7 @@
     "latest_release_at": "2026-12-18T20:42:48Z",
     "npm_weekly_downloads": 41853,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:40.352Z",
+    "fetched_at": "2026-12-28T15:06:51.002Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -28979,7 +28979,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:42.390Z",
+    "fetched_at": "2026-12-28T15:06:53.772Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -29670,21 +29670,21 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:44.167Z",
+    "fetched_at": "2026-12-28T15:06:55.245Z",
     "commit_activity": null,
     "top_issues": null
   },
   "carbon": {
     "stars": 9724,
-    "open_issues": 1091,
+    "open_issues": 1090,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-27T14:11:17Z",
+    "last_commit_at": "2026-12-28T14:53:54Z",
     "contributors_count": 727,
     "latest_release_tag": "v11.123.0",
     "latest_release_at": "2026-12-16T16:01:56Z",
     "npm_weekly_downloads": 181196,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:44.667Z",
+    "fetched_at": "2026-12-28T15:06:55.746Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -30351,10 +30351,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -30419,7 +30419,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:46.655Z",
+    "fetched_at": "2026-12-28T15:06:57.536Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -30433,7 +30433,7 @@
     "latest_release_at": "2026-08-04T08:16:26Z",
     "npm_weekly_downloads": 25108,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:47.156Z",
+    "fetched_at": "2026-12-28T15:06:58.037Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -31155,7 +31155,7 @@
     "latest_release_at": "2026-11-24T09:24:33Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:49.356Z",
+    "fetched_at": "2026-12-28T15:07:00.222Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -31846,7 +31846,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 1016,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:51.058Z",
+    "fetched_at": "2026-12-28T15:07:01.738Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -32531,13 +32531,13 @@
     "stars": 3798,
     "open_issues": null,
     "issues_enabled": false,
-    "last_commit_at": "2026-12-27T00:07:06Z",
+    "last_commit_at": "2026-12-28T15:06:08Z",
     "contributors_count": 221,
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 45258,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:53.323Z",
+    "fetched_at": "2026-12-28T15:07:03.828Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -33178,24 +33178,24 @@
       },
       {
         "week": "2026-12-13",
-        "commits": 7,
+        "commits": 12,
         "days": [
           2,
           0,
           0,
           0,
           0,
-          3,
+          8,
           2
         ]
       },
       {
         "week": "2026-12-20",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -33228,7 +33228,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 12077,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:55.276Z",
+    "fetched_at": "2026-12-28T15:07:06.160Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -33242,7 +33242,7 @@
     "latest_release_at": "2026-12-28T07:38:40Z",
     "npm_weekly_downloads": 5224,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:56.233Z",
+    "fetched_at": "2026-12-28T15:07:07.021Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -33909,10 +33909,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 3,
         "days": [
           0,
-          0,
+          3,
           0,
           0,
           0,
@@ -33933,7 +33933,7 @@
     "latest_release_at": "2026-12-15T06:13:52Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:01:58.748Z",
+    "fetched_at": "2026-12-28T15:07:08.726Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -34626,13 +34626,13 @@
     "stars": 296,
     "open_issues": 224,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-28T13:57:15Z",
+    "last_commit_at": "2026-12-28T14:04:36Z",
     "contributors_count": 48,
     "latest_release_tag": "5.0.0",
     "latest_release_at": "2026-12-25T07:43:25Z",
     "npm_weekly_downloads": 13136,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:00.607Z",
+    "fetched_at": "2026-12-28T15:07:10.341Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -35299,10 +35299,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 55,
+        "commits": 56,
         "days": [
           9,
-          46,
+          47,
           0,
           0,
           0,
@@ -35350,7 +35350,7 @@
     "latest_release_at": "2025-04-04T05:22:51Z",
     "npm_weekly_downloads": 10927,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:03.744Z",
+    "fetched_at": "2026-12-28T15:07:12.576Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -36073,7 +36073,7 @@
     "latest_release_at": "2026-01-12T04:18:17Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:06.114Z",
+    "fetched_at": "2026-12-28T15:07:14.739Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -36779,7 +36779,7 @@
     "latest_release_at": "2025-10-31T08:42:39Z",
     "npm_weekly_downloads": 116998,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:07.937Z",
+    "fetched_at": "2026-12-28T15:07:16.476Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -37470,7 +37470,7 @@
     "latest_release_at": "2026-01-07T14:31:40Z",
     "npm_weekly_downloads": 3966,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:09.697Z",
+    "fetched_at": "2026-12-28T15:07:18.375Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -38190,7 +38190,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:11.725Z",
+    "fetched_at": "2026-12-28T15:07:20.227Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -38204,13 +38204,13 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:12.226Z",
+    "fetched_at": "2026-12-28T15:07:20.728Z",
     "commit_activity": null,
     "top_issues": null
   },
   "mantine": {
-    "stars": 32151,
-    "open_issues": 29,
+    "stars": 32152,
+    "open_issues": 30,
     "issues_enabled": true,
     "last_commit_at": "2026-12-28T13:57:28Z",
     "contributors_count": 883,
@@ -38218,7 +38218,7 @@
     "latest_release_at": "2026-12-24T11:07:16Z",
     "npm_weekly_downloads": 4349878,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:12.726Z",
+    "fetched_at": "2026-12-28T15:07:21.229Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -38937,7 +38937,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:14.739Z",
+    "fetched_at": "2026-12-28T15:07:22.913Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -38951,7 +38951,7 @@
     "latest_release_at": "2026-12-04T11:26:29Z",
     "npm_weekly_downloads": 8346,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:15.238Z",
+    "fetched_at": "2026-12-28T15:07:23.414Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -39664,7 +39664,7 @@
     "latest_release_at": "2026-09-24T12:45:53Z",
     "npm_weekly_downloads": 11481,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:17.150Z",
+    "fetched_at": "2026-12-28T15:07:25.218Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -40383,7 +40383,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:19.220Z",
+    "fetched_at": "2026-12-28T15:07:27.215Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -40397,7 +40397,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:19.883Z",
+    "fetched_at": "2026-12-28T15:07:28.192Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -40411,7 +40411,7 @@
     "latest_release_at": "2026-12-22T23:20:30Z",
     "npm_weekly_downloads": 63406,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:20.384Z",
+    "fetched_at": "2026-12-28T15:07:28.692Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -41102,7 +41102,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:22.485Z",
+    "fetched_at": "2026-12-28T15:07:30.500Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -41116,7 +41116,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:22.986Z",
+    "fetched_at": "2026-12-28T15:07:31.001Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -41130,7 +41130,7 @@
     "latest_release_at": "2025-05-02T20:19:11Z",
     "npm_weekly_downloads": 1556,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:23.486Z",
+    "fetched_at": "2026-12-28T15:07:31.502Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -41854,7 +41854,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:25.489Z",
+    "fetched_at": "2026-12-28T15:07:33.431Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -41868,7 +41868,7 @@
     "latest_release_at": "2026-11-09T16:34:51Z",
     "npm_weekly_downloads": 38304,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:25.990Z",
+    "fetched_at": "2026-12-28T15:07:33.931Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -42583,7 +42583,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 8120,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:28.253Z",
+    "fetched_at": "2026-12-28T15:07:35.661Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -42597,7 +42597,7 @@
     "latest_release_at": "2026-11-23T22:58:18Z",
     "npm_weekly_downloads": 1287,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:28.887Z",
+    "fetched_at": "2026-12-28T15:07:36.480Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -43304,13 +43304,13 @@
     "stars": 57,
     "open_issues": 82,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-23T20:57:17Z",
+    "last_commit_at": "2026-12-28T14:55:49Z",
     "contributors_count": 12,
     "latest_release_tag": "v1.24.2",
     "latest_release_at": "2026-12-10T22:06:21Z",
     "npm_weekly_downloads": 1031,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:31.726Z",
+    "fetched_at": "2026-12-28T15:07:39.218Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -44027,7 +44027,7 @@
     "latest_release_at": "2026-12-15T18:31:35Z",
     "npm_weekly_downloads": 966,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:33.730Z",
+    "fetched_at": "2026-12-28T15:07:41.165Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -44735,16 +44735,16 @@
     ]
   },
   "orange-unified-design-system": {
-    "stars": null,
+    "stars": 229,
     "open_issues": 142,
     "issues_enabled": true,
-    "last_commit_at": null,
-    "contributors_count": null,
-    "latest_release_tag": null,
-    "latest_release_at": null,
+    "last_commit_at": "2026-12-28T10:46:26Z",
+    "contributors_count": 41,
+    "latest_release_tag": "v1.6.0-ouds-web",
+    "latest_release_at": "2026-11-19T15:13:37Z",
     "npm_weekly_downloads": 1229,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:35.847Z",
+    "fetched_at": "2026-12-28T15:07:43.254Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -44791,7 +44791,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:36.729Z",
+    "fetched_at": "2026-12-28T15:07:45.282Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -44805,7 +44805,7 @@
     "latest_release_at": "2025-04-29T04:56:01Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:37.229Z",
+    "fetched_at": "2026-12-28T15:07:45.783Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -45518,7 +45518,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:39.198Z",
+    "fetched_at": "2026-12-28T15:07:47.367Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -45532,7 +45532,7 @@
     "latest_release_at": "2026-10-15T21:15:57Z",
     "npm_weekly_downloads": 238898,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:39.698Z",
+    "fetched_at": "2026-12-28T15:07:47.867Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -46252,7 +46252,7 @@
     "latest_release_at": "2026-10-23T18:37:15Z",
     "npm_weekly_downloads": 308,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:41.916Z",
+    "fetched_at": "2026-12-28T15:07:49.928Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -46973,7 +46973,7 @@
     "latest_release_at": "2026-01-07T17:32:36Z",
     "npm_weekly_downloads": 11451,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:44.067Z",
+    "fetched_at": "2026-12-28T15:07:51.985Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -47664,7 +47664,7 @@
     "latest_release_at": "2017-08-22T16:15:15Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:46.020Z",
+    "fetched_at": "2026-12-28T15:07:53.959Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -48383,7 +48383,7 @@
     "latest_release_at": "2026-12-14T16:19:51Z",
     "npm_weekly_downloads": 18514,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:48.861Z",
+    "fetched_at": "2026-12-28T15:07:56.201Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -49105,7 +49105,7 @@
     "latest_release_at": "2025-12-08T15:38:48Z",
     "npm_weekly_downloads": 15619,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:51.043Z",
+    "fetched_at": "2026-12-28T15:07:58.059Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -49820,7 +49820,7 @@
     ]
   },
   "radix": {
-    "stars": 19889,
+    "stars": 19890,
     "open_issues": 69,
     "issues_enabled": true,
     "last_commit_at": "2026-12-28T04:04:00Z",
@@ -49829,7 +49829,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 1371228,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:52.894Z",
+    "fetched_at": "2026-12-28T15:08:00.060Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -50544,7 +50544,7 @@
     "latest_release_at": "2026-12-22T15:50:59Z",
     "npm_weekly_downloads": 17509,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:54.981Z",
+    "fetched_at": "2026-12-28T15:08:01.640Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -51266,7 +51266,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 546,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:56.907Z",
+    "fetched_at": "2026-12-28T15:08:03.735Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -51979,7 +51979,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 43290,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:59.128Z",
+    "fetched_at": "2026-12-28T15:08:05.522Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -51993,7 +51993,7 @@
     "latest_release_at": "2025-07-10T04:15:33Z",
     "npm_weekly_downloads": 82923,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:02:59.705Z",
+    "fetched_at": "2026-12-28T15:08:06.188Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -52706,7 +52706,7 @@
     "latest_release_at": "2026-12-17T17:22:54Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:01.535Z",
+    "fetched_at": "2026-12-28T15:08:08.321Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -53428,7 +53428,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:03.516Z",
+    "fetched_at": "2026-12-28T15:08:10.440Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -53442,7 +53442,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:04.017Z",
+    "fetched_at": "2026-12-28T15:08:10.941Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -53456,7 +53456,7 @@
     "latest_release_at": "2026-12-22T13:58:24Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:04.518Z",
+    "fetched_at": "2026-12-28T15:08:11.441Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -54172,13 +54172,13 @@
     "stars": 42,
     "open_issues": 5,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-28T12:53:14Z",
+    "last_commit_at": "2026-12-28T14:51:59Z",
     "contributors_count": 40,
     "latest_release_tag": "@scania/tegel@1.68.2",
     "latest_release_at": "2026-12-10T10:00:17Z",
     "npm_weekly_downloads": 928,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:06.343Z",
+    "fetched_at": "2026-12-28T15:08:12.925Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -54845,10 +54845,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 4,
         "days": [
           0,
-          0,
+          4,
           0,
           0,
           0,
@@ -54897,7 +54897,7 @@
     "latest_release_at": "2026-12-14T12:10:49Z",
     "npm_weekly_downloads": 815,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:08.376Z",
+    "fetched_at": "2026-12-28T15:08:14.611Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -55610,7 +55610,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:10.498Z",
+    "fetched_at": "2026-12-28T15:08:16.859Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -55624,7 +55624,7 @@
     "latest_release_at": "2025-11-18T09:36:58Z",
     "npm_weekly_downloads": 48032,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:10.998Z",
+    "fetched_at": "2026-12-28T15:08:17.360Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -56337,7 +56337,7 @@
     "latest_release_at": "2026-12-17T15:30:42Z",
     "npm_weekly_downloads": 7053,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:12.839Z",
+    "fetched_at": "2026-12-28T15:08:19.124Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -57056,7 +57056,7 @@
     "latest_release_at": "2025-03-11T18:37:48Z",
     "npm_weekly_downloads": 157855,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:15.355Z",
+    "fetched_at": "2026-12-28T15:08:20.733Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -57773,12 +57773,12 @@
     "open_issues": 37,
     "issues_enabled": true,
     "last_commit_at": "2026-09-11T19:54:08Z",
-    "contributors_count": 545,
+    "contributors_count": 546,
     "latest_release_tag": "@shopify/polaris@13.9.5",
     "latest_release_at": "2025-03-26T17:16:31Z",
     "npm_weekly_downloads": 364068,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:17.352Z",
+    "fetched_at": "2026-12-28T15:08:22.497Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -58494,7 +58494,7 @@
     ]
   },
   "shadcn-ui": {
-    "stars": 131841,
+    "stars": 131846,
     "open_issues": 717,
     "issues_enabled": true,
     "last_commit_at": "2026-12-28T07:10:54Z",
@@ -58503,7 +58503,7 @@
     "latest_release_at": "2026-12-04T12:07:21Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:20.359Z",
+    "fetched_at": "2026-12-28T15:08:25.474Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -59224,7 +59224,7 @@
     "latest_release_at": "2026-12-08T15:19:57Z",
     "npm_weekly_downloads": 26701,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:22.276Z",
+    "fetched_at": "2026-12-28T15:08:27.090Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -59891,10 +59891,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 2,
         "days": [
           0,
-          0,
+          2,
           0,
           0,
           0,
@@ -59940,13 +59940,13 @@
     "stars": 20,
     "open_issues": 83,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-28T09:37:25Z",
+    "last_commit_at": "2026-12-28T14:15:54Z",
     "contributors_count": 26,
     "latest_release_tag": "v3.34.0",
     "latest_release_at": "2026-12-16T11:20:27Z",
     "npm_weekly_downloads": 15751,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:24.372Z",
+    "fetched_at": "2026-12-28T15:08:28.762Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -60613,10 +60613,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -60663,7 +60663,7 @@
     "latest_release_at": "2026-09-28T11:03:23Z",
     "npm_weekly_downloads": 5696,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:26.372Z",
+    "fetched_at": "2026-12-28T15:08:31.829Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -61376,7 +61376,7 @@
     "latest_release_at": "2026-12-22T10:30:03Z",
     "npm_weekly_downloads": 340195,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:28.430Z",
+    "fetched_at": "2026-12-28T15:08:33.616Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -62093,13 +62093,13 @@
     "stars": 986,
     "open_issues": 4,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-28T14:02:47Z",
+    "last_commit_at": "2026-12-28T14:21:31Z",
     "contributors_count": 98,
     "latest_release_tag": "@sumup-oss/circuit-ui@12.9.0",
     "latest_release_at": "2026-12-21T14:14:14Z",
     "npm_weekly_downloads": 2126,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:30.305Z",
+    "fetched_at": "2026-12-28T15:08:35.444Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -62766,10 +62766,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 2,
         "days": [
           0,
-          0,
+          2,
           0,
           0,
           0,
@@ -62821,7 +62821,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:32.161Z",
+    "fetched_at": "2026-12-28T15:08:37.422Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -62835,7 +62835,7 @@
     "latest_release_at": "2026-12-18T09:15:52Z",
     "npm_weekly_downloads": 8404,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:32.661Z",
+    "fetched_at": "2026-12-28T15:08:37.922Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -63502,10 +63502,10 @@
       },
       {
         "week": "2026-12-27",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -63553,7 +63553,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 1393,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:34.586Z",
+    "fetched_at": "2026-12-28T15:08:39.887Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -64266,7 +64266,7 @@
     "latest_release_at": "2025-08-25T15:14:42Z",
     "npm_weekly_downloads": 13768,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:36.596Z",
+    "fetched_at": "2026-12-28T15:08:41.792Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -64991,7 +64991,7 @@
     "latest_release_at": "2023-06-13T17:51:55Z",
     "npm_weekly_downloads": 68375,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:38.656Z",
+    "fetched_at": "2026-12-28T15:08:43.718Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -65682,7 +65682,7 @@
     "latest_release_at": "2026-12-18T02:47:48Z",
     "npm_weekly_downloads": 21147,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:40.589Z",
+    "fetched_at": "2026-12-28T15:08:45.727Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -66405,7 +66405,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:42.575Z",
+    "fetched_at": "2026-12-28T15:08:47.727Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -67118,7 +67118,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:44.660Z",
+    "fetched_at": "2026-12-28T15:08:49.474Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -67817,7 +67817,7 @@
     "latest_release_at": "2026-08-18T20:08:42Z",
     "npm_weekly_downloads": 88170,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:46.475Z",
+    "fetched_at": "2026-12-28T15:08:50.944Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -68545,13 +68545,13 @@
     "stars": 376,
     "open_issues": 12,
     "issues_enabled": true,
-    "last_commit_at": "2026-12-25T14:32:36Z",
+    "last_commit_at": "2026-12-28T14:33:19Z",
     "contributors_count": 57,
     "latest_release_tag": "@cmsgov/design-system@18.2.0",
     "latest_release_at": "2026-11-04T19:59:11Z",
     "npm_weekly_downloads": 9603,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:48.490Z",
+    "fetched_at": "2026-12-28T15:08:53.109Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -69291,7 +69291,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:50.471Z",
+    "fetched_at": "2026-12-28T15:08:54.801Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -69305,7 +69305,7 @@
     "latest_release_at": "2026-12-28T11:31:54Z",
     "npm_weekly_downloads": 188588,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:50.972Z",
+    "fetched_at": "2026-12-28T15:08:55.301Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -70025,7 +70025,7 @@
     "latest_release_at": "2026-02-02T11:56:53Z",
     "npm_weekly_downloads": 27305,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:52.830Z",
+    "fetched_at": "2026-12-28T15:08:56.867Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -70746,7 +70746,7 @@
     "latest_release_at": "2023-04-25T14:12:22Z",
     "npm_weekly_downloads": 5158,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:55.769Z",
+    "fetched_at": "2026-12-28T15:08:59.090Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -71463,7 +71463,7 @@
     "latest_release_at": "2018-11-28T09:51:28Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:03:57.819Z",
+    "fetched_at": "2026-12-28T15:09:00.951Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -72182,7 +72182,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 502,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:00.493Z",
+    "fetched_at": "2026-12-28T15:09:03.159Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -72901,7 +72901,7 @@
     "latest_release_at": "2026-12-21T10:24:41Z",
     "npm_weekly_downloads": 432,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:03.185Z",
+    "fetched_at": "2026-12-28T15:09:05.444Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -73618,7 +73618,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 14313,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:05.353Z",
+    "fetched_at": "2026-12-28T15:09:07.421Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -74309,7 +74309,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:07.170Z",
+    "fetched_at": "2026-12-28T15:09:09.346Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -75032,7 +75032,7 @@
     "latest_release_at": "2026-10-23T03:59:32Z",
     "npm_weekly_downloads": 668,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:09.024Z",
+    "fetched_at": "2026-12-28T15:09:10.730Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -75745,7 +75745,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:11.144Z",
+    "fetched_at": "2026-12-28T15:09:13.103Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -75759,7 +75759,7 @@
     "latest_release_at": "2024-08-23T17:14:33Z",
     "npm_weekly_downloads": 465,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:11.645Z",
+    "fetched_at": "2026-12-28T15:09:13.604Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -76458,7 +76458,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:13.557Z",
+    "fetched_at": "2026-12-28T15:09:15.442Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -76472,7 +76472,7 @@
     "latest_release_at": "2023-08-21T14:59:08Z",
     "npm_weekly_downloads": 1123,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:14.058Z",
+    "fetched_at": "2026-12-28T15:09:15.943Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -77185,7 +77185,7 @@
     "latest_release_at": "2021-07-08T14:38:54Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:15.916Z",
+    "fetched_at": "2026-12-28T15:09:17.891Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -77903,7 +77903,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:17.686Z",
+    "fetched_at": "2026-12-28T15:09:19.404Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -77917,7 +77917,7 @@
     "latest_release_at": "2026-12-23T17:22:03Z",
     "npm_weekly_downloads": 9203,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:18.186Z",
+    "fetched_at": "2026-12-28T15:09:19.904Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
@@ -78634,7 +78634,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:20.310Z",
+    "fetched_at": "2026-12-28T15:09:21.922Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -78648,7 +78648,7 @@
     "latest_release_at": "2026-09-25T07:07:27Z",
     "npm_weekly_downloads": 35545,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-12-28T14:04:20.811Z",
+    "fetched_at": "2026-12-28T15:09:22.423Z",
     "commit_activity": [
       {
         "week": "2026-01-04",
