@@ -146,6 +146,14 @@ export default async function DesignSystemPage({
                     : system.description}
                 </p>
               </div>
+              {system.successor && (
+                <div className={styles.successor}>
+                  <p>{system.successor.note}</p>
+                  <a href={system.successor.url} target="_blank" rel="noopener noreferrer">
+                    {system.successor.name}<ArrowUpRight size={16} aria-hidden="true" />
+                  </a>
+                </div>
+              )}
               <div className={styles.actions}>
                 <ButtonLink
                   href={system.site_url}
