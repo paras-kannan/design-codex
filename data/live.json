@@ -2,6 +2,7 @@
   "aalto-university": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -14,7 +15,8 @@
   },
   "adobe-spectrum": {
     "stars": 16180,
-    "open_issues": 706,
+    "open_issues": 567,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T21:38:36Z",
     "contributors_count": 583,
     "latest_release_tag": "react-aria-components@1.23.0",
@@ -721,12 +723,22 @@
           "bug",
           "ssr"
         ]
+      },
+      {
+        "number": 3164,
+        "title": "Clicking outside the DatePicker can manipulate the focus of the DateSegment. (react-aria's DatePicker)",
+        "comments": 19,
+        "html_url": "https://github.com/adobe/react-spectrum/issues/3164",
+        "labels": [
+          "browser bug"
+        ]
       }
     ]
   },
   "adjust-atlas": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -739,7 +751,8 @@
   },
   "alaska-airlines": {
     "stars": 1,
-    "open_issues": 11,
+    "open_issues": 9,
+    "issues_enabled": true,
     "last_commit_at": "2026-10-12T17:29:33Z",
     "contributors_count": 12,
     "latest_release_tag": "v5.14.4",
@@ -1434,24 +1447,27 @@
         "labels": []
       },
       {
+        "number": 134,
+        "title": "Feature: Update date format validation to work for all valid date formats",
+        "comments": 0,
+        "html_url": "https://github.com/AlaskaAirlines/auro-library/issues/134",
+        "labels": [
+          "Type: Feature"
+        ]
+      },
+      {
         "number": 60,
         "title": "Evaluate plop.js for auro templating",
         "comments": 1,
         "html_url": "https://github.com/AlaskaAirlines/auro-library/issues/60",
-        "labels": []
-      },
-      {
-        "number": 225,
-        "title": "dateUtilities throw for single-component date formats (yy, yyyy, mm, dd)",
-        "comments": 0,
-        "html_url": "https://github.com/AlaskaAirlines/auro-library/issues/225",
         "labels": []
       }
     ]
   },
   "alibaba-ant-design": {
     "stars": 100796,
-    "open_issues": 1263,
+    "open_issues": 962,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T10:55:38Z",
     "contributors_count": 2850,
     "latest_release_tag": "6.7.5",
@@ -2141,7 +2157,7 @@
       {
         "number": 477,
         "title": "Ant Design Users 👨🏻‍💻👩🏻‍💻👨🏻‍💻👩🏻‍💻",
-        "comments": 355,
+        "comments": 354,
         "html_url": "https://github.com/ant-design/ant-design/issues/477",
         "labels": [
           "🗣 Discussion",
@@ -2173,7 +2189,8 @@
   },
   "amplify-ui": {
     "stars": 1143,
-    "open_issues": 244,
+    "open_issues": 194,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-22T23:33:48Z",
     "contributors_count": 166,
     "latest_release_tag": "@aws-amplify/ui-vue@4.4.8",
@@ -2897,6 +2914,7 @@
   "apple-developer-design-guidelines": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -2909,7 +2927,8 @@
   },
   "aragon-ui": {
     "stars": 339,
-    "open_issues": 62,
+    "open_issues": 45,
+    "issues_enabled": true,
     "last_commit_at": "2023-03-08T16:42:27Z",
     "contributors_count": 44,
     "latest_release_tag": "v1.8.0",
@@ -3627,7 +3646,8 @@
   },
   "artsy-palette": {
     "stars": 224,
-    "open_issues": 33,
+    "open_issues": 24,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-02T17:05:01Z",
     "contributors_count": 85,
     "latest_release_tag": "@artsy/palette@46.11.0",
@@ -4339,7 +4359,8 @@
   },
   "astro-uxds": {
     "stars": null,
-    "open_issues": null,
+    "open_issues": 2,
+    "issues_enabled": true,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -4348,11 +4369,27 @@
     "npm_package_size_kb": null,
     "fetched_at": "2026-12-27T13:05:17.511Z",
     "commit_activity": null,
-    "top_issues": null
+    "top_issues": [
+      {
+        "number": 1510,
+        "title": "Unable to focus onto components that lie within a rux-card component",
+        "comments": 0,
+        "html_url": "https://github.com/RocketCommunicationsInc/astro/issues/1510",
+        "labels": []
+      },
+      {
+        "number": 1458,
+        "title": "duplicate events emitted during when setSelected(true) is called on a rux-tree-node",
+        "comments": 0,
+        "html_url": "https://github.com/RocketCommunicationsInc/astro/issues/1458",
+        "labels": []
+      }
+    ]
   },
   "at-uikit": {
     "stars": 2312,
-    "open_issues": 89,
+    "open_issues": 64,
+    "issues_enabled": true,
     "last_commit_at": "2023-01-12T09:50:00Z",
     "contributors_count": 14,
     "latest_release_tag": null,
@@ -5067,6 +5104,7 @@
   "atlassian-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -5079,7 +5117,8 @@
   },
   "aurora-government-of-canada": {
     "stars": 96,
-    "open_issues": 51,
+    "open_issues": 49,
+    "issues_enabled": true,
     "last_commit_at": "2019-06-13T17:38:24Z",
     "contributors_count": 12,
     "latest_release_tag": null,
@@ -5802,7 +5841,8 @@
   },
   "autoguru-overdrive": {
     "stars": 49,
-    "open_issues": 9,
+    "open_issues": 2,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-26T10:39:51Z",
     "contributors_count": 15,
     "latest_release_tag": "v10.0.0",
@@ -6512,7 +6552,8 @@
   },
   "aws-cloudscape-design-system": {
     "stars": 2714,
-    "open_issues": 228,
+    "open_issues": 51,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T12:39:49Z",
     "contributors_count": 96,
     "latest_release_tag": "3.0.1442",
@@ -7230,7 +7271,8 @@
   },
   "backpack-skyscanner": {
     "stars": 542,
-    "open_issues": 24,
+    "open_issues": 0,
+    "issues_enabled": true,
     "last_commit_at": "2026-08-05T08:27:42Z",
     "contributors_count": 253,
     "latest_release_tag": "43.19.0",
@@ -7920,7 +7962,8 @@
   },
   "bbc-gel-global-experience-language": {
     "stars": 51,
-    "open_issues": 54,
+    "open_issues": 40,
+    "issues_enabled": true,
     "last_commit_at": "2026-11-04T17:58:06Z",
     "contributors_count": 14,
     "latest_release_tag": null,
@@ -8640,7 +8683,8 @@
   },
   "bento-ds": {
     "stars": 148,
-    "open_issues": 40,
+    "open_issues": 22,
+    "issues_enabled": true,
     "last_commit_at": "2026-11-30T16:43:21Z",
     "contributors_count": 16,
     "latest_release_tag": "v0.23.6",
@@ -9357,7 +9401,8 @@
   },
   "blueprint": {
     "stars": 22319,
-    "open_issues": 1110,
+    "open_issues": 799,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T12:13:45Z",
     "contributors_count": 479,
     "latest_release_tag": "@blueprintjs/select@6.4.8",
@@ -10084,7 +10129,8 @@
   },
   "bold-bridge-design-system": {
     "stars": 85,
-    "open_issues": 59,
+    "open_issues": 51,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-17T13:42:08Z",
     "contributors_count": 59,
     "latest_release_tag": "v1.4.1",
@@ -10801,6 +10847,7 @@
   "bolt-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -10813,7 +10860,8 @@
   },
   "braid-design-system": {
     "stars": 1579,
-    "open_issues": 4,
+    "open_issues": 1,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T22:46:25Z",
     "contributors_count": 41,
     "latest_release_tag": "braid-design-system@34.13.0",
@@ -11511,7 +11559,8 @@
   },
   "british-gas-nucleus": {
     "stars": 4,
-    "open_issues": 59,
+    "open_issues": 38,
+    "issues_enabled": true,
     "last_commit_at": "2026-10-20T14:50:59Z",
     "contributors_count": 34,
     "latest_release_tag": null,
@@ -12233,6 +12282,7 @@
   "buzzvil-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -12245,7 +12295,8 @@
   },
   "cedar": {
     "stars": 57,
-    "open_issues": 1,
+    "open_issues": 0,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-21T23:58:07Z",
     "contributors_count": 58,
     "latest_release_tag": "v17.0.0",
@@ -12935,7 +12986,8 @@
   },
   "chakra-ui": {
     "stars": 40842,
-    "open_issues": 10,
+    "open_issues": 6,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-26T05:56:32Z",
     "contributors_count": 844,
     "latest_release_tag": "@chakra-ui/panda-preset@3.38.0",
@@ -13623,17 +13675,32 @@
     ],
     "top_issues": [
       {
-        "number": 11091,
-        "title": "NumberInput text overlaps the stepper controls with default padding",
-        "comments": 3,
-        "html_url": "https://github.com/chakra-ui/chakra-ui/issues/11091",
+        "number": 11182,
+        "title": "DatePicker month and year select chevron covers the text in RTL",
+        "comments": 0,
+        "html_url": "https://github.com/chakra-ui/chakra-ui/issues/11182",
+        "labels": []
+      },
+      {
+        "number": 11180,
+        "title": "useChart getMin / getMax throw RangeError on large data sets",
+        "comments": 0,
+        "html_url": "https://github.com/chakra-ui/chakra-ui/issues/11180",
+        "labels": []
+      },
+      {
+        "number": 11179,
+        "title": "v2 CLI: notifier no longer relevant, creates dep bloat",
+        "comments": 0,
+        "html_url": "https://github.com/chakra-ui/chakra-ui/issues/11179",
         "labels": []
       }
     ]
   },
   "city-of-boston-fleet": {
     "stars": 21,
-    "open_issues": 13,
+    "open_issues": 5,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-04T18:24:31Z",
     "contributors_count": 20,
     "latest_release_tag": "registry-certs/v2026.1",
@@ -14345,7 +14412,8 @@
   },
   "cloudflare": {
     "stars": 1289,
-    "open_issues": 2,
+    "open_issues": 1,
+    "issues_enabled": true,
     "last_commit_at": "2019-04-14T22:52:40Z",
     "contributors_count": 27,
     "latest_release_tag": null,
@@ -15044,6 +15112,7 @@
   "co-op-experience-library": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -15056,7 +15125,8 @@
   },
   "contentful-forma-36": {
     "stars": 364,
-    "open_issues": 26,
+    "open_issues": 13,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T22:28:18Z",
     "contributors_count": 166,
     "latest_release_tag": "@contentful/f36-components@6.37.2",
@@ -15779,7 +15849,8 @@
   },
   "decathlon-design-system-vitamin": {
     "stars": 289,
-    "open_issues": 8,
+    "open_issues": 7,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-03T08:52:48Z",
     "contributors_count": 65,
     "latest_release_tag": null,
@@ -16503,7 +16574,8 @@
   },
   "decentraland-ui": {
     "stars": 214,
-    "open_issues": 21,
+    "open_issues": 17,
+    "issues_enabled": true,
     "last_commit_at": "2026-10-28T18:48:24Z",
     "contributors_count": 33,
     "latest_release_tag": "v7.3.1",
@@ -17219,6 +17291,7 @@
   "dell-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -17231,7 +17304,8 @@
   },
   "denmark-common-design-system": {
     "stars": 54,
-    "open_issues": 31,
+    "open_issues": 30,
+    "issues_enabled": true,
     "last_commit_at": "2026-11-05T13:45:07Z",
     "contributors_count": 18,
     "latest_release_tag": "12.0.0",
@@ -17944,6 +18018,7 @@
   "duet": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -17957,6 +18032,7 @@
   "duolingo": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -17970,6 +18046,7 @@
   "ebay-evo": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -17982,7 +18059,8 @@
   },
   "elastic-ui-framework": {
     "stars": 6391,
-    "open_issues": 284,
+    "open_issues": 236,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T10:16:58Z",
     "contributors_count": 335,
     "latest_release_tag": "@elastic/eslint-plugin-eui@4.1.0",
@@ -18678,12 +18756,32 @@
           "data grid",
           "request"
         ]
+      },
+      {
+        "number": 9338,
+        "title": "[EuiToolTip] [A11y] Tooltip content not announced in Chrome when rendered inside EuiFlyout",
+        "comments": 18,
+        "html_url": "https://github.com/elastic/eui/issues/9338",
+        "labels": [
+          "accessibility"
+        ]
+      },
+      {
+        "number": 8002,
+        "title": "[EuiDataGrid] Add Row Summary",
+        "comments": 16,
+        "html_url": "https://github.com/elastic/eui/issues/8002",
+        "labels": [
+          "data grid",
+          "request"
+        ]
       }
     ]
   },
   "engie-fluid-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -18697,6 +18795,7 @@
   "enel": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -18710,6 +18809,7 @@
   "enigma-boundless": {
     "stars": 238,
     "open_issues": 6,
+    "issues_enabled": true,
     "last_commit_at": "2017-08-27T00:35:52Z",
     "contributors_count": 13,
     "latest_release_tag": "1.1.0",
@@ -19421,7 +19521,8 @@
   },
   "esri-calcite": {
     "stars": 394,
-    "open_issues": 1000,
+    "open_issues": 879,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T05:08:01Z",
     "contributors_count": 80,
     "latest_release_tag": "@esri/calcite-components-react@5.2.2",
@@ -20123,10 +20224,7 @@
           "estimate - 21",
           "ArcGIS Monitor",
           "impact - p2 - want for an upcoming milestone",
-          "spike complete",
-          "c-table",
-          "p3 - want for upcoming milestone",
-          "paused"
+          "spike complete"
         ]
       },
       {
@@ -20144,10 +20242,23 @@
           "2 - ready for dev",
           "ArcGIS Knowledge",
           "calcite-components",
-          "estimate - design - 5",
-          "spike complete",
-          "calcite-design-tokens",
-          "p4 - not time sensitive"
+          "estimate - design - 5"
+        ]
+      },
+      {
+        "number": 2835,
+        "title": "[Alert] - options for seeing queued messages without dismissing them",
+        "comments": 22,
+        "html_url": "https://github.com/Esri/calcite-design-system/issues/2835",
+        "labels": [
+          "enhancement",
+          "design",
+          "p - high",
+          "ArcGIS Maps SDK for JavaScript",
+          "ArcGIS Online",
+          "2 - ready for dev",
+          "spike",
+          "c-alert"
         ]
       }
     ]
@@ -20155,6 +20266,7 @@
   "brand-estonia": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -20167,7 +20279,8 @@
   },
   "evergreen": {
     "stars": 12428,
-    "open_issues": 79,
+    "open_issues": 43,
+    "issues_enabled": true,
     "last_commit_at": "2026-06-25T23:25:22Z",
     "contributors_count": 165,
     "latest_release_tag": "v7.1.9",
@@ -20882,6 +20995,7 @@
   "firefox-photon-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -20894,7 +21008,8 @@
   },
   "flowbite-design-system": {
     "stars": 9432,
-    "open_issues": 266,
+    "open_issues": 218,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-17T23:11:51Z",
     "contributors_count": 99,
     "latest_release_tag": "v5.0.0",
@@ -21610,7 +21725,8 @@
   },
   "fluent-ui": {
     "stars": 20493,
-    "open_issues": 845,
+    "open_issues": 422,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T18:26:08Z",
     "contributors_count": 987,
     "latest_release_tag": "@fluentui/web-components_v3.2.2",
@@ -22296,11 +22412,46 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 31031,
+        "title": "[Bug]: Extraneous scrollbar when selecting text field",
+        "comments": 27,
+        "html_url": "https://github.com/microsoft/fluentui/issues/31031",
+        "labels": [
+          "Component: TextField",
+          "Fluent UI react (v8)",
+          "Resolution: Soft Close"
+        ]
+      },
+      {
+        "number": 19234,
+        "title": "feat(eslint): add lint rules that will notify user on missing await when calling async functions",
+        "comments": 25,
+        "html_url": "https://github.com/microsoft/fluentui/issues/19234",
+        "labels": [
+          "Area: Build System",
+          "Resolution: Soft Close",
+          "Area: Linting"
+        ]
+      },
+      {
+        "number": 33612,
+        "title": "MDL2 and FileType Icon CDNs prior to @fluentui/react 8.109.0 are unavailable",
+        "comments": 24,
+        "html_url": "https://github.com/microsoft/fluentui/issues/33612",
+        "labels": [
+          "Area: Icons",
+          "Type: Regression 🌩🌩",
+          "Resolution: Soft Close"
+        ]
+      }
+    ]
   },
   "foundation": {
     "stars": 29836,
-    "open_issues": 81,
+    "open_issues": 64,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-19T08:33:40Z",
     "contributors_count": 1335,
     "latest_release_tag": "v6.9.0",
@@ -23017,7 +23168,8 @@
   },
   "french-government-design-system": {
     "stars": 408,
-    "open_issues": 167,
+    "open_issues": 153,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-16T17:50:31Z",
     "contributors_count": 32,
     "latest_release_tag": "v1.15.4",
@@ -23734,6 +23886,7 @@
   "futurelearn-pattern-library": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -23746,7 +23899,8 @@
   },
   "github-primer": {
     "stars": 3963,
-    "open_issues": 376,
+    "open_issues": 228,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T20:44:54Z",
     "contributors_count": 264,
     "latest_release_tag": "@primer/mcp@1.1.4",
@@ -24441,12 +24595,36 @@
         "labels": [
           "agentic-workflows"
         ]
+      },
+      {
+        "number": 3246,
+        "title": "ThemeProvider: Deprecate redundant day and night color modes",
+        "comments": 17,
+        "html_url": "https://github.com/primer/react/issues/3246",
+        "labels": [
+          "major release",
+          "react",
+          "next major"
+        ]
+      },
+      {
+        "number": 4497,
+        "title": "`Dialog` should allow wrapping content, header, and footer (for example in `Suspense` or some context)",
+        "comments": 8,
+        "html_url": "https://github.com/primer/react/issues/4497",
+        "labels": [
+          "bug",
+          "type: discussion",
+          "react",
+          "component: Dialog"
+        ]
       }
     ]
   },
   "gitlab-design-system-pajamas": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -24460,6 +24638,7 @@
   "goodbarber-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -24472,7 +24651,8 @@
   },
   "google-material-design": {
     "stars": 11575,
-    "open_issues": 202,
+    "open_issues": 127,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-18T05:42:57Z",
     "contributors_count": 149,
     "latest_release_tag": "v2.5.0",
@@ -25189,7 +25369,8 @@
   },
   "gov-uk-design-system": {
     "stars": 1494,
-    "open_issues": 477,
+    "open_issues": 439,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T10:48:48Z",
     "contributors_count": 109,
     "latest_release_tag": "v6.6.0",
@@ -25911,7 +26092,8 @@
   },
   "gympass-yoga": {
     "stars": 248,
-    "open_issues": 22,
+    "open_issues": 8,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-22T13:54:04Z",
     "contributors_count": 137,
     "latest_release_tag": "@gympass/yoga-icons@1.58.2",
@@ -26629,7 +26811,8 @@
   },
   "hashicorp-helios": {
     "stars": 522,
-    "open_issues": 48,
+    "open_issues": 2,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T14:38:08Z",
     "contributors_count": 52,
     "latest_release_tag": "@hashicorp/design-system-tokens@6.0.1",
@@ -27315,11 +27498,27 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 4010,
+        "title": "External request: (newinstall) ember-power-select is trying to import from @embroider/virtual",
+        "comments": 3,
+        "html_url": "https://github.com/hashicorp/design-system/issues/4010",
+        "labels": []
+      },
+      {
+        "number": 4089,
+        "title": "External request: HdsTable leads to undefined error when using @columns without @sortBy",
+        "comments": 1,
+        "html_url": "https://github.com/hashicorp/design-system/issues/4089",
+        "labels": []
+      }
+    ]
   },
   "heroku-purple3": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -27332,7 +27531,8 @@
   },
   "helsinki-design-system": {
     "stars": 196,
-    "open_issues": 18,
+    "open_issues": 7,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T12:37:51Z",
     "contributors_count": 64,
     "latest_release_tag": "v6.0.10",
@@ -28034,12 +28234,22 @@
         "labels": [
           "bug"
         ]
+      },
+      {
+        "number": 1202,
+        "title": "WCAG 3.2.2 violation on date input without confirmation",
+        "comments": 1,
+        "html_url": "https://github.com/City-of-Helsinki/helsinki-design-system/issues/1202",
+        "labels": [
+          "enhancement"
+        ]
       }
     ]
   },
   "hpe-design-system": {
     "stars": 67,
-    "open_issues": 1032,
+    "open_issues": 942,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T18:16:50Z",
     "contributors_count": 47,
     "latest_release_tag": "hpe-design-tokens@3.0.0",
@@ -28762,6 +28972,7 @@
   "hubspot-canvas": {
     "stars": 33,
     "open_issues": 0,
+    "issues_enabled": true,
     "last_commit_at": "2018-03-01T00:29:33Z",
     "contributors_count": 1,
     "latest_release_tag": null,
@@ -29452,6 +29663,7 @@
   "hudl-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -29464,7 +29676,8 @@
   },
   "carbon": {
     "stars": 9722,
-    "open_issues": 1227,
+    "open_issues": 1091,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-26T14:11:18Z",
     "contributors_count": 727,
     "latest_release_tag": "v11.123.0",
@@ -30182,12 +30395,24 @@
           "role: design :pencil2:",
           "afrohacks"
         ]
+      },
+      {
+        "number": 4882,
+        "title": "Package performance and bundle-size",
+        "comments": 23,
+        "html_url": "https://github.com/carbon-design-system/carbon/issues/4882",
+        "labels": [
+          "type: enhancement 💡",
+          "proposal: open",
+          "package: @carbon/react"
+        ]
       }
     ]
   },
   "intuit-harmony": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -30200,7 +30425,8 @@
   },
   "italia-design-system": {
     "stars": 363,
-    "open_issues": 158,
+    "open_issues": 132,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T10:27:51Z",
     "contributors_count": 41,
     "latest_release_tag": "v2.18.3",
@@ -30922,6 +31148,7 @@
   "inps-sirio": {
     "stars": 19,
     "open_issues": 0,
+    "issues_enabled": true,
     "last_commit_at": "2026-11-24T09:24:04Z",
     "contributors_count": 6,
     "latest_release_tag": "v10.0.0",
@@ -31612,6 +31839,7 @@
   "jb-design-system": {
     "stars": 9,
     "open_issues": 0,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-07T16:30:29Z",
     "contributors_count": 4,
     "latest_release_tag": null,
@@ -32301,7 +32529,8 @@
   },
   "jetbrains-ring-ui": {
     "stars": 3798,
-    "open_issues": 13,
+    "open_issues": null,
+    "issues_enabled": false,
     "last_commit_at": "2026-12-27T00:07:06Z",
     "contributors_count": 221,
     "latest_release_tag": null,
@@ -32987,11 +33216,12 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": null
   },
   "jobber": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -33004,7 +33234,8 @@
   },
   "just-eat-takeaway-com-pie-design-system": {
     "stars": 43,
-    "open_issues": 25,
+    "open_issues": 0,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T15:55:40Z",
     "contributors_count": 47,
     "latest_release_tag": "@justeattakeaway/pie-webc@1.4.2",
@@ -33694,7 +33925,8 @@
   },
   "kaizen": {
     "stars": 179,
-    "open_issues": 38,
+    "open_issues": 1,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T01:55:05Z",
     "contributors_count": 139,
     "latest_release_tag": "@kaizen/components@3.3.28",
@@ -34380,11 +34612,20 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 3261,
+        "title": "PLEASE DO NOT ADD ISSUES HERE. SEE DESCRIPTION!",
+        "comments": 1,
+        "html_url": "https://github.com/cultureamp/kaizen-design-system/issues/3261",
+        "labels": []
+      }
+    ]
   },
   "kolibri": {
     "stars": 295,
-    "open_issues": 237,
+    "open_issues": 224,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T06:43:18Z",
     "contributors_count": 48,
     "latest_release_tag": "5.0.0",
@@ -35101,7 +35342,8 @@
   },
   "kontur": {
     "stars": 271,
-    "open_issues": 134,
+    "open_issues": 61,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T05:35:19Z",
     "contributors_count": 241,
     "latest_release_tag": "@skbkontur/react-ui@5.0.16",
@@ -35823,7 +36065,8 @@
   },
   "korea-design-system": {
     "stars": 301,
-    "open_issues": 3,
+    "open_issues": 2,
+    "issues_enabled": true,
     "last_commit_at": "2026-01-12T04:18:17Z",
     "contributors_count": 3,
     "latest_release_tag": "1.1.0",
@@ -36528,7 +36771,8 @@
   },
   "kiwi-com-orbit": {
     "stars": 1436,
-    "open_issues": 49,
+    "open_issues": null,
+    "issues_enabled": false,
     "last_commit_at": "2026-07-06T12:56:45Z",
     "contributors_count": 96,
     "latest_release_tag": "@kiwicom/orbit-components@27.7.0",
@@ -37214,11 +37458,12 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": null
   },
   "lexicon": {
     "stars": 245,
     "open_issues": 63,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T03:07:27Z",
     "contributors_count": 94,
     "latest_release_tag": "v3.156.6",
@@ -37938,6 +38183,7 @@
   "louder-than-ten-manual": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -37951,6 +38197,7 @@
   "mail-ru-group-paradigm": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -37963,7 +38210,8 @@
   },
   "mantine": {
     "stars": 32150,
-    "open_issues": 138,
+    "open_issues": 29,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T12:45:22Z",
     "contributors_count": 883,
     "latest_release_tag": "9.9.2",
@@ -38682,6 +38930,7 @@
   "marvel-styleguide": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -38694,7 +38943,8 @@
   },
   "material-minimal": {
     "stars": 24218,
-    "open_issues": 27,
+    "open_issues": 22,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-04T11:12:44Z",
     "contributors_count": 122,
     "latest_release_tag": "9.4.0",
@@ -39407,6 +39657,7 @@
   "materializecss": {
     "stars": 995,
     "open_issues": 23,
+    "issues_enabled": true,
     "last_commit_at": "2026-11-01T13:13:54Z",
     "contributors_count": 378,
     "latest_release_tag": "v2.4.0",
@@ -40096,7 +40347,7 @@
       {
         "number": 506,
         "title": "Add eslint with prettier plugin and integrate it in preversion/release pipeline",
-        "comments": 10,
+        "comments": 9,
         "html_url": "https://github.com/materializecss/materialize/issues/506",
         "labels": [
           "enhancement"
@@ -40125,6 +40376,7 @@
   "mesh-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -40138,6 +40390,7 @@
   "mixpanel-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -40150,7 +40403,8 @@
   },
   "mongodb-design-system": {
     "stars": 276,
-    "open_issues": 1,
+    "open_issues": null,
+    "issues_enabled": false,
     "last_commit_at": "2026-12-22T23:20:23Z",
     "contributors_count": 57,
     "latest_release_tag": "@leafygreen-ui/popover@14.4.0",
@@ -40836,11 +41090,12 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": null
   },
   "monzo-tone-of-voice": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -40854,6 +41109,7 @@
   "morningstar-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -40866,7 +41122,8 @@
   },
   "mozilla-protocol": {
     "stars": 304,
-    "open_issues": 64,
+    "open_issues": 60,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-11T18:59:42Z",
     "contributors_count": 35,
     "latest_release_tag": "v21.0.0",
@@ -41590,6 +41847,7 @@
   "nationbuilder-radius": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -41602,7 +41860,8 @@
   },
   "nhs-uk-service-manual": {
     "stars": 690,
-    "open_issues": 84,
+    "open_issues": 36,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T10:56:05Z",
     "contributors_count": 75,
     "latest_release_tag": "v10.7.2",
@@ -42288,11 +42547,36 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 1153,
+        "title": "REQ: Utility classes scoped to breakpoints",
+        "comments": 11,
+        "html_url": "https://github.com/nhsuk/nhsuk-frontend/issues/1153",
+        "labels": [
+          "Enhancement: feature request"
+        ]
+      },
+      {
+        "number": 1890,
+        "title": "Switch to use the hidden attribute instead of the --hidden class",
+        "comments": 9,
+        "html_url": "https://github.com/nhsuk/nhsuk-frontend/issues/1890",
+        "labels": []
+      },
+      {
+        "number": 1557,
+        "title": "Uplift NHS components to align with GOV",
+        "comments": 6,
+        "html_url": "https://github.com/nhsuk/nhsuk-frontend/issues/1557",
+        "labels": []
+      }
+    ]
   },
   "nordhealth": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -42305,7 +42589,8 @@
   },
   "nsw-design-system": {
     "stars": 92,
-    "open_issues": 6,
+    "open_issues": 4,
+    "issues_enabled": true,
     "last_commit_at": "2026-11-23T22:58:38Z",
     "contributors_count": 57,
     "latest_release_tag": "v3.28.3",
@@ -43017,7 +43302,8 @@
   },
   "new-york-state-design-system": {
     "stars": 57,
-    "open_issues": 101,
+    "open_issues": 82,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T20:57:17Z",
     "contributors_count": 12,
     "latest_release_tag": "v1.24.2",
@@ -43733,7 +44019,8 @@
   },
   "ontario-design-system": {
     "stars": 12,
-    "open_issues": 35,
+    "open_issues": 3,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T00:17:03Z",
     "contributors_count": 42,
     "latest_release_tag": "v10.0.0",
@@ -44419,11 +44706,38 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 453,
+        "title": "Published .d.ts files in @ongov/ontario-design-system-component-library omit file extensions, breaking types under moduleResolution node16/nodenext",
+        "comments": 0,
+        "html_url": "https://github.com/ongov/ontario-design-system/issues/453",
+        "labels": []
+      },
+      {
+        "number": 385,
+        "title": "Dependency Dashboard",
+        "comments": 0,
+        "html_url": "https://github.com/ongov/ontario-design-system/issues/385",
+        "labels": [
+          "renovate"
+        ]
+      },
+      {
+        "number": 247,
+        "title": "Dependency Dashboard",
+        "comments": 0,
+        "html_url": "https://github.com/ongov/ontario-design-system/issues/247",
+        "labels": [
+          "renovate"
+        ]
+      }
+    ]
   },
   "orange-unified-design-system": {
     "stars": null,
-    "open_issues": null,
+    "open_issues": 142,
+    "issues_enabled": true,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -44432,11 +44746,45 @@
     "npm_package_size_kb": null,
     "fetched_at": "2026-12-27T13:07:21.095Z",
     "commit_activity": null,
-    "top_issues": null
+    "top_issues": [
+      {
+        "number": 116,
+        "title": "Create component Slider",
+        "comments": 14,
+        "html_url": "https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/116",
+        "labels": [
+          "🗳️ feature",
+          "💠 component"
+        ]
+      },
+      {
+        "number": 223,
+        "title": "Create component Date picker",
+        "comments": 5,
+        "html_url": "https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/223",
+        "labels": [
+          "🗳️ feature",
+          "💠 component",
+          "asked by community"
+        ]
+      },
+      {
+        "number": 2847,
+        "title": "Create component - `Line Tabs`",
+        "comments": 4,
+        "html_url": "https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/2847",
+        "labels": [
+          "💠 component",
+          "📖 documentation",
+          "🧰 library"
+        ]
+      }
+    ]
   },
   "oracle-redwood": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -44449,7 +44797,8 @@
   },
   "privy-persona-design-system": {
     "stars": 68,
-    "open_issues": 27,
+    "open_issues": 15,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-21T22:31:03Z",
     "contributors_count": 23,
     "latest_release_tag": "1.2.0",
@@ -45135,11 +45484,34 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 720,
+        "title": "Toast: add support for SSR",
+        "comments": 1,
+        "html_url": "https://github.com/privy-open-source/design-system/issues/720",
+        "labels": []
+      },
+      {
+        "number": 1323,
+        "title": "Fix 2 Maintainability issues in multiple files",
+        "comments": 0,
+        "html_url": "https://github.com/privy-open-source/design-system/issues/1323",
+        "labels": []
+      },
+      {
+        "number": 1103,
+        "title": "Component: Table Tree",
+        "comments": 0,
+        "html_url": "https://github.com/privy-open-source/design-system/issues/1103",
+        "labels": []
+      }
+    ]
   },
   "persona-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -45152,7 +45524,8 @@
   },
   "patternfly": {
     "stars": 859,
-    "open_issues": 233,
+    "open_issues": 210,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-21T15:04:11Z",
     "contributors_count": 205,
     "latest_release_tag": "v6.7.0",
@@ -45842,7 +46215,7 @@
       {
         "number": 6246,
         "title": "Dependency Dashboard",
-        "comments": 19,
+        "comments": 21,
         "html_url": "https://github.com/patternfly/patternfly-react/issues/6246",
         "labels": [
           "Spike"
@@ -45871,7 +46244,8 @@
   },
   "pharos-jstor-s-design-system": {
     "stars": 135,
-    "open_issues": 25,
+    "open_issues": 18,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-22T06:38:51Z",
     "contributors_count": 42,
     "latest_release_tag": "@ithaka/pharos@14.27.1",
@@ -46591,7 +46965,8 @@
   },
   "pinterest-gestalt": {
     "stars": 4392,
-    "open_issues": 12,
+    "open_issues": null,
+    "issues_enabled": false,
     "last_commit_at": "2026-10-05T18:41:35Z",
     "contributors_count": 152,
     "latest_release_tag": "v177.0.13",
@@ -47277,11 +47652,12 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": null
   },
   "pluralsight-design-system": {
     "stars": 295,
-    "open_issues": 6,
+    "open_issues": 4,
+    "issues_enabled": true,
     "last_commit_at": "2024-06-03T14:21:25Z",
     "contributors_count": 57,
     "latest_release_tag": "@pluralsight/ps-design-system-site@7.3.1",
@@ -47999,7 +48375,8 @@
   },
   "porsche-design-system": {
     "stars": 754,
-    "open_issues": 240,
+    "open_issues": 219,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T07:28:00Z",
     "contributors_count": 45,
     "latest_release_tag": "v4.12.0",
@@ -48720,7 +49097,8 @@
   },
   "priceline-design-system": {
     "stars": 726,
-    "open_issues": 41,
+    "open_issues": 28,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-18T21:12:32Z",
     "contributors_count": 139,
     "latest_release_tag": "pcln-icons_v7.0.1",
@@ -49443,7 +49821,8 @@
   },
   "radix": {
     "stars": 19880,
-    "open_issues": 101,
+    "open_issues": 69,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T06:57:39Z",
     "contributors_count": 181,
     "latest_release_tag": null,
@@ -50131,37 +50510,34 @@
     ],
     "top_issues": [
       {
-        "number": 1159,
-        "title": "[Dialog][Popover] Scrolling issue when Popover inside Dialog",
-        "comments": 61,
-        "html_url": "https://github.com/radix-ui/primitives/issues/1159",
-        "labels": [
-          "Type: Bug",
-          "Priority: Medium",
-          "Difficulty: Medium"
-        ]
-      },
-      {
-        "number": 1462,
-        "title": "[NavigationMenu] Expose position of active <NavigationMenu.Item />",
-        "comments": 50,
-        "html_url": "https://github.com/radix-ui/primitives/issues/1462",
-        "labels": [
-          "Type: Enhancement"
-        ]
-      },
-      {
         "number": 2193,
         "title": "Stop auto focus on DropdownMenu.Item",
         "comments": 23,
         "html_url": "https://github.com/radix-ui/primitives/issues/2193",
+        "labels": []
+      },
+      {
+        "number": 1903,
+        "title": "[DropdownMenu] Unexpected blur behavior when clicking the menu trigger",
+        "comments": 16,
+        "html_url": "https://github.com/radix-ui/primitives/issues/1903",
+        "labels": [
+          "Resolution: Needs Investigation"
+        ]
+      },
+      {
+        "number": 1912,
+        "title": "[DropdownMenu] `DropdownMenu.Trigger` reacts to scrolling on mobile devices",
+        "comments": 13,
+        "html_url": "https://github.com/radix-ui/primitives/issues/1912",
         "labels": []
       }
     ]
   },
   "razorpay-blade": {
     "stars": 668,
-    "open_issues": 341,
+    "open_issues": 105,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T12:41:05Z",
     "contributors_count": 132,
     "latest_release_tag": "@razorpay/blade@12.135.0",
@@ -50847,11 +51223,43 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 904,
+        "title": "Heading should have default id",
+        "comments": 14,
+        "html_url": "https://github.com/razorpay/blade/issues/904",
+        "labels": [
+          "enhancement",
+          ":thinking: Needs discussion"
+        ]
+      },
+      {
+        "number": 979,
+        "title": "Add as={ReactRouterLink} property for the Link component",
+        "comments": 11,
+        "html_url": "https://github.com/razorpay/blade/issues/979",
+        "labels": [
+          "enhancement",
+          ":thinking: Needs discussion",
+          "P1"
+        ]
+      },
+      {
+        "number": 432,
+        "title": "☂️ Explore no / low runtime library for CSS",
+        "comments": 10,
+        "html_url": "https://github.com/razorpay/blade/issues/432",
+        "labels": [
+          "P1"
+        ]
+      }
+    ]
   },
   "ratio": {
     "stars": 189,
-    "open_issues": 100,
+    "open_issues": 5,
+    "issues_enabled": true,
     "last_commit_at": "2025-01-15T11:41:06Z",
     "contributors_count": 45,
     "latest_release_tag": null,
@@ -51551,12 +51959,20 @@
         "comments": 3,
         "html_url": "https://github.com/rambler-digital-solutions/rambler-ui/issues/4",
         "labels": []
+      },
+      {
+        "number": 84,
+        "title": "**Is your feature request related to a problem? Please describe.**",
+        "comments": 0,
+        "html_url": "https://github.com/rambler-digital-solutions/rambler-ui/issues/84",
+        "labels": []
       }
     ]
   },
   "reshaped": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -51569,7 +51985,8 @@
   },
   "salesforce-lightning-design-system": {
     "stars": 3699,
-    "open_issues": 41,
+    "open_issues": 25,
+    "issues_enabled": true,
     "last_commit_at": "2026-06-02T19:25:48Z",
     "contributors_count": 122,
     "latest_release_tag": "v2.27.2",
@@ -52281,7 +52698,8 @@
   },
   "sage-by-kajabi": {
     "stars": 27,
-    "open_issues": 29,
+    "open_issues": 27,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-17T00:36:17Z",
     "contributors_count": 54,
     "latest_release_tag": "v6.3.6",
@@ -53003,6 +53421,7 @@
   "samsung-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -53016,6 +53435,7 @@
   "sap-fiori": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -53028,7 +53448,8 @@
   },
   "sap-openui": {
     "stars": 3342,
-    "open_issues": 120,
+    "open_issues": 114,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-22T14:51:47Z",
     "contributors_count": 598,
     "latest_release_tag": "1.148.12",
@@ -53749,7 +54170,8 @@
   },
   "scania-digital-design-system": {
     "stars": 42,
-    "open_issues": 14,
+    "open_issues": 5,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T11:23:55Z",
     "contributors_count": 40,
     "latest_release_tag": "@scania/tegel@1.68.2",
@@ -54444,12 +54866,31 @@
         "labels": [
           "🚧 under construction"
         ]
+      },
+      {
+        "number": 1889,
+        "title": "[Feature Request]: Add medium size tag",
+        "comments": 2,
+        "html_url": "https://github.com/scania-digital-design-system/tegel/issues/1889",
+        "labels": [
+          "On pause"
+        ]
+      },
+      {
+        "number": 1820,
+        "title": "[Feature Request]: Allow selecting option in dropdown by enter/return key",
+        "comments": 2,
+        "html_url": "https://github.com/scania-digital-design-system/tegel/issues/1820",
+        "labels": [
+          "📋 Copied to Jira"
+        ]
       }
     ]
   },
   "scottish-government-design-system": {
     "stars": 46,
     "open_issues": 5,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-14T12:02:34Z",
     "contributors_count": 5,
     "latest_release_tag": "v4.4.3",
@@ -55162,6 +55603,7 @@
   "seeds": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -55174,7 +55616,8 @@
   },
   "semi-design": {
     "stars": 10873,
-    "open_issues": 69,
+    "open_issues": 20,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-22T11:08:43Z",
     "contributors_count": 183,
     "latest_release_tag": "v2.88.2",
@@ -55867,12 +56310,27 @@
         "comments": 3,
         "html_url": "https://github.com/DouyinFE/semi-design/issues/4080",
         "labels": []
+      },
+      {
+        "number": 4122,
+        "title": "[DatePicker] 上下空间不足时 Popup 反复翻转",
+        "comments": 2,
+        "html_url": "https://github.com/DouyinFE/semi-design/issues/4122",
+        "labels": []
+      },
+      {
+        "number": 4074,
+        "title": "[BUG] Chat 关闭点击上传后无法拖拽上传",
+        "comments": 2,
+        "html_url": "https://github.com/DouyinFE/semi-design/issues/4074",
+        "labels": []
       }
     ]
   },
   "semrush-intergalactic-design-system": {
     "stars": 184,
-    "open_issues": 22,
+    "open_issues": 5,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T16:35:58Z",
     "contributors_count": 46,
     "latest_release_tag": "v18.3.0",
@@ -56576,12 +57034,22 @@
         "labels": [
           "feature request"
         ]
+      },
+      {
+        "number": 2445,
+        "title": "Various issues",
+        "comments": 0,
+        "html_url": "https://github.com/semrush/intergalactic/issues/2445",
+        "labels": [
+          "bug"
+        ]
       }
     ]
   },
   "shoelace": {
     "stars": 13808,
-    "open_issues": 105,
+    "open_issues": 84,
+    "issues_enabled": true,
     "last_commit_at": "2026-05-14T13:39:51Z",
     "contributors_count": 179,
     "latest_release_tag": "v2.20.1",
@@ -57302,7 +57770,8 @@
   },
   "shopify-polaris": {
     "stars": 6145,
-    "open_issues": 46,
+    "open_issues": 37,
+    "issues_enabled": true,
     "last_commit_at": "2026-09-11T19:54:08Z",
     "contributors_count": 545,
     "latest_release_tag": "@shopify/polaris@13.9.5",
@@ -58026,7 +58495,8 @@
   },
   "shadcn-ui": {
     "stars": 131742,
-    "open_issues": 1839,
+    "open_issues": 717,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T09:43:57Z",
     "contributors_count": 651,
     "latest_release_tag": "shadcn@4.24.1",
@@ -58716,7 +59186,7 @@
       {
         "number": 66,
         "title": "Multi select ?",
-        "comments": 110,
+        "comments": 109,
         "html_url": "https://github.com/shadcn-ui/ui/issues/66",
         "labels": [
           "area: component",
@@ -58746,7 +59216,8 @@
   },
   "siemens-ix": {
     "stars": 406,
-    "open_issues": 92,
+    "open_issues": 43,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T13:30:42Z",
     "contributors_count": 79,
     "latest_release_tag": "@siemens/ix-react@6.1.0",
@@ -59432,11 +59903,43 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 1465,
+        "title": "Empty state icon seems lonely",
+        "comments": 14,
+        "html_url": "https://github.com/siemens/ix/issues/1465",
+        "labels": [
+          "type: enhancement",
+          "Backlog"
+        ]
+      },
+      {
+        "number": 1342,
+        "title": "Extend category filter (contains, startsWidth, endsWidth)",
+        "comments": 13,
+        "html_url": "https://github.com/siemens/ix/issues/1342",
+        "labels": [
+          "type: enhancement",
+          "Backlog"
+        ]
+      },
+      {
+        "number": 2857,
+        "title": "the first breadcrumb item is not clickable and does not navigate to specified page URL",
+        "comments": 5,
+        "html_url": "https://github.com/siemens/ix/issues/2857",
+        "labels": [
+          "triage",
+          "Contribution welcome 👨‍💻"
+        ]
+      }
+    ]
   },
   "singapore-government-design-system": {
     "stars": 20,
-    "open_issues": 94,
+    "open_issues": 83,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T03:34:30Z",
     "contributors_count": 25,
     "latest_release_tag": "v3.34.0",
@@ -60152,7 +60655,8 @@
   },
   "stacks-stack-overflow": {
     "stars": 685,
-    "open_issues": 12,
+    "open_issues": 4,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T03:12:19Z",
     "contributors_count": 62,
     "latest_release_tag": "@stackoverflow/stacks-svelte@1.0.4",
@@ -60852,12 +61356,20 @@
         "comments": 0,
         "html_url": "https://github.com/StackExchange/Stacks/issues/2462",
         "labels": []
+      },
+      {
+        "number": 2461,
+        "title": "DOMaindev1408",
+        "comments": 0,
+        "html_url": "https://github.com/StackExchange/Stacks/issues/2461",
+        "labels": []
       }
     ]
   },
   "strapi-design-system": {
     "stars": 542,
-    "open_issues": 40,
+    "open_issues": 14,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T16:11:47Z",
     "contributors_count": 88,
     "latest_release_tag": "@strapi/icons@2.7.0",
@@ -61550,19 +62062,37 @@
         "comments": 8,
         "html_url": "https://github.com/strapi/design-system/issues/1170",
         "labels": [
+          "source: design-system",
           "good first issue",
           "issue: bug",
           "severity: low",
           "status: confirmed",
-          "source: design-system",
           "hacktoberfest"
         ]
+      },
+      {
+        "number": 2073,
+        "title": "[bug]: package cannot be type-resolved under moduleResolution \"nodenext\" (Strapi's own scaffold default)",
+        "comments": 2,
+        "html_url": "https://github.com/strapi/design-system/issues/2073",
+        "labels": [
+          "issue: bug",
+          "status: pending reproduction"
+        ]
+      },
+      {
+        "number": 2045,
+        "title": "[feat]: Support `exactOptionalPropertyTypes` compiler flag in TypeScript",
+        "comments": 2,
+        "html_url": "https://github.com/strapi/design-system/issues/2045",
+        "labels": []
       }
     ]
   },
   "sumup-circuit": {
     "stars": 985,
-    "open_issues": 20,
+    "open_issues": 4,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T10:15:39Z",
     "contributors_count": 98,
     "latest_release_tag": "@sumup-oss/circuit-ui@12.9.0",
@@ -62248,11 +62778,43 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 722,
+        "title": "Add file input component",
+        "comments": 3,
+        "html_url": "https://github.com/sumup-oss/circuit-ui/issues/722",
+        "labels": [
+          "feature",
+          "🎨 design",
+          "⚛️ component"
+        ]
+      },
+      {
+        "number": 4039,
+        "title": "[eslint-plugin-circuit-ui] no-renamed-components fix renames the import but leaves non-JSX references",
+        "comments": 0,
+        "html_url": "https://github.com/sumup-oss/circuit-ui/issues/4039",
+        "labels": []
+      },
+      {
+        "number": 4005,
+        "title": "AutocompleteInput: Tab leaves the field, Enter selects the first match, optional instant search, flag option images",
+        "comments": 0,
+        "html_url": "https://github.com/sumup-oss/circuit-ui/issues/4005",
+        "labels": [
+          "feature",
+          "📝 RFC",
+          "♿ accessibility",
+          "⚛️ component"
+        ]
+      }
+    ]
   },
   "teambition-clarity-design": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -62265,7 +62827,8 @@
   },
   "telef-nica-m-stica": {
     "stars": 77,
-    "open_issues": 52,
+    "open_issues": 41,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T22:31:46Z",
     "contributors_count": 48,
     "latest_release_tag": "v18.6.0",
@@ -62958,12 +63521,32 @@
         "comments": 3,
         "html_url": "https://github.com/Telefonica/mistica-web/issues/1804",
         "labels": []
+      },
+      {
+        "number": 1852,
+        "title": "Investigate restricting merge permissions while preserving the merge queue",
+        "comments": 2,
+        "html_url": "https://github.com/Telefonica/mistica-web/issues/1852",
+        "labels": [
+          "bug",
+          "outer-loop"
+        ]
+      },
+      {
+        "number": 1449,
+        "title": "Header has too much padding-right",
+        "comments": 2,
+        "html_url": "https://github.com/Telefonica/mistica-web/issues/1449",
+        "labels": [
+          "bug"
+        ]
       }
     ]
   },
   "thumbprint": {
     "stars": 12,
-    "open_issues": 113,
+    "open_issues": 68,
+    "issues_enabled": true,
     "last_commit_at": "2025-08-21T16:16:00Z",
     "contributors_count": 50,
     "latest_release_tag": null,
@@ -63675,7 +64258,8 @@
   },
   "twilio-paste": {
     "stars": 487,
-    "open_issues": 72,
+    "open_issues": 14,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-02T03:04:37Z",
     "contributors_count": 70,
     "latest_release_tag": "@twilio-paste/ai-chat-log@2.2.0",
@@ -64373,12 +64957,34 @@
           "Fix/Change in Progress",
           "External"
         ]
+      },
+      {
+        "number": 3859,
+        "title": "Combobox Accessibility",
+        "comments": 4,
+        "html_url": "https://github.com/twilio-labs/paste/issues/3859",
+        "labels": [
+          "Type: Bug",
+          "Status: Pls CR",
+          "Area: Components"
+        ]
+      },
+      {
+        "number": 4347,
+        "title": "UI issue with combobox",
+        "comments": 3,
+        "html_url": "https://github.com/twilio-labs/paste/issues/4347",
+        "labels": [
+          "Type: Bug",
+          "Area: Components"
+        ]
       }
     ]
   },
   "uber-s-base-web": {
     "stars": 9045,
-    "open_issues": 180,
+    "open_issues": null,
+    "issues_enabled": false,
     "last_commit_at": "2026-09-25T20:47:48Z",
     "contributors_count": 262,
     "latest_release_tag": "v13.0.0",
@@ -65064,11 +65670,12 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": null
   },
   "ubuntu-vanilla-framework": {
     "stars": 1000,
-    "open_issues": 296,
+    "open_issues": 221,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T23:50:59Z",
     "contributors_count": 111,
     "latest_release_tag": "v4.63.0",
@@ -65790,7 +66397,8 @@
   },
   "uiverse": {
     "stars": 15786,
-    "open_issues": 16,
+    "open_issues": 13,
+    "issues_enabled": true,
     "last_commit_at": "2024-09-02T14:32:05Z",
     "contributors_count": 900,
     "latest_release_tag": null,
@@ -66502,7 +67110,8 @@
   },
   "untitled-ui": {
     "stars": 2062,
-    "open_issues": 12,
+    "open_issues": 1,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T12:05:04Z",
     "contributors_count": 17,
     "latest_release_tag": null,
@@ -67200,7 +67809,8 @@
   },
   "u-s-web-design-standards": {
     "stars": 7263,
-    "open_issues": 209,
+    "open_issues": 126,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-23T17:30:41Z",
     "contributors_count": 267,
     "latest_release_tag": "v3.14.0",
@@ -67901,12 +68511,40 @@
           "A11y Audit",
           "A11Y Audit Findings"
         ]
+      },
+      {
+        "number": 6241,
+        "title": "USWDS - Date picker: Improve hint text",
+        "comments": 11,
+        "html_url": "https://github.com/uswds/uswds/issues/6241",
+        "labels": [
+          "Affects: Documentation",
+          "Affects: Accessibility 🟡",
+          "Package: Date Picker",
+          "Affects: Content",
+          "Affects: Guidance",
+          "Needs: Research"
+        ]
+      },
+      {
+        "number": 6068,
+        "title": "USWDS - Bug: Checkboxes and Radio Controls do not support Voice Control",
+        "comments": 11,
+        "html_url": "https://github.com/uswds/uswds/issues/6068",
+        "labels": [
+          "Context: Sass",
+          "Affects: Accessibility 🟡",
+          "Package: Checkbox/Radio",
+          "From: VA",
+          "Complete before freeze"
+        ]
       }
     ]
   },
   "u-s-cms-gov-design-system": {
     "stars": 376,
-    "open_issues": 16,
+    "open_issues": 12,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-25T14:32:36Z",
     "contributors_count": 57,
     "latest_release_tag": "@cmsgov/design-system@18.2.0",
@@ -68646,6 +69284,7 @@
   "visa-product-design-system": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -68658,7 +69297,8 @@
   },
   "vibe": {
     "stars": 697,
-    "open_issues": 107,
+    "open_issues": 15,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T11:18:41Z",
     "contributors_count": 202,
     "latest_release_tag": "@vibe/core@4.5.56",
@@ -69344,11 +69984,41 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 1766,
+        "title": "Button doesn't dispatch onClick event on click on the edges of it ",
+        "comments": 6,
+        "html_url": "https://github.com/mondaycom/vibe/issues/1766",
+        "labels": [
+          "bug",
+          "contribution welcome"
+        ]
+      },
+      {
+        "number": 3128,
+        "title": "[Bug]: Label - celebration animation is broken is small size",
+        "comments": 2,
+        "html_url": "https://github.com/mondaycom/vibe/issues/3128",
+        "labels": [
+          "bug",
+          "hacktoberfest",
+          "contribution welcome"
+        ]
+      },
+      {
+        "number": 3520,
+        "title": "`@vibe/style` pins vulnerable `postcss@8.4.31`, which flags the whole `@vibe/*` tree in npm audit",
+        "comments": 1,
+        "html_url": "https://github.com/mondaycom/vibe/issues/3520",
+        "labels": []
+      }
+    ]
   },
   "vmware-clarity-design-system": {
     "stars": 183,
-    "open_issues": 54,
+    "open_issues": 45,
+    "issues_enabled": true,
     "last_commit_at": "2026-02-02T11:56:52Z",
     "contributors_count": 124,
     "latest_release_tag": "v6.17.0",
@@ -70068,7 +70738,8 @@
   },
   "vtex-styleguide": {
     "stars": 174,
-    "open_issues": 78,
+    "open_issues": 61,
+    "issues_enabled": true,
     "last_commit_at": "2026-05-14T19:52:36Z",
     "contributors_count": 158,
     "latest_release_tag": "v9.146.4",
@@ -70784,7 +71455,8 @@
   },
   "vue-design-system": {
     "stars": 2189,
-    "open_issues": 59,
+    "open_issues": 53,
+    "issues_enabled": true,
     "last_commit_at": "2023-04-19T08:22:50Z",
     "contributors_count": 9,
     "latest_release_tag": "3.5.7",
@@ -71502,7 +72174,8 @@
   },
   "ray-by-wework": {
     "stars": 55,
-    "open_issues": 35,
+    "open_issues": 5,
+    "issues_enabled": true,
     "last_commit_at": "2023-01-11T19:04:31Z",
     "contributors_count": 31,
     "latest_release_tag": null,
@@ -72220,7 +72893,8 @@
   },
   "welcome-ui": {
     "stars": 681,
-    "open_issues": 19,
+    "open_issues": 4,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-27T11:16:43Z",
     "contributors_count": 49,
     "latest_release_tag": "v10.7.9",
@@ -72906,11 +73580,38 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 3340,
+        "title": "Missing <Icon/> setup in the \"Getting started\"",
+        "comments": 0,
+        "html_url": "https://github.com/WTTJ/welcome-ui/issues/3340",
+        "labels": [
+          "documentation"
+        ]
+      },
+      {
+        "number": 3339,
+        "title": "Algolia documentation search not working",
+        "comments": 0,
+        "html_url": "https://github.com/WTTJ/welcome-ui/issues/3339",
+        "labels": [
+          "documentation"
+        ]
+      },
+      {
+        "number": 3271,
+        "title": "Typeo on main page",
+        "comments": 0,
+        "html_url": "https://github.com/WTTJ/welcome-ui/issues/3271",
+        "labels": []
+      }
+    ]
   },
   "wikimedia-codex": {
     "stars": 117,
-    "open_issues": 0,
+    "open_issues": null,
+    "issues_enabled": false,
     "last_commit_at": "2026-12-18T20:58:12Z",
     "contributors_count": 91,
     "latest_release_tag": null,
@@ -73596,11 +74297,12 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": null
   },
   "w3c-design-system": {
     "stars": 273,
-    "open_issues": 167,
+    "open_issues": 165,
+    "issues_enabled": true,
     "last_commit_at": "2026-10-14T03:46:54Z",
     "contributors_count": 5,
     "latest_release_tag": null,
@@ -74322,7 +75024,8 @@
   },
   "agriculture-design-system": {
     "stars": 62,
-    "open_issues": 37,
+    "open_issues": 5,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-02T05:12:04Z",
     "contributors_count": 22,
     "latest_release_tag": "@ag.ds-next/react@1.36.0",
@@ -75008,11 +75711,34 @@
         ]
       }
     ],
-    "top_issues": []
+    "top_issues": [
+      {
+        "number": 2150,
+        "title": "Access to Figma",
+        "comments": 0,
+        "html_url": "https://github.com/agriculturegovau/agds-next/issues/2150",
+        "labels": []
+      },
+      {
+        "number": 2142,
+        "title": "Git pack is ~3Gb",
+        "comments": 0,
+        "html_url": "https://github.com/agriculturegovau/agds-next/issues/2142",
+        "labels": []
+      },
+      {
+        "number": 2141,
+        "title": "Avatar component doesn't correctly show initials for names with apostrophes",
+        "comments": 0,
+        "html_url": "https://github.com/agriculturegovau/agds-next/issues/2141",
+        "labels": []
+      }
+    ]
   },
   "datadog-druids": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -75025,7 +75751,8 @@
   },
   "lemon-squeezy-wedges": {
     "stars": 1529,
-    "open_issues": 3,
+    "open_issues": 1,
+    "issues_enabled": true,
     "last_commit_at": "2025-12-12T14:27:58Z",
     "contributors_count": 11,
     "latest_release_tag": "@lemonsqueezy/wedges@1.4.0",
@@ -75724,6 +76451,7 @@
   "michelin-motion": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -75736,7 +76464,8 @@
   },
   "nice-design-system": {
     "stars": 17,
-    "open_issues": 32,
+    "open_issues": 29,
+    "issues_enabled": true,
     "last_commit_at": "2026-11-27T09:08:23Z",
     "contributors_count": 23,
     "latest_release_tag": "@nice-digital/design-system@5.0.15",
@@ -76448,7 +77177,8 @@
   },
   "wmca-design-system": {
     "stars": 0,
-    "open_issues": 17,
+    "open_issues": 11,
+    "issues_enabled": true,
     "last_commit_at": "2026-08-26T09:45:33Z",
     "contributors_count": 6,
     "latest_release_tag": "v1.5.0",
@@ -77166,6 +77896,7 @@
   "vercel": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -77178,7 +77909,8 @@
   },
   "workday-canvas": {
     "stars": 371,
-    "open_issues": 243,
+    "open_issues": 215,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-24T18:12:32Z",
     "contributors_count": 146,
     "latest_release_tag": "v16.3.2",
@@ -77871,12 +78603,31 @@
         "comments": 5,
         "html_url": "https://github.com/Workday/canvas-kit/issues/1602",
         "labels": []
+      },
+      {
+        "number": 4301,
+        "title": "spike: Define how Canvas Kit components become style-agnostic",
+        "comments": 4,
+        "html_url": "https://github.com/Workday/canvas-kit/issues/4301",
+        "labels": [
+          "spike"
+        ]
+      },
+      {
+        "number": 3137,
+        "title": "Anchor Positioning API",
+        "comments": 4,
+        "html_url": "https://github.com/Workday/canvas-kit/issues/3137",
+        "labels": [
+          "bug"
+        ]
       }
     ]
   },
   "yelp-styleguide": {
     "stars": null,
     "open_issues": null,
+    "issues_enabled": null,
     "last_commit_at": null,
     "contributors_count": null,
     "latest_release_tag": null,
@@ -77889,7 +78640,8 @@
   },
   "zendesk-garden": {
     "stars": 1112,
-    "open_issues": 19,
+    "open_issues": 5,
+    "issues_enabled": true,
     "last_commit_at": "2026-12-26T21:09:32Z",
     "contributors_count": 52,
     "latest_release_tag": "v9.16.1",
@@ -78588,6 +79340,13 @@
         "title": "Date range abnormal onChange behaviour",
         "comments": 1,
         "html_url": "https://github.com/zendeskgarden/react-components/issues/1810",
+        "labels": []
+      },
+      {
+        "number": 2054,
+        "title": "Replace deprecated @reach/auto-id with React.useId or an alternative hook to ensure React 18 compatibility",
+        "comments": 0,
+        "html_url": "https://github.com/zendeskgarden/react-components/issues/2054",
         "labels": []
       }
     ]

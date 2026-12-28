@@ -23,5 +23,4 @@
 .legendCell[data-level="2"] { background: color-mix(in srgb, var(--atlas) 55%, var(--gray-subtle)); }
 .legendCell[data-level="3"] { background: color-mix(in srgb, var(--atlas) 78%, var(--gray-subtle)); }
 .legendCell[data-level="4"] { background: var(--atlas); }
-.unavailable { margin: 0; color: var(--gray-muted); font-size: .84rem; }
 
