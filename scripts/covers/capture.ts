@@ -81,7 +81,7 @@ function store(link: Link, cover: Cover): Outcome {
 }
 
 async function capture(context: BrowserContext, link: Link, rule: SiteRule): Promise<Outcome> {
-  const { page: demoPage, demo: override, open, shot, freezeAt } = rule.components?.[link.matchedComponentName] ?? {};
+  const { page: demoPage, demo: override, open, trigger, shot, freezeAt } = rule.components?.[link.matchedComponentName] ?? {};
   const coversPage = override ? undefined : rule.coversPage;
   const demo = override ?? (coversPage ? `a[href$="${new URL(link.componentUrl).pathname}"] ${rule.demo}` : rule.demo!);
   // These rules already name the page or picture for each component by hand.
@@ -93,11 +93,13 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
     const response = await visit(page, coversPage ?? demoPage ?? link.componentUrl);
     const status = response?.status() ?? 0;
     if ([401, 403, 429].includes(status)) return { status: "blocked", reason: `http ${status}` };
-    if (status >= 400 && !(status === 404 && rule.ignore404)) return { status: "dead", reason: `http ${status}` };
+    if (status >= 400 && status !== rule.ignoreStatus) return { status: "dead", reason: `http ${status}` };
 
+    // A page named by hand shows the demo itself, without the docs frame around it.
+    const framePath = demoPage ? [] : rule.frame?.split(" >> ") ?? [];
     let target: Page | Frame = page;
     // "a >> b" means frame b inside frame a.
-    for (const selector of rule.frame?.split(" >> ") ?? []) {
+    for (const selector of framePath) {
       const handle: ElementHandle | null = await target.waitForSelector(selector, { timeout: 8000 }).catch(() => null);
       const frame: Frame | null | undefined = await handle?.contentFrame();
       if (!frame) return { status: "no-demo", reason: "docs frame missing" };
@@ -120,7 +122,7 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
 
     const count = Math.min(await boxes.count(), MAX_BOXES);
     if (count === 0) return { status: "no-demo" };
-    await hideOverlays(page, rule.frame?.split(" >> ")[0] ?? demo, rule.css);
+    await hideOverlays(page, framePath[0] ?? demo, rule.css);
     if (target !== page) await hideOverlays(target, demo, rule.css);
 
     // The first box is the basic example. Later ones are only a fallback.
@@ -135,7 +137,7 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
         && ![...element.querySelectorAll("*")].some((child) => child.localName.includes("-")));
       if (textOnly) { reason = "text"; continue; }
       // Frames that loaded after the first pass need the CSS too.
-      if (rule.css) await hideOverlays(page, rule.frame?.split(" >> ")[0] ?? demo, rule.css);
+      if (rule.css) await hideOverlays(page, framePath[0] ?? demo, rule.css);
       if (shot) {
         await box.evaluate((element) => element.scrollIntoView({ block: "center" }));
         // Menus close when the page scrolls, so let it settle before opening one.
@@ -146,11 +148,11 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
       else if (open) {
         // Some tooltips ignore the first pointer event, because it only tells them a mouse is in use.
         await page.mouse.move(5, 5);
-        await box.locator("button, [role=button]").filter({ visible: true }).first()[open]();
+        await box.locator(trigger ?? "button, [role=button]").filter({ visible: true }).first()[open]();
       }
       if (open) await page.waitForTimeout(800 + (rule.wait ?? 0));
       // A closed popup already on the page was hidden with the other overlays above.
-      if (open && shot) {
+      if (shot) {
         await target.locator(shot).evaluateAll((all) => all.forEach((element) => {
           for (let node: HTMLElement | null = element as HTMLElement; node; node = node.parentElement) node.style.removeProperty("visibility");
         }));
@@ -167,12 +169,15 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
         await target.locator(shot).evaluateAll((all) => all.forEach((element) => element.setAttribute("data-cover-shot", "")));
         const popup = "[data-cover-shot]";
         const wide = bounds.width >= width;
-        const tall = bounds.height >= height;
+        // Some drawers float with a small gap around them.
+        const tall = bounds.height >= height * 0.95;
         if (wide || tall) {
           await target.addStyleTag({ content: `body * { visibility: hidden !important; } ${popup}, ${popup} * { visibility: visible !important; }` });
+          // Some popups fade between the two.
+          await page.waitForTimeout(400);
           // An overlay with its dimmed page around it already has the cover's shape.
           const x = wide && tall ? (width - PANEL.width) / 2 : wide ? 0 : Math.max(0, bounds.x + bounds.width - PANEL.width);
-          const y = wide && tall ? (height - PANEL.height) / 2 : wide ? height - PANEL.height : 0;
+          const y = wide && tall ? (height - PANEL.height) / 2 : wide && bounds.y > 0 ? height - PANEL.height : 0;
           return store(link, await fullCover(await page.screenshot({ clip: { x, y, ...PANEL } })));
         }
         // Some menus close when their trigger is hidden, so only fade it.

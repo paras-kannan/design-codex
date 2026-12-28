@@ -594,6 +594,314 @@
     "url": "https://ui.docs.amplify.aws/react/components/tabs",
     "date": "2026-12-25"
   },
+  "arco-design::Alert": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/alert.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/alert",
+    "date": "2026-12-28"
+  },
+  "arco-design::Auto complete": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/auto-complete.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/auto-complete",
+    "date": "2026-12-28"
+  },
+  "arco-design::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/avatar",
+    "date": "2026-12-28"
+  },
+  "arco-design::Badge": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/badge.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/badge",
+    "date": "2026-12-28"
+  },
+  "arco-design::Breadcrumb": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/breadcrumb.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/breadcrumb",
+    "date": "2026-12-28"
+  },
+  "arco-design::Button": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/button.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/button",
+    "date": "2026-12-28"
+  },
+  "arco-design::Calendar": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/calendar.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/calendar",
+    "date": "2026-12-28"
+  },
+  "arco-design::Card": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/card.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/card",
+    "date": "2026-12-28"
+  },
+  "arco-design::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/checkbox",
+    "date": "2026-12-28"
+  },
+  "arco-design::Collapse": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/collapse.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/collapse",
+    "date": "2026-12-28"
+  },
+  "arco-design::Date picker": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/date-picker.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/date-picker",
+    "date": "2026-12-28"
+  },
+  "arco-design::Divider": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/divider.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/divider",
+    "date": "2026-12-28"
+  },
+  "arco-design::Drawer": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/drawer.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/drawer",
+    "date": "2026-12-28"
+  },
+  "arco-design::Dropdown": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/dropdown.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/dropdown",
+    "date": "2026-12-28"
+  },
+  "arco-design::Empty": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/empty.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/empty",
+    "date": "2026-12-28"
+  },
+  "arco-design::Form": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/form.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/form",
+    "date": "2026-12-28"
+  },
+  "arco-design::Grid": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/grid.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/grid",
+    "date": "2026-12-28"
+  },
+  "arco-design::Icon": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/icon.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/icon",
+    "date": "2026-12-28"
+  },
+  "arco-design::Image": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/image.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/image",
+    "date": "2026-12-28"
+  },
+  "arco-design::Input": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/input.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/input",
+    "date": "2026-12-28"
+  },
+  "arco-design::Input number": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/input-number.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/input-number",
+    "date": "2026-12-28"
+  },
+  "arco-design::Link": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/link.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/link",
+    "date": "2026-12-28"
+  },
+  "arco-design::List": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/list.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/list",
+    "date": "2026-12-28"
+  },
+  "arco-design::Menu": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/menu.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/menu",
+    "date": "2026-12-28"
+  },
+  "arco-design::Message": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/message.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/message",
+    "date": "2026-12-28"
+  },
+  "arco-design::Modal": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/modal.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/modal",
+    "date": "2026-12-28"
+  },
+  "arco-design::Notification": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/notification.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/notification",
+    "date": "2026-12-28"
+  },
+  "arco-design::Page header": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/page-header.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/page-header",
+    "date": "2026-12-28"
+  },
+  "arco-design::Pagination": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/pagination.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/pagination",
+    "date": "2026-12-28"
+  },
+  "arco-design::Popconfirm": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/popconfirm.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/popconfirm",
+    "date": "2026-12-28"
+  },
+  "arco-design::Progress": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/progress.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/progress",
+    "date": "2026-12-28"
+  },
+  "arco-design::Radio": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/radio.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/radio",
+    "date": "2026-12-28"
+  },
+  "arco-design::Select": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/select.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/select",
+    "date": "2026-12-28"
+  },
+  "arco-design::Skeleton": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/skeleton.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/skeleton",
+    "date": "2026-12-28"
+  },
+  "arco-design::Slider": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/slider.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/slider",
+    "date": "2026-12-28"
+  },
+  "arco-design::Spin": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/spin.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/spin",
+    "date": "2026-12-28"
+  },
+  "arco-design::Steps": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/steps.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/steps",
+    "date": "2026-12-28"
+  },
+  "arco-design::Switch": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/switch.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/switch",
+    "date": "2026-12-28"
+  },
+  "arco-design::Table": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/table.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/table",
+    "date": "2026-12-28"
+  },
+  "arco-design::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/tabs.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/tabs",
+    "date": "2026-12-28"
+  },
+  "arco-design::Tag": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/tag.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/tag",
+    "date": "2026-12-28"
+  },
+  "arco-design::Time picker": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/time-picker.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/time-picker",
+    "date": "2026-12-28"
+  },
+  "arco-design::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/tooltip",
+    "date": "2026-12-28"
+  },
+  "arco-design::Upload": {
+    "status": "ok",
+    "image": "/component-covers/arco-design/upload.webp",
+    "background": "#ffffff",
+    "url": "https://arco.design/react/en-US/components/upload",
+    "date": "2026-12-28"
+  },
   "astryx::Avatar": {
     "status": "ok",
     "image": "/component-covers/astryx/avatar.webp",
@@ -1228,6 +1536,250 @@
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/tutorial-panel/",
     "date": "2026-12-25"
+  },
+  "backstage-ui::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/accordion.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/accordion",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Alert": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/alert.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/alert",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/avatar.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/avatar",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Badge": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/badge.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/badge",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Button": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/button.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/button",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Card": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/card.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/card",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/checkbox.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/checkbox",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Combobox": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/combobox.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/combobox",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Date picker": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/date-picker.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/date-picker",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Date range picker": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/date-range-picker.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/date-range-picker",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Dialog": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/dialog.webp",
+    "background": "#ffffff",
+    "url": "https://ui.backstage.io/components/dialog",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Empty state": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/empty-state.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/empty-state",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Grid": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/grid.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/grid",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Header": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/header.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/header",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Link": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/link.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/link",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::List": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/list.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/list",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Menu": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/menu.webp",
+    "background": "#ffffff",
+    "url": "https://ui.backstage.io/components/menu",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Number field": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/number-field.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/number-field",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Password field": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/password-field.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/password-field",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Plugin header": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/plugin-header.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/plugin-header",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Radio group": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/radio-group.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/radio-group",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Search field": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/search-field.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/search-field",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Select": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/select.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/select",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Separator": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/separator.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/separator",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Skeleton": {
+    "status": "rejected",
+    "reason": "blank",
+    "url": "https://ui.backstage.io/components/skeleton",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Slider": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/slider.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/slider",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Switch": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/switch.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/switch",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Table": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/table.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/table",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/tabs.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/tabs",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Tag group": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/tag-group.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/tag-group",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Text area field": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/text-area-field.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/text-area-field",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Text field": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/text-field.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/text-field",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Toggle button": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/toggle-button.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/toggle-button",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://ui.backstage.io/components/tooltip",
+    "date": "2026-12-28"
+  },
+  "backstage-ui::Visually hidden": {
+    "status": "ok",
+    "image": "/component-covers/backstage-ui/visually-hidden.webp",
+    "background": "#f5f5f5",
+    "url": "https://ui.backstage.io/components/visually-hidden",
+    "date": "2026-12-28"
   },
   "bold-bridge-design-system::Accordion": {
     "status": "no-demo",
@@ -3257,6 +3809,488 @@
     "url": "https://boundless.js.org/Radio",
     "date": "2026-12-25"
   },
+  "fremtind-jokul::Autosuggest": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/autosuggest.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/autosuggest",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Breadcrumbs": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/breadcrumbs.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/breadcrumbs",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Button": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/button.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/button",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Card": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/card.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/card",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/checkbox.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/checkbox",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Checkbox panel": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/checkbox-panel.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/checkbox-panel",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Chip": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/chip.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/chip",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Combobox": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/combobox.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/combobox",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Date input": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/date-input.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/date-input",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Description list": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/description-list.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/description-list",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Expander": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/expander.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/expander",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::File input": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/file-input.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/file-input",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Icons": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/icons.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/icons",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Image": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/image.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/image",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Link": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/link.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/link",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Link list": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/link-list.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/link-list",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::List": {
+    "status": "rejected",
+    "reason": "text",
+    "url": "https://jokul.fremtind.no/komponenter/list",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Loader": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/loader.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/loader",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Logo": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/logo.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/logo",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Menu": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/menu.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/menu",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Message": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/message.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/message",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Modal": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/modal.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/modal",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Nav link": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/nav-link.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/nav-link",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Number input": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/number-input.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/number-input",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Pagination": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/pagination.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/pagination",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Progress bar": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/progress-bar.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/progress-bar",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Radio panel": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/radio-panel.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/radio-panel",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Search": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/search.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/search",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Segmented control": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/segmented-control.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/segmented-control",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Select": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/select.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/select",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Summary table": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/summary-table.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/summary-table",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::System message": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/system-message.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/system-message",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Table": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/table.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/table",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/tabs.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/tabs",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Tag": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/tag.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/tag",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Text area": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/text-area.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/text-area",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Text input": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/text-input.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/text-input",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Title": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/title.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/title",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Toast": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/toast.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/toast",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Toggle switch": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/toggle-switch.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/toggle-switch",
+    "date": "2026-12-28"
+  },
+  "fremtind-jokul::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/fremtind-jokul/tooltip.webp",
+    "background": "#f3f0ed",
+    "url": "https://jokul.fremtind.no/komponenter/tooltip",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/accordion.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/accordion/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/avatar/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Button": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/button.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/button/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/checkbox/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Country phone": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/country-phone.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/country-phone/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Data table": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/data-table.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/data-table/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Datepicker": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/datepicker.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/datepicker/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::File uploader": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/file-uploader.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/file-uploader/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Form": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/form.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/form/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Icon": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/icon.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/icon/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Inline message": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/inline-message.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/inline-message/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Input": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/input.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/input/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Kebab menu": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/kebab-menu.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/kebab-menu/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Modal": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/modal.webp",
+    "background": "#8899a6",
+    "url": "https://crayons.freshworks.com/components/core/modal/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Options list": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/options-list.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/options-list/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Pagination": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/pagination.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/pagination/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Pill": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/pill.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/pill/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Progress loader": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/progress-loader.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/progress-loader/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Radio": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/radio.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/radio/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Select": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/select.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/select/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Skeleton": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/skeleton.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/skeleton/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Spinner": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/spinner.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/spinner/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/tabs.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/tabs/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Tag": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/tag.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/tag/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Timepicker": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/timepicker.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/timepicker/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Toast": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/toast.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/toast/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Toggle": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/toggle.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/toggle/",
+    "date": "2026-12-28"
+  },
+  "freshworks-crayons::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/freshworks-crayons/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://crayons.freshworks.com/components/core/tooltip/",
+    "date": "2026-12-28"
+  },
   "github-primer::Action list": {
     "status": "ok",
     "image": "/component-covers/github-primer/action-list.webp",
@@ -4722,6 +5756,306 @@
     "image": "/component-covers/innovaccer-masala/tooltip.webp",
     "background": "#ffffff",
     "url": "https://design.innovaccer.com/components/tooltip/usage/",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Alert": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/alert.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Alert",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Avatar",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Badge": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/badge.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Badge",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Breadcrumb": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/breadcrumb.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Breadcrumb",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Button": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/button.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Button",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Calendar": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/calendar.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Calendar",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Checkbox",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Checkbox group": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/checkbox-group.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/CheckboxGroup",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Close button": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/close-button.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/CloseButton",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Date input2": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/date-input2.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/DateInput2",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Date time input": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/date-time-input.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/DateTimeInput",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::File drop": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/file-drop.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/FileDrop",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Grid": {
+    "status": "rejected",
+    "reason": "text",
+    "url": "https://instructure.design/Grid",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Heading": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/heading.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Heading",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Img": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/img.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Img",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::In place edit": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/in-place-edit.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/InPlaceEdit",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Link": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/link.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Link",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::List": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/list.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/List",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Menu": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/menu.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Menu",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Modal": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/modal.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Modal",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Number input": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/number-input.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/NumberInput",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Pagination": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/pagination.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Pagination",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Pill": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/pill.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Pill",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Progress bar": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/progress-bar.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/ProgressBar",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Progress circle": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/progress-circle.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/ProgressCircle",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Radio input group": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/radio-input-group.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/RadioInputGroup",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Range input": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/range-input.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/RangeInput",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Select": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/select.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Select",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Side nav bar": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/side-nav-bar.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/SideNavBar",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Simple select": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/simple-select.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/SimpleSelect",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Skeleton loader": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/skeleton-loader.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/SkeletonLoader",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Source code editor": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/source-code-editor.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/SourceCodeEditor",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Spinner": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/spinner.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Spinner",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Table": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/table.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Table",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/tabs.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Tabs",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Tag": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/tag.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Tag",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Text area": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/text-area.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/TextArea",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Text input": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/text-input.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/TextInput",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Time select": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/time-select.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/TimeSelect",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Toggle details": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/toggle-details.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/ToggleDetails",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Tooltip",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Top nav bar": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/top-nav-bar.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/TopNavBar",
+    "date": "2026-12-28"
+  },
+  "instructure-ui::Tray": {
+    "status": "ok",
+    "image": "/component-covers/instructure-ui/tray.webp",
+    "background": "#ffffff",
+    "url": "https://instructure.design/Tray",
     "date": "2026-12-28"
   },
   "juspay-blend::Accordion": {
@@ -6872,6 +8206,244 @@
     "background": "#ffffff",
     "url": "https://designsystem.ny.gov/components/tooltip/",
     "date": "2026-12-25"
+  },
+  "newskit::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/newskit/accordion.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/accordion/",
+    "date": "2026-12-28"
+  },
+  "newskit::Banner": {
+    "status": "ok",
+    "image": "/component-covers/newskit/banner.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/banner/",
+    "date": "2026-12-28"
+  },
+  "newskit::Breadcrumbs": {
+    "status": "ok",
+    "image": "/component-covers/newskit/breadcrumbs.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/breadcrumbs/",
+    "date": "2026-12-28"
+  },
+  "newskit::Button": {
+    "status": "ok",
+    "image": "/component-covers/newskit/button.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/button/",
+    "date": "2026-12-28"
+  },
+  "newskit::Card": {
+    "status": "ok",
+    "image": "/component-covers/newskit/card.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/card-composable/",
+    "date": "2026-12-28"
+  },
+  "newskit::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/newskit/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/checkbox/",
+    "date": "2026-12-28"
+  },
+  "newskit::Divider": {
+    "status": "ok",
+    "image": "/component-covers/newskit/divider.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/divider/",
+    "date": "2026-12-28"
+  },
+  "newskit::Drawer": {
+    "status": "ok",
+    "image": "/component-covers/newskit/drawer.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/drawer/",
+    "date": "2026-12-28"
+  },
+  "newskit::Flag": {
+    "status": "ok",
+    "image": "/component-covers/newskit/flag.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/flag/",
+    "date": "2026-12-28"
+  },
+  "newskit::Form": {
+    "status": "ok",
+    "image": "/component-covers/newskit/form.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/form/",
+    "date": "2026-12-28"
+  },
+  "newskit::Grid": {
+    "status": "ok",
+    "image": "/component-covers/newskit/grid.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/grid-layout/",
+    "date": "2026-12-28"
+  },
+  "newskit::Headline": {
+    "status": "ok",
+    "image": "/component-covers/newskit/headline.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/headline/",
+    "date": "2026-12-28"
+  },
+  "newskit::Icons": {
+    "status": "ok",
+    "image": "/component-covers/newskit/icons.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/icons/",
+    "date": "2026-12-28"
+  },
+  "newskit::Image": {
+    "status": "ok",
+    "image": "/component-covers/newskit/image.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/image/",
+    "date": "2026-12-28"
+  },
+  "newskit::Inline message": {
+    "status": "ok",
+    "image": "/component-covers/newskit/inline-message.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/inline-message/",
+    "date": "2026-12-28"
+  },
+  "newskit::Link": {
+    "status": "ok",
+    "image": "/component-covers/newskit/link.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/link/",
+    "date": "2026-12-28"
+  },
+  "newskit::Menu": {
+    "status": "ok",
+    "image": "/component-covers/newskit/menu.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/menu/",
+    "date": "2026-12-28"
+  },
+  "newskit::Modal": {
+    "status": "ok",
+    "image": "/component-covers/newskit/modal.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/modal/",
+    "date": "2026-12-28"
+  },
+  "newskit::Ordered list": {
+    "status": "ok",
+    "image": "/component-covers/newskit/ordered-list.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/ordered-list/",
+    "date": "2026-12-28"
+  },
+  "newskit::Pagination": {
+    "status": "ok",
+    "image": "/component-covers/newskit/pagination.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/pagination/",
+    "date": "2026-12-28"
+  },
+  "newskit::Progress indicator": {
+    "status": "ok",
+    "image": "/component-covers/newskit/progress-indicator.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/progress-indicator/",
+    "date": "2026-12-28"
+  },
+  "newskit::Radio button": {
+    "status": "ok",
+    "image": "/component-covers/newskit/radio-button.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/radio-button/",
+    "date": "2026-12-28"
+  },
+  "newskit::Select": {
+    "status": "ok",
+    "image": "/component-covers/newskit/select.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/select/",
+    "date": "2026-12-28"
+  },
+  "newskit::Slider": {
+    "status": "ok",
+    "image": "/component-covers/newskit/slider.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/slider/",
+    "date": "2026-12-28"
+  },
+  "newskit::Structured list": {
+    "status": "ok",
+    "image": "/component-covers/newskit/structured-list.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/structured-list/",
+    "date": "2026-12-28"
+  },
+  "newskit::Switch": {
+    "status": "ok",
+    "image": "/component-covers/newskit/switch.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/switch/",
+    "date": "2026-12-28"
+  },
+  "newskit::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/newskit/tabs.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/tabs/",
+    "date": "2026-12-28"
+  },
+  "newskit::Tag": {
+    "status": "ok",
+    "image": "/component-covers/newskit/tag.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/tag/",
+    "date": "2026-12-28"
+  },
+  "newskit::Text area": {
+    "status": "ok",
+    "image": "/component-covers/newskit/text-area.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/text-area/",
+    "date": "2026-12-28"
+  },
+  "newskit::Text field": {
+    "status": "ok",
+    "image": "/component-covers/newskit/text-field.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/text-field/",
+    "date": "2026-12-28"
+  },
+  "newskit::Title bar": {
+    "status": "ok",
+    "image": "/component-covers/newskit/title-bar.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/title-bar/",
+    "date": "2026-12-28"
+  },
+  "newskit::Toast": {
+    "status": "ok",
+    "image": "/component-covers/newskit/toast.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/toast/",
+    "date": "2026-12-28"
+  },
+  "newskit::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/newskit/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/tooltip/",
+    "date": "2026-12-28"
+  },
+  "newskit::Unordered list": {
+    "status": "ok",
+    "image": "/component-covers/newskit/unordered-list.webp",
+    "background": "#ffffff",
+    "url": "https://newskit.co.uk/components/unordered-list/",
+    "date": "2026-12-28"
   },
   "nhs-uk-service-manual::A to z page": {
     "status": "ok",
@@ -10867,6 +12439,243 @@
     "url": "https://www.designsystem.tech.gov.sg/components/tooltip",
     "date": "2026-12-25"
   },
+  "talend-coral::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/accordion.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/navigation-accordion--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Badge": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/badge.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/messaging-badge--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Breadcrumbs": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/breadcrumbs.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/navigation-breadcrumbs--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Button": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/button.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/clickable-button--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Card": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/card.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/layout-card--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-checkbox--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Combobox": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/combobox.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-combobox--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Date": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/date.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-date--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Divider": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/divider.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/navigation-divider--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Dropdown": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/dropdown.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/clickable-dropdown--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Empty state": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/empty-state.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/feedback-emptystate--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::File": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/file.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-file--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Floating drawer": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/floating-drawer.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/navigation-floatingdrawer--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Form": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/form.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-form--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Icon": {
+    "status": "rejected",
+    "reason": "review",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/icons-icon--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Inline message": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/inline-message.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/messaging-inlinemessage--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Link": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/link.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/clickable-link--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Loading": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/loading.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/feedback-loading--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Message": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/message.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/messaging-message--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Modal": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/modal.webp",
+    "background": "#cdcfd0",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/layout-modal--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Radio": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/radio.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-radio--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Rich radio button": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/rich-radio-button.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-richradiobutton--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Search": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/search.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-search--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Select": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/select.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-select--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Skeleton": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/skeleton.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/feedback-skeleton--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Status": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/status.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/feedback-status--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Stepper": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/stepper.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/navigation-stepper-stepper--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Switch": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/switch.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-switch--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/tabs.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/navigation-tabs--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Tag": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/tag.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/messaging-tag--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Text": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/text.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-text--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Time": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/time.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-time--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Toggle switch": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/toggle-switch.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/form-fields-toggleswitch--docs",
+    "date": "2026-12-28"
+  },
+  "talend-coral::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/talend-coral/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://talend.github.io/ui/main/design-system/?path=/docs/messaging-tooltip--docs",
+    "date": "2026-12-28"
+  },
   "the-guardian-source::Accordion": {
     "status": "ok",
     "image": "/component-covers/the-guardian-source/accordion.webp",
@@ -11727,6 +13536,258 @@
     "url": "https://www.ux4g.gov.in/components/tooltip",
     "date": "2026-12-28"
   },
+  "vaadin::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/accordion.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/accordion",
+    "date": "2026-12-28"
+  },
+  "vaadin::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/avatar",
+    "date": "2026-12-28"
+  },
+  "vaadin::Badge": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/badge.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/badge",
+    "date": "2026-12-28"
+  },
+  "vaadin::Breadcrumbs": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/breadcrumbs.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/breadcrumbs",
+    "date": "2026-12-28"
+  },
+  "vaadin::Button": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/button.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/button",
+    "date": "2026-12-28"
+  },
+  "vaadin::Card": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/card.webp",
+    "background": "#f5f8fd",
+    "url": "https://vaadin.com/docs/latest/components/card",
+    "date": "2026-12-28"
+  },
+  "vaadin::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/checkbox",
+    "date": "2026-12-28"
+  },
+  "vaadin::Combo box": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/combo-box.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/combo-box",
+    "date": "2026-12-28"
+  },
+  "vaadin::Confirm dialog": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/confirm-dialog.webp",
+    "background": "#dbdfe4",
+    "url": "https://vaadin.com/docs/latest/components/confirm-dialog",
+    "date": "2026-12-28"
+  },
+  "vaadin::Context menu": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/context-menu.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/context-menu",
+    "date": "2026-12-28"
+  },
+  "vaadin::Date picker": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/date-picker.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/date-picker",
+    "date": "2026-12-28"
+  },
+  "vaadin::Date time picker": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/date-time-picker.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/date-time-picker",
+    "date": "2026-12-28"
+  },
+  "vaadin::Details": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/details.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/details",
+    "date": "2026-12-28"
+  },
+  "vaadin::Dialog": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/dialog.webp",
+    "background": "#dbdfe4",
+    "url": "https://vaadin.com/docs/latest/components/dialog",
+    "date": "2026-12-28"
+  },
+  "vaadin::Email field": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/email-field.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/email-field",
+    "date": "2026-12-28"
+  },
+  "vaadin::Grid": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/grid.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/grid",
+    "date": "2026-12-28"
+  },
+  "vaadin::Icons": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/icons.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/icons",
+    "date": "2026-12-28"
+  },
+  "vaadin::List box": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/list-box.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/list-box",
+    "date": "2026-12-28"
+  },
+  "vaadin::Menu bar": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/menu-bar.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/menu-bar",
+    "date": "2026-12-28"
+  },
+  "vaadin::Multi select combo box": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/multi-select-combo-box.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/multi-select-combo-box",
+    "date": "2026-12-28"
+  },
+  "vaadin::Notification": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/notification.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/notification",
+    "date": "2026-12-28"
+  },
+  "vaadin::Number field": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/number-field.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/number-field",
+    "date": "2026-12-28"
+  },
+  "vaadin::Password field": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/password-field.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/password-field",
+    "date": "2026-12-28"
+  },
+  "vaadin::Progress bar": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/progress-bar.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/progress-bar",
+    "date": "2026-12-28"
+  },
+  "vaadin::Radio button": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/radio-button.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/radio-button",
+    "date": "2026-12-28"
+  },
+  "vaadin::Select": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/select.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/select",
+    "date": "2026-12-28"
+  },
+  "vaadin::Side nav": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/side-nav.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/side-nav",
+    "date": "2026-12-28"
+  },
+  "vaadin::Slider": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/slider.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/slider",
+    "date": "2026-12-28"
+  },
+  "vaadin::Switch": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/switch.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/switch",
+    "date": "2026-12-28"
+  },
+  "vaadin::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/tabs.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/tabs",
+    "date": "2026-12-28"
+  },
+  "vaadin::Text area": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/text-area.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/text-area",
+    "date": "2026-12-28"
+  },
+  "vaadin::Text field": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/text-field.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/text-field",
+    "date": "2026-12-28"
+  },
+  "vaadin::Time picker": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/time-picker.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/time-picker",
+    "date": "2026-12-28"
+  },
+  "vaadin::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/tooltip",
+    "date": "2026-12-28"
+  },
+  "vaadin::Tree grid": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/tree-grid.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/tree-grid",
+    "date": "2026-12-28"
+  },
+  "vaadin::Upload": {
+    "status": "ok",
+    "image": "/component-covers/vaadin/upload.webp",
+    "background": "#ffffff",
+    "url": "https://vaadin.com/docs/latest/components/upload",
+    "date": "2026-12-28"
+  },
   "visa-product-design-system::Accordion": {
     "status": "ok",
     "image": "/component-covers/visa-product-design-system/accordion.webp",
@@ -12327,6 +14388,230 @@
     "background": "#ffffff",
     "url": "https://designsystem.wmca.org.uk/components/tag",
     "date": "2026-12-25"
+  },
+  "wonderflow-wanda::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/accordion.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/actions/accordion",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Autocomplete": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/autocomplete.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/inputs/autocomplete",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/widgets/avatar",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Button": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/button.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/actions/button",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Card": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/card.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/layouts/card",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Chip": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/chip.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/widgets/chip",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Circular progress": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/circular-progress.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/loading/circular-progress",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Disclosure": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/disclosure.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/actions/disclosure",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Drawer": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/drawer.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/dialogs/drawer",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Expander": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/expander.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/actions/expander",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Grid": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/grid.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/layouts/grid",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Info state": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/info-state.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/dialogs/info-state",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Linear progress": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/linear-progress.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/loading/linear-progress",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::List": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/list.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/typography/list",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Menu": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/menu.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/navigation/menu",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Modal": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/modal.webp",
+    "background": "#fefefe",
+    "url": "https://design.wonderflow.ai/get-started/components/dialogs/modal",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Pagination": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/pagination.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/navigation/pagination",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Product card": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/product-card.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/layouts/product-card",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Select": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/select.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/inputs/select",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Selection controls": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/selection-controls.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/inputs/selection-controls",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Separator": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/separator.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/layouts/separator",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Skeleton": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/skeleton.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/loading/skeleton",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Slider": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/slider.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/inputs/slider",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Snackbar": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/snackbar.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/dialogs/snackbar",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Spinner": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/spinner.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/loading/spinner",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Split button": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/split-button.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/actions/split-button",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Symbol": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/symbol.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/widgets/symbol",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Tab": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/tab.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/navigation/tab",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Table": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/table.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/layouts/table",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Textfield": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/textfield.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/inputs/textfield",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Toggle button": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/toggle-button.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/actions/toggle-button",
+    "date": "2026-12-28"
+  },
+  "wonderflow-wanda::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/wonderflow-wanda/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://design.wonderflow.ai/get-started/components/dialogs/tooltip",
+    "date": "2026-12-28"
   },
   "zendesk-garden::Accordion": {
     "status": "ok",

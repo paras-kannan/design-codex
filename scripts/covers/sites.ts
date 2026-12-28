@@ -12,8 +12,8 @@ export type SiteRule = {
   allowPaths?: string[];
   /** The exact component pages, when the docs menu is not in the HTML or lists too many internal parts. Relative to docsUrl. */
   pages?: string[] | Record<string, string>;
-  /** The site answers 404 on pages that do exist, because one script draws them all. */
-  ignore404?: boolean;
+  /** The site answers with this error code on pages that do open in a browser. */
+  ignoreStatus?: number;
   /** Page listing every component with a picture. Covers come from the picture that links to each component. */
   coversPage?: string;
   /** What this system calls a component, keyed by our component slug, when the name is not a general alias. */
@@ -39,6 +39,8 @@ export type SiteRule = {
     demo?: string;
     /** Open the component before capture, for menus and overlays. Uses the first button in the demo, or its center for a right click. */
     open?: "click" | "hover" | "rightclick" | "focus";
+    /** What to click or hover inside the demo, when it is not the first button. */
+    trigger?: string;
     /** Capture only this opened element, with the rest of the page hidden behind it. */
     shot?: string;
     /** Freeze the demo animation at this many milliseconds. */
@@ -139,7 +141,7 @@ export const SITES: Record<string, SiteRule> = {
   "deque-cauldron": {
     docsUrl: "https://cauldron.dequelabs.com/components/",
     pages: ["Accordion", "ActionList", "ActionMenu", "Address", "Alert", "Badge", "BottomSheet", "Breadcrumb", "Button", "Checkbox", "Code", "Combobox", "CopyButton", "DescriptionList", "Drawer", "EmptyState", "FieldGroup", "Icon", "IconButton", "ImpactBadge", "Link", "Listbox", "Loader", "LoaderOverlay", "MetadataList", "Modal", "NavBar", "Notice", "Offscreen", "PageHeader", "Pagination", "Panel", "ProgressBar", "RadioGroup", "RadioCardGroup", "SearchField", "SectionHeader", "Select", "SkipLink", "Stepper", "Table", "Tabs", "Tag", "TagButton", "TextField", "Toast", "Tooltip", "TopBar", "TwoColumnPanel"],
-    ignore404: true,
+    ignoreStatus: 404,
     demo: ".Component__example__react",
     wait: 1000,
     components: {
@@ -211,6 +213,154 @@ export const SITES: Record<string, SiteRule> = {
       Tooltip: { open: "hover" },
     },
     aliases: { tag: ["chips", "pills"], divider: ["dividers"], "inline-edit": ["inline editable fields"], alert: ["message"], "navigation-system": ["navigation horizontal", "navigation vertical"], "progress-indicator": ["steppers"], "progress-bar": ["progress indicators"], drawer: ["side sheet"], list: ["listbox"] },
+  },
+  newskit: {
+    docsUrl: "https://newskit.co.uk/components/",
+    pages: { "Accordion": "accordion/", "Banner": "banner/", "Breadcrumbs": "breadcrumbs/", "Button": "button/", "Card": "card-composable/", "Checkbox": "checkbox/", "Divider": "divider/", "Drawer": "drawer/", "Flag": "flag/", "Form": "form/", "Grid": "grid-layout/", "Headline": "headline/", "Icons": "icons/", "Image": "image/", "Inline message": "inline-message/", "Link": "link/", "Menu": "menu/", "Modal": "modal/", "Ordered list": "ordered-list/", "Pagination": "pagination/", "Popover": "popover/", "Progress indicator": "progress-indicator/", "Radio button": "radio-button/", "Select": "select/", "Slider": "slider/", "Structured list": "structured-list/", "Switch": "switch/", "Tabs": "tabs/", "Tag": "tag/", "Text area": "text-area/", "Text field": "text-field/", "Title bar": "title-bar/", "Toast": "toast/", "Tooltip": "tooltip/", "Unordered list": "unordered-list/" },
+    demo: "#storybook-root > div",
+    css: "#storybook-root > div { max-width: 640px; }",
+    components: storyPages("https://storybook.newskit.co.uk/", { "Accordion": "accordion--story-accordion-default", "Banner": "banner--story-banner-default", "Breadcrumbs": "breadcrumbs--story-default", "Button": "button--story-button-default", "Card": "cardcomposable--story-default", "Checkbox": "checkbox--story-checkbox-default", "Divider": "divider--story-divider-default", "Drawer": "drawer--story-drawer-default", "Flag": "flag--story-flag-default", "Form": "form--story-form-default", "Grid": "grid-layout--story-responsive-example", "Headline": "headline--story-headline-default", "Icons": "icons--story-default-icons", "Image": "image--story-image-default", "Inline message": "inline-message--story-inline-message-default", "Link": "link--story-link-default", "Menu": "menu--story-menu-default", "Modal": "modal--story-modal-default", "Ordered list": "ordered-list--story-ordered-list-default", "Pagination": "pagination--story-default", "Popover": "popover--story-popover-default", "Progress indicator": "progress-indicator--story-progress-indicator", "Radio button": "radio-button--story-radio-button-default", "Select": "select--story-select-default", "Slider": "slider--story-slider-default", "Structured list": "structured-list--story-structured-list-default", "Switch": "switch--story-switch-default", "Tabs": "tabs--story-tabs-default", "Tag": "tag--story-tag-default", "Text area": "text-area--text-area-sizes", "Text field": "text-field--story-text-field-default", "Title bar": "title-bar--story-title-bar", "Toast": "toast--story-toast-default", "Tooltip": "tooltip--story-tooltip-default", "Unordered list": "unordered-list--story-unordered-list-default" }, "", {
+      Drawer: { open: "click", trigger: "button:has-text('Right')", shot: "[role=dialog]" },
+      Modal: { open: "click", shot: "[role=dialog]" },
+      Popover: { open: "click", shot: "[role=dialog]" },
+      Tooltip: { open: "hover", shot: ".Tooltip" },
+    }),
+    aliases: { badge: ["flag"], alert: ["inline message", "banner"], heading: ["headline"], "progress-indicator": ["progress indicator"], radio: ["radio button"], list: ["structured list", "ordered list", "unordered list"], dialog: ["modal"], icon: ["icons"], "page-header": ["title bar"] },
+  },
+  "freshworks-crayons": {
+    docsUrl: "https://crayons.freshworks.com/components/core/",
+    pages: ["accordion", "avatar", "button", "checkbox", "country-phone", "data-table", "datepicker", "file-uploader", "form", "icon", "inline-message", "input", "kebab-menu", "modal", "options-list", "pagination", "pill", "popover", "progress-loader", "radio", "select", "skeleton", "spinner", "tabs", "tag", "textarea", "timepicker", "toast", "toggle", "tooltip"].map((page) => `${page}/`),
+    demo: ".preview",
+    css: ".seeCode { display: none !important; } .preview { border-color: transparent !important; } .preview:has(fw-tooltip) { padding: 72px 96px 24px !important; } .preview:has(fw-list-options) { min-height: 280px; }",
+    wait: 1500,
+    components: {
+      Modal: { open: "click", shot: "fw-modal, fw-modal .modal" },
+      Toast: { open: "click", shot: "fw-toast, fw-toast-message, fw-toast-message .toast" },
+      "Options list": { open: "click", trigger: "fw-button" },
+      Tooltip: { open: "hover", trigger: "fw-button" },
+    },
+    aliases: { "text-field": ["input", "country phone"], table: ["data table"], "file-upload": ["file uploader"], alert: ["inline message"], "dropdown-menu": ["kebab menu"], dialog: ["modal"], tag: ["pill"], switch: ["toggle"], "progress-bar": ["progress loader"], list: ["options list"], "date-picker": ["datepicker"], "time-picker": ["timepicker"] },
+  },
+  "backstage-ui": {
+    docsUrl: "https://ui.backstage.io/components/",
+    pages: ["accordion", "alert", "avatar", "badge", "button", "button-icon", "button-link", "card", "checkbox", "checkbox-group", "combobox", "date-picker", "date-range-picker", "dialog", "empty-state", "grid", "header", "link", "list", "menu", "number-field", "password-field", "plugin-header", "popover", "radio-group", "search-field", "select", "separator", "skeleton", "slider", "status", "switch", "table", "tabs", "tag-group", "text-area-field", "text-field", "toggle-button", "tooltip", "visually-hidden"],
+    demo: "[class*=previewContent]",
+    css: "[class*=preview] > [class*=_trigger] { display: none !important; } [class*=previewContent], [class*=_preview] { background: #f5f5f5 !important; }",
+    // White fields on a light grey page.
+    threshold: 4,
+    wait: 1000,
+    components: {
+      Dialog: { open: "click", shot: ".bui-Dialog" },
+      Menu: { open: "click", shot: ".bui-MenuPopover" },
+      Popover: { open: "click", shot: ".bui-Popover" },
+      Tooltip: { open: "hover", shot: ".bui-Tooltip" },
+    },
+    aliases: { "page-header": ["header", "plugin header"], "text-field": ["number field", "password field"], "text-area": ["text area field"], divider: ["separator"], tag: ["tag group"], radio: ["radio group"], search: ["search field"], "date-picker": ["date range picker"] },
+  },
+  "arco-design": {
+    docsUrl: "https://arco.design/react/en-US/components/",
+    pages: ["button", "icon", "link", "divider", "grid", "avatar", "badge", "calendar", "card", "carousel", "collapse", "empty", "image", "list", "popover", "table", "tabs", "tag", "tooltip", "tree", "auto-complete", "checkbox", "date-picker", "form", "input", "input-number", "radio", "select", "slider", "switch", "time-picker", "upload", "alert", "drawer", "message", "modal", "notification", "popconfirm", "progress", "spin", "skeleton", "breadcrumb", "dropdown", "menu", "page-header", "pagination", "steps"],
+    demo: ".codebox-wrapper .demo",
+    css: ".codebox-wrapper .demo { border-color: transparent !important; }",
+    wait: 1000,
+    components: {
+      Drawer: { open: "click", shot: ".arco-drawer" },
+      Dropdown: { open: "hover", shot: ".arco-dropdown-menu" },
+      Message: { open: "click", shot: ".arco-message" },
+      Modal: { open: "click", shot: ".arco-modal" },
+      Notification: { open: "click", shot: ".arco-notification" },
+      Popconfirm: { open: "click", shot: ".arco-popconfirm-content" },
+      Popover: { open: "hover", shot: ".arco-popover-content" },
+      Tooltip: { open: "hover", trigger: "span", shot: ".arco-tooltip-content" },
+    },
+    aliases: { accordion: ["collapse"], "empty-state": ["empty"], combobox: ["auto complete"], "text-field": ["input", "input number"], "file-upload": ["upload"], toast: ["message", "notification"], dialog: ["modal", "popconfirm"], "progress-bar": ["progress"], spinner: ["spin"], "progress-indicator": ["steps"], "dropdown-menu": ["dropdown"] },
+  },
+  "talend-coral": {
+    docsUrl: "https://talend.github.io/ui/main/design-system/",
+    pages: { "Accordion": "?path=/docs/navigation-accordion--docs", "Badge": "?path=/docs/messaging-badge--docs", "Breadcrumbs": "?path=/docs/navigation-breadcrumbs--docs", "Button": "?path=/docs/clickable-button--docs", "Button icon": "?path=/docs/clickable-buttonicon--docs", "Card": "?path=/docs/layout-card--docs", "Checkbox": "?path=/docs/form-fields-checkbox--docs", "Combobox": "?path=/docs/form-fields-combobox--docs", "Date": "?path=/docs/form-fields-date--docs", "Divider": "?path=/docs/navigation-divider--docs", "Dropdown": "?path=/docs/clickable-dropdown--docs", "Empty state": "?path=/docs/feedback-emptystate--docs", "File": "?path=/docs/form-fields-file--docs", "Floating drawer": "?path=/docs/navigation-floatingdrawer--docs", "Form": "?path=/docs/form-form--docs", "Icon": "?path=/docs/icons-icon--docs", "Inline editing": "?path=/docs/form-inlineediting--docs", "Inline message": "?path=/docs/messaging-inlinemessage--docs", "Link": "?path=/docs/clickable-link--docs", "Loading": "?path=/docs/feedback-loading--docs", "Message": "?path=/docs/messaging-message--docs", "Modal": "?path=/docs/layout-modal--docs", "Popover": "?path=/docs/messaging-popover--docs", "Radio": "?path=/docs/form-fields-radio--docs", "Rich radio button": "?path=/docs/form-richradiobutton--docs", "Search": "?path=/docs/form-fields-search--docs", "Select": "?path=/docs/form-fields-select--docs", "Skeleton": "?path=/docs/feedback-skeleton--docs", "Status": "?path=/docs/feedback-status--docs", "Stepper": "?path=/docs/navigation-stepper-stepper--docs", "Switch": "?path=/docs/form-switch--docs", "Tabs": "?path=/docs/navigation-tabs--docs", "Tag": "?path=/docs/messaging-tag--docs", "Text": "?path=/docs/form-fields-text--docs", "Textarea": "?path=/docs/form-fields-textarea--docs", "Time": "?path=/docs/form-fields-time--docs", "Toggle switch": "?path=/docs/form-fields-toggleswitch--docs", "Tooltip": "?path=/docs/messaging-tooltip--docs" },
+    demo: "#storybook-root",
+    // The width limit would cut off an open drawer.
+    css: "#storybook-root:not(:has([role=dialog])) { box-sizing: border-box; width: 640px; padding: 24px; }",
+    wait: 1000,
+    components: storyPages("https://talend.github.io/ui/main/design-system/", { "Accordion": "navigation-accordion--simple-collapsible-panel", "Badge": "messaging-badge--story-badge-value", "Breadcrumbs": "navigation-breadcrumbs--basic", "Button": "clickable-button--primary", "Button icon": "clickable-buttonicon--default", "Card": "layout-card--default-card", "Checkbox": "form-fields-checkbox--basic", "Combobox": "form-fields-combobox--default", "Date": "form-fields-date--date", "Divider": "navigation-divider--default", "Dropdown": "clickable-dropdown--basic", "Empty state": "feedback-emptystate--large", "File": "form-fields-file--file", "Floating drawer": "navigation-floatingdrawer--with-disclosure", "Form": "form-form--default", "Icon": "icons-icon--all-icons", "Inline editing": "form-inlineediting--text", "Inline message": "messaging-inlinemessage--default-demo", "Link": "clickable-link--default", "Loading": "feedback-loading--default", "Message": "messaging-message--default-message-demo", "Modal": "layout-modal--with-disclosure", "Popover": "messaging-popover--default-story", "Radio": "form-fields-radio--basic", "Rich radio button": "form-richradiobutton--default-story", "Search": "form-fields-search--search", "Select": "form-fields-select--select", "Skeleton": "feedback-skeleton--skeleton-paragraph-story", "Status": "feedback-status--successful", "Stepper": "navigation-stepper-stepper--horizontal", "Switch": "form-switch--default", "Tabs": "navigation-tabs--styles", "Tag": "messaging-tag--default", "Text": "form-fields-text--text", "Textarea": "form-fields-textarea--textarea", "Time": "form-fields-time--time", "Toggle switch": "form-fields-toggleswitch--toggle-switch-inline", "Tooltip": "messaging-tooltip--top" }, "", {
+      Dropdown: { open: "click", shot: "[role=menu]" },
+      "Floating drawer": { open: "click", shot: "[role=dialog]" },
+      Modal: { open: "click", shot: "[role=dialog]" },
+      Popover: { open: "click", shot: "[role=dialog]" },
+      Tooltip: { open: "hover", shot: "[role=tooltip]" },
+    }, ""),
+    // The icon pictures do not load in the public docs.
+    reject: ["Icon"],
+    aliases: { "date-picker": ["date"], "time-picker": ["time"], "text-field": ["text"], "file-upload": ["file"], "dropdown-menu": ["dropdown"], drawer: ["floating drawer"], alert: ["inline message", "message"], dialog: ["modal"], switch: ["toggle switch"], radio: ["rich radio button"], spinner: ["loading"], "progress-indicator": ["stepper"], badge: ["status"] },
+  },
+  "fremtind-jokul": {
+    docsUrl: "https://jokul.fremtind.no/komponenter/",
+    pages: ["autosuggest", "breadcrumbs", "button", "card", "checkbox", "checkbox-panel", "chip", "combobox", "date-input", "description-list", "expander", "file-input", "icon-button", "icons", "image", "link", "link-list", "list", "loader", "logo", "menu", "message", "modal", "nav-link", "number-input", "pagination", "popover", "progress-bar", "radio-button", "radio-panel", "search", "segmented-control", "select", "summary-table", "system-message", "table", "tabs", "tag", "text-area", "text-input", "title", "toast", "toggle-switch", "tooltip"],
+    // The server answers 500, but the pages open and work.
+    ignoreStatus: 500,
+    // Each page shows its Storybook example in a frame.
+    frame: "iframe[src*='fremtind.github.io']",
+    demo: "#storybook-root",
+    css: ".jkl-logo { width: 320px; height: auto !important; }",
+    wait: 2000,
+    components: {
+      Toast: { open: "click" },
+      ...storyPages("https://fremtind.github.io/jokul/latest/", { Expander: "expander--standalone-in-card", List: "list-ordered-list--ordered-list", Logo: "logo-logo--logo", Menu: "menu-menu--standard", Modal: "modal--bekreft-kansellering", Tooltip: "tooltip--tooltip" }, "", {
+        Menu: { open: "click", shot: "[role=menu]" },
+        // Opens by itself.
+        Modal: { shot: ".jkl-modal" },
+        Tooltip: { open: "hover", shot: "[role=tooltip]" },
+      }, "komponenter-"),
+    },
+    aliases: { accordion: ["expander"], combobox: ["autosuggest"], tag: ["chip"], "date-picker": ["date input"], "file-upload": ["file input"], icon: ["icons"], alert: ["message", "system message"], dialog: ["modal"], radio: ["radio panel"], checkbox: ["checkbox panel"], switch: ["toggle switch"], table: ["summary table"], spinner: ["loader"], heading: ["title"], list: ["link list", "description list"], "text-field": ["number input", "text input"], tabs: ["segmented control"], "navigation-system": ["nav link"] },
+  },
+  "wonderflow-wanda": {
+    docsUrl: "https://design.wonderflow.ai/get-started/components/",
+    pages: ["actions/accordion", "actions/button", "actions/disclosure", "actions/expander", "actions/icon-button", "actions/split-button", "actions/toggle-button", "dialogs/drawer", "dialogs/info-state", "dialogs/modal", "dialogs/popover", "dialogs/snackbar", "dialogs/tooltip", "inputs/autocomplete", "inputs/input-group", "inputs/select", "inputs/selection-controls", "inputs/slider", "inputs/textfield", "layouts/card", "layouts/grid", "layouts/product-card", "layouts/separator", "layouts/table", "loading/circular-progress", "loading/linear-progress", "loading/skeleton", "loading/spinner", "navigation/menu", "navigation/pagination", "navigation/tab", "typography/list", "widgets/avatar", "widgets/chip", "widgets/datetime", "widgets/symbol"],
+    demo: "[class*=LiveArea]",
+    css: "[class*=LiveArea] { background: #ffffff !important; border-color: transparent !important; } [class*=LiveArea] > [class*=LinearProgress] { flex: none; width: 320px; }",
+    wait: 1000,
+    components: {
+      Drawer: { open: "click", shot: "[class*=drawer_Content]" },
+      Modal: { open: "click", shot: "[class*=modal_Container]" },
+      Popover: { open: "click" },
+      Tooltip: { open: "hover", trigger: "[aria-describedby]", shot: "[role=tooltip]" },
+    },
+    aliases: { "empty-state": ["info state"], toast: ["snackbar"], combobox: ["autocomplete"], checkbox: ["selection controls"], radio: ["selection controls"], switch: ["selection controls"], "text-field": ["textfield"], divider: ["separator"], "progress-indicator": ["circular progress"], "progress-bar": ["linear progress"], tabs: ["tab"], tag: ["chip"], icon: ["symbol"], dialog: ["modal"], accordion: ["disclosure", "expander"] },
+  },
+  "instructure-ui": {
+    docsUrl: "https://instructure.design/",
+    pages: ["Alert", "Avatar", "Badge", "Breadcrumb", "Button", "Calendar", "Checkbox", "CheckboxGroup", "CloseButton", "DateInput2", "DateTimeInput", "Drilldown", "FileDrop", "Grid", "Heading", "IconButton", "Img", "InPlaceEdit", "Link", "List", "Menu", "Modal", "NumberInput", "Pagination", "Pill", "Popover", "ProgressBar", "ProgressCircle", "RadioInputGroup", "RangeInput", "Select", "SideNavBar", "SimpleSelect", "SkeletonLoader", "SourceCodeEditor", "Spinner", "Table", "Tabs", "Tag", "TextArea", "TextInput", "TimeSelect", "ToggleDetails", "Tooltip", "TopNavBar", "Tray"],
+    // One script draws every page, so the server answers 404 even though the page is there.
+    ignoreStatus: 404,
+    demo: "[class*=playground] [class*=preview]",
+    wait: 1500,
+    components: {
+      Menu: { open: "click", shot: "[role=menu]" },
+      Modal: { open: "click", shot: "[role=dialog]" },
+      Popover: { open: "click" },
+      // Another example keeps its tooltip open further down the page.
+      Tooltip: { open: "hover", shot: "[class*=contextView__content]:has-text('Hello')" },
+      "Top nav bar": { open: "click", shot: "[role=dialog]" },
+      Tray: { open: "click", shot: "[role=dialog]" },
+    },
+    aliases: { accordion: ["toggle details"], tag: ["pill"], drawer: ["tray"], dialog: ["modal"], image: ["img"], "inline-edit": ["in place edit"], "file-upload": ["file drop"], "date-picker": ["date input2", "date input", "date time input", "calendar"], "time-picker": ["time select"], "code-block": ["source code editor"], skeleton: ["skeleton loader"], "progress-indicator": ["progress circle"], radio: ["radio input group"], slider: ["range input"], "text-field": ["number input", "text input"], "navigation-system": ["side nav bar", "top nav bar"], checkbox: ["checkbox group"] },
+  },
+  vaadin: {
+    docsUrl: "https://vaadin.com/docs/latest/components/",
+    pages: ["accordion", "avatar", "badge", "breadcrumbs", "button", "card", "checkbox", "combo-box", "confirm-dialog", "context-menu", "date-picker", "date-time-picker", "details", "dialog", "email-field", "grid", "icons", "list-box", "menu-bar", "multi-select-combo-box", "notification", "number-field", "password-field", "popover", "progress-bar", "radio-button", "select", "side-nav", "slider", "switch", "tabs", "text-area", "text-field", "time-picker", "tooltip", "tree-grid", "upload"],
+    demo: ".code-example [class*=_render_]",
+    // The theme switch floats over the corner of each example.
+    css: "[class*=_topControls_] { display: none !important; } .code-example, .code-example [class*=_render_] { border-color: transparent !important; } [class*=_render_]:has(tooltip-basic-tsx-imported) { min-height: 140px !important; }",
+    wait: 2000,
+    components: {
+      "Context menu": { open: "rightclick" },
+      // Shown in a frame on the docs page, where it opens by itself.
+      Notification: { page: "https://vaadin.com/docs/latest/example?embed=notification-basic-wc.js&import=component/notification/notification-basic.ts,component/notification/react/notification-basic.tsx&theme=lumo", demo: "body", shot: "vaadin-notification-card" },
+      Popover: { open: "click" },
+      Tooltip: { open: "hover", trigger: "vaadin-text-field" },
+    },
+    aliases: { table: ["grid", "tree grid"], accordion: ["details"], toast: ["notification"], dialog: ["confirm dialog"], menu: ["menu bar", "context menu"], combobox: ["combo box", "multi select combo box"], "text-field": ["email field", "number field", "password field"], "date-picker": ["date time picker"], icon: ["icons"], list: ["list box"], radio: ["radio button"], "navigation-system": ["side nav"], "file-upload": ["upload"], grid: [] },
   },
   "juspay-blend": {
     docsUrl: "https://blend.juspay.design/docs/components/",

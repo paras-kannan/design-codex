@@ -177,7 +177,7 @@ function classifyFailure(diagnostics: CrawlDiagnostics, matchedZero: boolean, ha
   return "unknown";
 }
 
-async function verifyUrl(url: string, ignore404 = false): Promise<boolean> {
+async function verifyUrl(url: string, ignoreStatus?: number): Promise<boolean> {
   try {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
@@ -185,7 +185,7 @@ async function verifyUrl(url: string, ignore404 = false): Promise<boolean> {
     clearTimeout(timeout);
     // A dead page that redirects to the site's homepage still answers 200.
     const landedOnHome = res.redirected && new URL(res.url).pathname.replace(/\/$/, "") === "" && new URL(url).pathname.replace(/\/$/, "") !== "";
-    return (res.ok || (ignore404 && res.status === 404)) && !landedOnHome;
+    return (res.ok || res.status === ignoreStatus) && !landedOnHome;
   } catch {
     return false;
   }
@@ -261,11 +261,13 @@ async function matchSystem(
       const relationshipType = classifyMatch(slugWords, primaryWords, aliasWordLists, component.slug);
       if (!relationshipType) continue;
       // "Choice list" is listed as Radio for Polaris, so its ending must not also make it a List.
-      const claimed = Object.values(SITES[system.id]?.aliases ?? {}).flat().includes(slugWords.join(" "));
-      if (claimed && relationshipType === "specialized") continue;
+      // The same goes for a general alias: NewsKit's "Flag" is listed as Badge, so it is not also a Toast.
+      const siteAliases = SITES[system.id]?.aliases ?? {};
+      const claimed = Object.values(siteAliases).flat().includes(slugWords.join(" "));
+      if (claimed && relationshipType !== "primary" && !siteAliases[component.slug]?.includes(slugWords.join(" "))) continue;
       const displayName = titleCaseWords(slugWords);
       // Keep the first candidate that actually works, so a dead URL never blocks a live one.
-      if (!byName.has(displayName) && await verifyUrl(url, SITES[system.id]?.ignore404)) byName.set(displayName, { url, relationshipType });
+      if (!byName.has(displayName) && await verifyUrl(url, SITES[system.id]?.ignoreStatus)) byName.set(displayName, { url, relationshipType });
     }
 
     for (const [matchedComponentName, match] of byName) {

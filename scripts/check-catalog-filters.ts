@@ -51,7 +51,7 @@ assert.deepEqual(searchComponents(components, "carbon"), []);
 assert.equal(systems.find((system) => system.id === "shopify-polaris")?.npm_package, null);
 assert.deepEqual(systems.filter((system) => system.successor).map((system) => system.id).sort(), ["aragon-ui", "cloudflare", "hubspot-canvas", "salesforce-lightning-design-system", "shoelace"]);
 assert.equal(systems.find((system) => system.id === "vmware-clarity-design-system")?.github_repo, "vmware-clarity/ng-clarity");
-assert.equal(systems.length, 167);
+assert.equal(systems.length, 176);
 // Component cards show the system logo next to its name.
 assert.deepEqual(systems.filter((system) => !existsSync(`public${systemLogo(system)}`)).map((system) => system.id), []);
 assert.equal(systems.find((system) => system.id === "juspay-blend")?.name, "Blend");
