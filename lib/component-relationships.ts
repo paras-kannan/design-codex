@@ -50,7 +50,6 @@ export type Implementation = MatchedSystem & {
   screenshotPath: string | null;
   sourceBackground: string | null;
   previewBackground: string | null;
-  company: string;
   logo: string | null;
   tech: string[];
   features: string[];
@@ -117,7 +116,6 @@ export function getImplementations(componentSlug: string): Implementation[] {
       screenshotPath,
       sourceBackground,
       previewBackground: sourceBackground ?? (screenshotPath ? (PREVIEW_BACKGROUNDS[screenshotPath] ?? null) : null),
-      company: system?.company ?? "",
       logo: system ? systemLogo(system) : null,
       tech: system?.frameworks ?? [],
       features: system ? featureTags(system) : [],

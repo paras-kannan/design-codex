@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight, Check, ChevronDown } from "lucide-react";
+import { Accessibility, ArrowUpRight, BookOpen, Check, ChevronDown, PanelsTopLeft, type LucideIcon } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useCloseDetailsOnOutsideClick } from "@/lib/use-close-details-outside";
@@ -11,6 +11,24 @@ import type { ComponentSpecimenType } from "@/lib/components-catalog";
 import styles from "./ComponentGallery.module.css";
 import filterStyles from "@/components/FilterBar.module.css";
 import { MobileFilters } from "@/components/MobileFilters";
+import { ResourceIcon } from "@/components/ResourceIcon";
+import { TechnologyIcon } from "@/components/TechnologyIcon";
+
+// Resources shown as small icons on each card; the label lives in the tooltip and screen reader text.
+const FEATURE_ICONS: Record<string, LucideIcon | "Figma" | "Tokens"> = {
+  Guidelines: BookOpen,
+  Accessibility,
+  "Design kit": "Figma",
+  Tokens: "Tokens",
+  Examples: PanelsTopLeft,
+};
+
+function FeatureIcon({ feature }: { feature: string }) {
+  const icon = FEATURE_ICONS[feature];
+  if (icon === "Figma" || icon === "Tokens") return <ResourceIcon resource={icon} size={14} />;
+  const Icon = icon ?? BookOpen;
+  return <Icon size={14} strokeWidth={1.8} aria-hidden="true" />;
+}
 
 function uniqueSorted(values: string[]): string[] {
   return Array.from(new Set(values)).sort((a, b) => a.localeCompare(b));
@@ -112,6 +130,9 @@ export function ComponentGallery({ implementations, specimenType, componentName 
                 className={styles.preview}
                 style={item.previewBackground ? { backgroundColor: item.previewBackground } : undefined}
               >
+                {item.matchedComponentName.toLowerCase() !== componentName.toLowerCase() && (
+                  <span className={styles.variantTag}>{item.matchedComponentName}</span>
+                )}
                 {item.screenshotPath ? (
                   <Image
                     src={`${item.screenshotPath}?bg=${encodeURIComponent(item.sourceBackground ?? "unknown")}`}
@@ -145,16 +166,25 @@ export function ComponentGallery({ implementations, specimenType, componentName 
                     Docs <ArrowUpRight size={14} aria-hidden="true" />
                   </span>
                 </a>
-                <p className={styles.systemName}>
-                  {[
-                    item.company && item.company !== item.systemName ? item.company : null,
-                    item.matchedComponentName.toLowerCase() !== componentName.toLowerCase() ? `called \u201c${item.matchedComponentName}\u201d` : null,
-                  ].filter(Boolean).join(" · ")}
-                </p>
                 {(item.tech.length > 0 || item.features.length > 0) && (
-                  <div className={styles.tags}>
-                    {item.tech.length > 0 && <p className={styles.tagLine}>{item.tech.join(" · ")}</p>}
-                    {item.features.length > 0 && <p className={styles.tagLine}>{item.features.join(" · ")}</p>}
+                  <div className={styles.chips}>
+                    {item.tech.length > 0 && (
+                      <span className={styles.chip} title={item.tech.join(", ")}>
+                        <TechnologyIcon technology={item.tech[0]} />
+                        {item.tech[0]}
+                        {item.tech.length > 1 && <span className={styles.more}>+{item.tech.length - 1}</span>}
+                      </span>
+                    )}
+                    {item.features.length > 0 && (
+                      <span className={styles.featureIcons}>
+                        {item.features.map((feature) => (
+                          <span key={feature} className={styles.featureIcon} title={feature}>
+                            <FeatureIcon feature={feature} />
+                            <span className={styles.srOnly}>{feature}</span>
+                          </span>
+                        ))}
+                      </span>
+                    )}
                   </div>
                 )}
               </div>
