@@ -7774,6 +7774,221 @@
     "url": "https://shoelace.style/components/visually-hidden",
     "date": "2026-12-25"
   },
+  "shopify-polaris::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/media-and-visuals/avatar",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Badge": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/badge.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/badge",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Banner": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/banner.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/banner",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Button": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/button.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/button",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/checkbox",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Chip": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/chip.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/chip",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Choice list": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/choice-list.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/choice-list",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Clickable chip": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/clickable-chip.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/clickable-chip",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Date picker": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/date-picker.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/date-picker",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Divider": {
+    "status": "rejected",
+    "reason": "review",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/divider",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Drop zone": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/drop-zone.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/drop-zone",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Empty state": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/empty-state.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/empty-state",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Grid": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/grid.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/grid",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Heading": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/heading.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/heading",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Icon": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/icon.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/media-and-visuals/icon",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Image": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/image.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/media-and-visuals/image",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Link": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/link.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/link",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Menu": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/menu.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/menu",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Modal": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/modal.webp",
+    "background": "#7f7f7f",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/overlays/modal",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Ordered list": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/ordered-list.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/ordered-list",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Page": {
+    "status": "rejected",
+    "reason": "review",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/page",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Progress": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/progress.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/progress",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Search field": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/search-field.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/search-field",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Select": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/select.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/select",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Spinner": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/spinner.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/spinner",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Switch": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/switch.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/switch",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Table": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/table.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/table",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Text area": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/text-area.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/text-area",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Text field": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/text-field.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/text-field",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/tooltip",
+    "date": "2026-12-28"
+  },
+  "shopify-polaris::Unordered list": {
+    "status": "ok",
+    "image": "/component-covers/shopify-polaris/unordered-list.webp",
+    "background": "#ffffff",
+    "url": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/unordered-list",
+    "date": "2026-12-28"
+  },
   "siemens-ix::Application menu": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/application-menu.webp",
