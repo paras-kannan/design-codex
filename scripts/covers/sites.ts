@@ -10,6 +10,10 @@ export type SiteRule = {
   docsUrl?: string;
   /** Only links whose path starts with one of these count as components. */
   allowPaths?: string[];
+  /** Page listing every component with a picture. Covers come from the picture that links to each component. */
+  coversPage?: string;
+  /** What this system calls a component, keyed by our component slug, when the name is not a general alias. */
+  aliases?: Record<string, string[]>;
   /** Site sends the first visit of a session to a welcome page. */
   visitTwice?: boolean;
   /** CSS added to the page before capture, to hide clutter around the demo. */
@@ -61,6 +65,17 @@ export const SITES: Record<string, SiteRule> = {
     // No demo box on this site. Examples sit loose between paragraphs, as an
     // example row, a single component, or an image of the component.
     demo: "#guidelines > .doc-layout, #guidelines > p img, #guidelines > [class*='hds-']:not(.hds-icon, .hds-text)",
+  },
+  "shopify-polaris": {
+    // Shopify's own component pictures, used only for Polaris.
+    coversPage: "https://shopify.dev/docs/api/app-home/latest/web-components",
+    demo: "img",
+    docsUrl: "https://shopify.dev/docs/api/app-home/latest/web-components",
+    // Everything except /analytics/, which is a separate add-on library.
+    allowPaths: ["/docs/api/app-home/latest/web-components/actions/", "/docs/api/app-home/latest/web-components/feedback-and-status-indicators/", "/docs/api/app-home/latest/web-components/forms/", "/docs/api/app-home/latest/web-components/layout-and-structure/", "/docs/api/app-home/latest/web-components/media-and-visuals/", "/docs/api/app-home/latest/web-components/overlays/", "/docs/api/app-home/latest/web-components/typography-and-content/"],
+    // Nearly empty outlines that do not show the component.
+    reject: ["Page", "Divider"],
+    aliases: { search: ["search field"], "file-upload": ["drop zone"], radio: ["choice list"], tag: ["chip"] },
   },
   mantine: {
     docsUrl: "https://mantine.dev/",

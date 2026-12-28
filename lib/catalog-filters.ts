@@ -1,4 +1,5 @@
 import Fuse from "fuse.js";
+import type { CatalogComponent } from "./components-catalog";
 import type { DesignSystem } from "./types";
 
 export type FilterGroup = "resources" | "technology" | "guidance" | "bestFor";
@@ -40,7 +41,7 @@ export function systemValues(system: DesignSystem, group: FilterGroup): string[]
   if (group === "bestFor") return system.best_for ?? [];
 
   return [
-    system.has_designers_kit && "design-kit",
+    (system.has_designers_kit || system.figma_url || system.sketch_url) && "design-kit",
     system.figma_url && "figma", system.sketch_url && "sketch", system.github_repo && "github",
     system.storybook_url && "storybook", (system.tokens_url || system.token_format) && "tokens",
     system.npm_package && "package", system.migration_url && "migration",
@@ -89,6 +90,14 @@ function editDistance(a: string, b: string): number {
 
 export function searchSystems(systems: DesignSystem[], query: string): DesignSystem[] {
   if (!query.trim()) return systems;
+  // An exact technology name returns the same systems as its filter, plus any named after it.
+  const exact = query.trim().toLowerCase();
+  const usesTechnology = (system: DesignSystem) => system.frameworks.some((framework) => framework.toLowerCase() === exact);
+  if (systems.some(usesTechnology)) {
+    const isNamed = (system: DesignSystem) => `${system.name} ${system.company}`.toLowerCase().split(/[^a-z0-9.]+/).includes(exact);
+    return [...systems.filter(isNamed), ...sortSystems(systems.filter((system) => !isNamed(system) && usesTechnology(system)), "recommended")];
+  }
+
   const value = searchWords(query).join(" ");
   const options = {
     includeScore: true,
@@ -118,6 +127,16 @@ export function searchSystems(systems: DesignSystem[], query: string): DesignSys
     threshold: 0.2,
     keys: ["content"],
   }).search(value).map(({ item }) => item.system);
+}
+
+export type SearchableComponent = Pick<CatalogComponent, "name" | "slug" | "searchTerms">;
+
+export function searchComponents(components: SearchableComponent[], query: string): SearchableComponent[] {
+  const value = query.trim().toLowerCase().replace(/[\s-]+/g, " ");
+  if (value.length < 3) return [];
+  const singular = value.replace(/s$/, "");
+  return components.filter(({ name, searchTerms = [] }) =>
+    [name, ...searchTerms].some((label) => ` ${label.toLowerCase()}`.includes(` ${singular}`)));
 }
 
 export function suggestSystems(systems: DesignSystem[], query: string, limit = 6): DesignSystem[] {

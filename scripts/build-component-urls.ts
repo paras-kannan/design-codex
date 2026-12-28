@@ -251,13 +251,16 @@ async function matchSystem(
 
   for (const component of componentsCatalog) {
     const primaryWords = tokenize(component.name);
-    const aliasWordLists = (component.searchTerms ?? []).map(tokenize);
+    const aliasWordLists = [...(component.searchTerms ?? []), ...(SITES[system.id]?.aliases?.[component.slug] ?? [])].map(tokenize);
 
     const byName = new Map<string, { url: string; relationshipType: RelationshipType }>();
     for (const url of candidateUrls) {
       const slugWords = tokenize(slugFromUrl(url));
       const relationshipType = classifyMatch(slugWords, primaryWords, aliasWordLists, component.slug);
       if (!relationshipType) continue;
+      // "Choice list" is listed as Radio for Polaris, so its ending must not also make it a List.
+      const claimed = Object.values(SITES[system.id]?.aliases ?? {}).flat().includes(slugWords.join(" "));
+      if (claimed && relationshipType === "specialized") continue;
       const displayName = titleCaseWords(slugWords);
       // Keep the first candidate that actually works, so a dead URL never blocks a live one.
       if (!byName.has(displayName) && await verifyUrl(url)) byName.set(displayName, { url, relationshipType });

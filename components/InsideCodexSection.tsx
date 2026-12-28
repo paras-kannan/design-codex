@@ -1,24 +1,15 @@
+import { systemValues } from "@/lib/catalog-filters";
+import type { DesignSystem } from "@/lib/types";
 import { ResourceIcon, type Resource } from "./ResourceIcon";
 import styles from "./InsideCodexSection.module.css";
 
-export type CodexFieldSystem = {
-  id: string;
-  name: string;
-  company: string;
-  github_repo?: string | null;
-  figma_url?: string | null;
-  tokens_url?: string | null;
-  token_format?: string | null;
-  frameworks?: string[];
-};
-
 type InsideCodexSectionProps = {
-  systems: CodexFieldSystem[];
+  systems: DesignSystem[];
 };
 
 type StatFilterId = "all" | "react" | "figma" | "tokens" | "github";
 
-const statIcons: Record<StatFilterId, Resource> = { all: "All", react: "React", figma: "Figma", tokens: "Tokens", github: "GitHub" };
+const statIcons: Record<StatFilterId, Resource> = { all: "All", react: "React", figma: "Design kit", tokens: "Tokens", github: "GitHub" };
 
 type StatFilter = {
   id: StatFilterId;
@@ -29,7 +20,7 @@ type StatFilter = {
 
 export function InsideCodexSection({ systems }: InsideCodexSectionProps) {
   const reactCount = systems.filter((system) => system.frameworks?.includes("React")).length;
-  const figmaCount = systems.filter((system) => system.figma_url).length;
+  const figmaCount = systems.filter((system) => systemValues(system, "resources").includes("design-kit")).length;
   const tokenCount = systems.filter((system) => system.tokens_url || system.token_format).length;
   const githubCount = systems.filter((system) => system.github_repo).length;
   const statFilters: StatFilter[] = [
@@ -47,9 +38,9 @@ export function InsideCodexSection({ systems }: InsideCodexSectionProps) {
     },
     {
       id: "figma",
-      label: "Figma community",
+      label: "Designer kits",
       count: figmaCount,
-      ariaLabel: `Show ${figmaCount} systems with Figma resources`,
+      ariaLabel: `Show ${figmaCount} systems with designer kits`,
     },
     {
       id: "tokens",

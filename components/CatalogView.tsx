@@ -1,13 +1,15 @@
 "use client";
 
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
-import { Search } from "lucide-react";
+import { ArrowRight, Search } from "lucide-react";
 import type { DesignSystem } from "@/lib/types";
 import { SystemCard } from "./SystemCard";
 import { FilterBar, type Filters } from "./FilterBar";
 import { SearchInput } from "./SearchInput";
 import { Button } from "./Button";
-import { matchesFilters, searchSystems, sortSystems, suggestSystems } from "@/lib/catalog-filters";
+import { matchesFilters, searchComponents, searchSystems, sortSystems, suggestSystems, type SearchableComponent } from "@/lib/catalog-filters";
 import styles from "./CatalogView.module.css";
 
 const EMPTY_FILTERS: Filters = {
@@ -45,6 +47,7 @@ function CatalogSearch({ systems, query, onChange }: { systems: DesignSystem[]; 
 
   const onKeyDown = (event: KeyboardEvent<HTMLInputElement>) => {
     if (event.key === "Escape") {
+      if (open) event.preventDefault(); // browsers clear a search input on Escape, which would reopen the list
       setOpen(false);
       setActiveIndex(-1);
       return;
@@ -74,7 +77,7 @@ function CatalogSearch({ systems, query, onChange }: { systems: DesignSystem[]; 
         aria-controls={listboxId}
         aria-expanded={open && suggestions.length > 0}
         aria-activedescendant={activeIndex >= 0 ? `${listboxId}-${activeIndex}` : undefined}
-        placeholder="Search systems or companies"
+        placeholder="Search systems or components"
         value={query}
         onChange={(event) => {
           onChange(event.target.value);
@@ -113,14 +116,15 @@ function CatalogSearch({ systems, query, onChange }: { systems: DesignSystem[]; 
 
 export function CatalogView({
   systems,
-  initialQuery = "",
+  components,
 }: {
   systems: DesignSystem[];
-  initialQuery?: string;
+  components: SearchableComponent[];
 }) {
+  const searchParams = useSearchParams();
   const [filters, setFilters] = useState<Filters>({
     ...EMPTY_FILTERS,
-    query: initialQuery,
+    query: searchParams.get("q") ?? "",
   });
   const [view, setView] = useState<"grid" | "list">("grid");
   const stickySentinelRef = useRef<HTMLDivElement>(null);
@@ -136,6 +140,17 @@ export function CatalogView({
     return () => observer.disconnect();
   }, []);
 
+  // Keep the address bar in step with the search box, so a search can be shared or reloaded.
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    const query = filters.query.trim();
+    if ((url.searchParams.get("q") ?? "") === query) return;
+    if (query) url.searchParams.set("q", query);
+    else url.searchParams.delete("q");
+    window.history.replaceState(null, "", url);
+  }, [filters.query]);
+
+  const matchingComponents = searchComponents(components, filters.query);
   const searched = searchSystems(systems, filters.query);
   const filteredByControls = searched.filter((system) => matchesFilters(system, { ...filters, query: "" }));
   const filtered = filters.query.trim() && filters.sort === "recommended"
@@ -150,11 +165,19 @@ export function CatalogView({
         <FilterBar systems={systems} filters={filters} onChange={setFilters} view={view} onViewChange={setView} resultCount={filtered.length} />
       </div>
       <div className={styles.results}>
+        {matchingComponents.length > 0 && (
+          <nav className={styles.componentMatches} aria-label="Matching components">
+            <span>Matching components</span>
+            {matchingComponents.map((component) => (
+              <Link key={component.slug} href={`/components/${component.slug}`}>{component.name}<ArrowRight size={14} aria-hidden="true" /></Link>
+            ))}
+          </nav>
+        )}
         {filtered.length === 0 ? (
           <div className={styles.emptyState}>
             <Search size={24} aria-hidden="true" />
             <h3>No systems found</h3>
-            <p>Try another search or clear the filters to explore all systems.</p>
+            <p>{matchingComponents.length > 0 ? "This looks like a component. Open a match above to compare it across systems." : "Try another search or clear the filters to explore all systems."}</p>
             <Button type="button" onClick={() => setFilters(EMPTY_FILTERS)}>
               Clear search and filters
             </Button>

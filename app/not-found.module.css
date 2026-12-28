@@ -1,0 +1,5 @@
+.main { width: min(calc(100% - 2 * var(--gutter)), 720px); min-height: 60vh; margin: 0 auto; padding: var(--space-9) 0; }
+.eyebrow { margin: 0 0 var(--space-2); color: var(--gray-muted); font-size: .84rem; letter-spacing: .1em; }
+.main h1 { margin: 0; font-size: clamp(2rem, 5vw, 2.5rem); font-weight: 650; letter-spacing: -.02em; }
+.lead { margin: var(--space-3) 0 0; color: var(--gray-muted); font-size: 1.05rem; line-height: 1.6; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-5); }
