@@ -5,8 +5,8 @@
     "systemsWithAtLeastOneVerifiedComponentUrl": 66,
     "systemsWithZeroMatches": 89,
     "componentsCanonical": 54,
-    "relationshipsFound": 1541,
-    "relationshipsVerified": 1541
+    "relationshipsFound": 1521,
+    "relationshipsVerified": 1521
   },
   "relationships": [
     {
@@ -1011,17 +1011,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "alibaba-ant-design",
-      "systemName": "Alibaba Ant Design",
-      "matchedComponentName": "Qr code",
-      "componentUrl": "https://ant.design/components/qr-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "grid",
       "canonicalComponentName": "Grid",
       "systemId": "alibaba-ant-design",
@@ -1985,17 +1974,6 @@
       "systemName": "Cloudscape",
       "matchedComponentName": "Grid",
       "componentUrl": "https://cloudscape.design/components/grid/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "aws-cloudscape-design-system",
-      "systemName": "Cloudscape",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://cloudscape.design/foundation/visual-foundation/design-tokens/",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -3618,17 +3596,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "dell-design-system",
-      "systemName": "DDS",
-      "matchedComponentName": "Cleaner code",
-      "componentUrl": "https://www.delldesignsystem.com/getting-started/cleaner-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "grid",
       "canonicalComponentName": "Grid",
       "systemId": "dell-design-system",
@@ -4344,17 +4311,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "duet",
-      "systemName": "Duet",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://www.duetds.com/pages/changelog/_design-tokens/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "button",
       "canonicalComponentName": "Button",
       "systemId": "enigma-boundless",
@@ -4450,17 +4406,6 @@
       "matchedComponentName": "Modal",
       "componentUrl": "https://boundless.js.org/Modal",
       "relationshipType": "alias",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "esri-calcite",
-      "systemName": "Calcite",
-      "matchedComponentName": "Sample code",
-      "componentUrl": "https://developers.arcgis.com/calcite-design-system/sample-code/",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -5088,17 +5033,6 @@
       "matchedComponentName": "Attribute list",
       "componentUrl": "https://design.gitlab.com/components/attribute-list",
       "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "gitlab-design-system-pajamas",
-      "systemName": "Pajamas",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://design.gitlab.com/product-foundations/design-tokens",
-      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -5807,23 +5741,12 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
+      "canonicalComponentId": "code-block",
+      "canonicalComponentName": "Code block",
       "systemId": "hudl-design-system",
       "systemName": "Hudl Design System",
       "matchedComponentName": "Code",
       "componentUrl": "https://uniform.hudl.com/components/code/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "carbon",
-      "systemName": "Carbon Design System",
-      "matchedComponentName": "Code",
-      "componentUrl": "https://www.carbondesignsystem.com/components/UI-shell-header/code/",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -6155,17 +6078,6 @@
       "matchedComponentName": "Data table",
       "componentUrl": "https://pie.design/components/data-table/",
       "relationshipType": "alias",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "just-eat-takeaway-com-pie-design-system",
-      "systemName": "PIE Design System",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://pie.design/foundations/design-tokens/",
-      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -7479,24 +7391,13 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
+      "canonicalComponentId": "code-block",
+      "canonicalComponentName": "Code block",
       "systemId": "mantine",
       "systemName": "Mantine",
       "matchedComponentName": "Code",
       "componentUrl": "https://mantine.dev/core/code",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Qr code",
-      "componentUrl": "https://mantine.dev/core/qr-code",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -8322,17 +8223,6 @@
       "matchedComponentName": "Section heading",
       "componentUrl": "https://protocol.mozilla.org/components/detail/section-heading",
       "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "mozilla-protocol",
-      "systemName": "Protocol",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://protocol.mozilla.org/docs/fundamentals/design-tokens",
-      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -10361,17 +10251,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "patternfly",
-      "systemName": "PatternFly",
-      "matchedComponentName": "All design tokens",
-      "componentUrl": "https://www.patternfly.org/foundations-and-styles/design-tokens/all-design-tokens",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "panel",
       "canonicalComponentName": "Panel",
       "systemId": "porsche-design-system",
@@ -12286,17 +12165,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://developer.semrush.com/intergalactic/style/design-tokens/design-tokens",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "button",
       "canonicalComponentName": "Button",
       "systemId": "shoelace",
@@ -12590,17 +12458,6 @@
       "matchedComponentName": "Drawer",
       "componentUrl": "https://shoelace.style/components/drawer",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "shoelace",
-      "systemName": "Shoelace",
-      "matchedComponentName": "Qr code",
-      "componentUrl": "https://shoelace.style/components/qr-code",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -13463,17 +13320,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "siemens-ix",
-      "systemName": "iX",
-      "matchedComponentName": "Code",
-      "componentUrl": "https://ix.siemens.io/docs/components/about-and-legal/code",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "grid",
       "canonicalComponentName": "Grid",
       "systemId": "siemens-ix",
@@ -13936,17 +13782,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "singapore-government-design-system",
-      "systemName": "Singapore Government Design System",
-      "matchedComponentName": "Figma to code",
-      "componentUrl": "https://www.designsystem.tech.gov.sg/ai/figma-to-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "heading",
       "canonicalComponentName": "Heading",
       "systemId": "singapore-government-design-system",
@@ -13965,28 +13800,6 @@
       "matchedComponentName": "Responsive grid",
       "componentUrl": "https://www.designsystem.tech.gov.sg/foundations/layout/responsive-grid",
       "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "singapore-government-design-system",
-      "systemName": "Singapore Government Design System",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://www.designsystem.tech.gov.sg/foundations/design-tokens",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "thumbprint",
-      "systemName": "Thumbprint",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://thumbprint.design/guidelines/design-tokens",
-      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -14431,17 +14244,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "untitled-ui",
-      "systemName": "Untitled UI",
-      "matchedComponentName": "Folder code",
-      "componentUrl": "https://www.untitledui.com/icon/folder-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "grid",
       "canonicalComponentName": "Grid",
       "systemId": "untitled-ui",
@@ -14845,17 +14647,6 @@
       "matchedComponentName": "Layout grid",
       "componentUrl": "https://designsystem.digital.gov/utilities/layout-grid/",
       "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "u-s-web-design-standards",
-      "systemName": "U.S. Web Design Standards",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://designsystem.digital.gov/design-tokens/",
-      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -15493,17 +15284,6 @@
       "systemName": "VPDS",
       "matchedComponentName": "Table",
       "componentUrl": "https://design.visa.com/components/table/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "Code",
-      "componentUrl": "https://design.visa.com/components/icons-illustrations/code/",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -16598,8 +16378,8 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
+      "canonicalComponentId": "code-block",
+      "canonicalComponentName": "Code block",
       "systemId": "vercel",
       "systemName": "Geist",
       "matchedComponentName": "Code",
@@ -16939,8 +16719,8 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
+      "canonicalComponentId": "code-block",
+      "canonicalComponentName": "Code block",
       "systemId": "zendesk-garden",
       "systemName": "Garden",
       "matchedComponentName": "Code",

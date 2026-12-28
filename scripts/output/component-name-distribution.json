@@ -620,18 +620,6 @@
       }
     ]
   },
-  "code": {
-    "canonicalName": "Code",
-    "systemCoverage": 13,
-    "implementationCount": 7,
-    "names": [
-      {
-        "name": "Code",
-        "relationshipType": "primary",
-        "systems": 7
-      }
-    ]
-  },
   "heading": {
     "canonicalName": "Heading",
     "systemCoverage": 10,
@@ -680,18 +668,6 @@
       }
     ]
   },
-  "design-tokens": {
-    "canonicalName": "Design tokens",
-    "systemCoverage": 10,
-    "implementationCount": 9,
-    "names": [
-      {
-        "name": "Design tokens",
-        "relationshipType": "primary",
-        "systems": 9
-      }
-    ]
-  },
   "progress-indicator": {
     "canonicalName": "Progress indicator",
     "systemCoverage": 18,
@@ -733,6 +709,18 @@
     "names": [
       {
         "name": "Visually hidden",
+        "relationshipType": "primary",
+        "systems": 4
+      }
+    ]
+  },
+  "code-block": {
+    "canonicalName": "Code block",
+    "systemCoverage": 4,
+    "implementationCount": 4,
+    "names": [
+      {
+        "name": "Code",
         "relationshipType": "primary",
         "systems": 4
       }

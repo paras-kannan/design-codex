@@ -11,8 +11,7 @@ export type ComponentCategory =
   | "Overlays"
   | "Status"
   | "Data"
-  | "Primitives"
-  | "Tooling";
+  | "Primitives";
 
 export type ComponentSpecimenType =
   | "accordion"
@@ -147,13 +146,14 @@ export const componentsCatalog: CatalogComponent[] = [
 
   component("Data", "Table", "table", "table", 99, "Organizes structured information into rows and columns for scanning and comparison.", ["data table", "dynamic table"], ["List"]),
   component("Data", "List", "list", "list", 96, "Arranges related items in a scannable sequence.", [], ["Table"]),
-  component("Data", "Code", "code", "code", 64, "Displays code snippets or inline technical text."),
+  // ponytail: plain "Code" pages are not an alias, since "code" would also match QR code and
+  // "Figma to code" pages. Mantine, Zendesk, Geist and Hudl "Code" links were curated by hand.
+  component("Data", "Code block", "code-block", "code", 4, "Displays a block of code with monospace type, often with copy and syntax highlighting.", ["code snippet", "codeblock"]),
   component("Data", "Heading", "heading", "text-input", 51, "Marks text as a section title in the content hierarchy.", [], ["Text field"]),
   component("Data", "Inline edit", "inline-edit", "inline-edit", 44, "Lets people switch content between read and edit states in place."),
   component("Data", "Visually hidden", "visually-hidden", "focus-ring", 23, "Keeps content available to assistive technology without displaying it visually."),
 
   component("Primitives", "Grid", "grid", "grid", 62, "Arranges content across rows and columns.", [], ["Flex"]),
-  component("Tooling", "Design tokens", "design-tokens", "tag", 84, "Stores named design decisions for reuse across products."),
 ];
 
 // Components no verified system implements are left out of the site. The link
