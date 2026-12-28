@@ -38,11 +38,19 @@
 .wireframeLabel { position: absolute; left: 12px; bottom: 12px; padding: 3px 9px; border: 1px solid var(--edge, var(--border)); border-radius: 999px; background: var(--card, #fff); color: var(--gray-muted); font-size: .72rem; }
 
 .body { padding: 14px; display: grid; gap: 4px; }
-.nameRow { display: flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; width: fit-content; }
-.nameRow:hover .name { text-decoration: underline; }
-.name { font-size: .92rem; font-weight: 650; color: var(--foreground); }
-.linkIcon { color: var(--gray-muted); flex: 0 0 auto; }
-.systemName { margin: 0; color: var(--gray-muted); font-size: .82rem; }
+.card { position: relative; }
+.nameRow { display: flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; }
+/* The whole card opens the docs, not just the title row. */
+.nameRow::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.nameRow:focus-visible { outline: none; }
+.card:has(.nameRow:focus-visible) { outline: 2px solid var(--atlas, #6d5cff); outline-offset: 2px; }
+.logo { width: 24px; height: 24px; flex: 0 0 auto; border-radius: 6px; object-fit: contain; }
+.logoFallback { display: grid; place-items: center; background: var(--gray-subtle); color: var(--gray-muted); font-size: .75rem; font-weight: 650; }
+.name { min-width: 0; font-size: .95rem; font-weight: 650; color: var(--foreground); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card:hover .name { text-decoration: underline; }
+.docsLink { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; flex: 0 0 auto; color: var(--gray-muted); font-size: .78rem; }
+.card:hover .docsLink { color: var(--atlas-ink, var(--foreground)); }
+.systemName { margin: 0; color: var(--gray-muted); font-size: .82rem; min-height: 1.2em; }
 .tags { margin-top: 4px; display: grid; gap: 2px; }
 .tagLine { margin: 0; color: var(--gray-muted); font-size: .74rem; }
 

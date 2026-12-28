@@ -42,7 +42,7 @@ export default async function ComponentDetailPage({
   const implementationsHeading =
     implementations.length === 0
       ? "Implementations"
-      : `${component.systemCount} design ${component.systemCount === 1 ? "system" : "systems"} · ${implementations.length} ${implementations.length === 1 ? "implementation" : "implementations"}`;
+      : `${component.name} across ${component.systemCount} design ${component.systemCount === 1 ? "system" : "systems"}`;
 
   return (
     <>
@@ -89,10 +89,15 @@ export default async function ComponentDetailPage({
 
         <section className={styles.section} aria-labelledby="systems-title">
           <h2 id="systems-title">{implementationsHeading}</h2>
+          {implementations.length > 0 && (
+            <p className={styles.sectionLead}>
+              Each card is one design system&apos;s {component.name.toLowerCase()}. Open a card to see it in that system&apos;s docs.
+            </p>
+          )}
           {implementations.length === 0 ? (
             <p className={styles.empty}>No verified design systems found yet for this component.</p>
           ) : (
-            <ComponentGallery implementations={implementations} specimenType={component.specimenType} />
+            <ComponentGallery implementations={implementations} specimenType={component.specimenType} componentName={component.name} />
           )}
         </section>
       </main>

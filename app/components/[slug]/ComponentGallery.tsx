@@ -50,7 +50,7 @@ function PillFilter({ label, options, selected, onChange }: {
   );
 }
 
-export function ComponentGallery({ implementations, specimenType }: { implementations: Implementation[]; specimenType: ComponentSpecimenType }) {
+export function ComponentGallery({ implementations, specimenType, componentName }: { implementations: Implementation[]; specimenType: ComponentSpecimenType; componentName: string }) {
   const techOptions = useMemo(() => uniqueSorted(implementations.flatMap((item) => item.tech)), [implementations]);
   const featureOptions = useMemo(() => uniqueSorted(implementations.flatMap((item) => item.features)), [implementations]);
 
@@ -128,11 +128,29 @@ export function ComponentGallery({ implementations, specimenType }: { implementa
                 )}
               </div>
               <div className={styles.body}>
-                <a href={item.componentUrl} target="_blank" rel="noopener noreferrer" className={styles.nameRow}>
-                  <span className={styles.name}>{item.matchedComponentName}</span>
-                  <ArrowUpRight size={14} aria-hidden="true" className={styles.linkIcon} />
+                <a
+                  href={item.componentUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.nameRow}
+                  aria-label={`${item.systemName} ${item.matchedComponentName} docs (opens in a new tab)`}
+                >
+                  {item.logo ? (
+                    <Image className={styles.logo} src={item.logo} alt="" width={24} height={24} />
+                  ) : (
+                    <span className={`${styles.logo} ${styles.logoFallback}`} aria-hidden="true">{item.systemName.charAt(0)}</span>
+                  )}
+                  <span className={styles.name}>{item.systemName}</span>
+                  <span className={styles.docsLink}>
+                    Docs <ArrowUpRight size={14} aria-hidden="true" />
+                  </span>
                 </a>
-                <p className={styles.systemName}>{item.systemName}</p>
+                <p className={styles.systemName}>
+                  {[
+                    item.company && item.company !== item.systemName ? item.company : null,
+                    item.matchedComponentName.toLowerCase() !== componentName.toLowerCase() ? `called \u201c${item.matchedComponentName}\u201d` : null,
+                  ].filter(Boolean).join(" · ")}
+                </p>
                 {(item.tech.length > 0 || item.features.length > 0) && (
                   <div className={styles.tags}>
                     {item.tech.length > 0 && <p className={styles.tagLine}>{item.tech.join(" · ")}</p>}
