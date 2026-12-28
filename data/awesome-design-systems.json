@@ -64,6 +64,14 @@
     "source_url": "https://github.com/aragon/ui"
   },
   {
+    "name": "Arco Design",
+    "site_url": "https://arco.design/docs/en-US/spec/introduce",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/arco-design/arco-design"
+  },
+  {
     "name": "Artsy Palette",
     "site_url": "https://palette.artsy.net/",
     "has_components": true,
@@ -134,6 +142,14 @@
     "has_voice_and_tone": true,
     "has_designers_kit": true,
     "source_url": "https://github.com/skyscanner/backpack"
+  },
+  {
+    "name": "Backstage UI",
+    "site_url": "https://ui.backstage.io/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/backstage/backstage"
   },
   {
     "name": "BBC GEL (Global Experience Language)",
@@ -408,12 +424,28 @@
     "source_url": "https://github.com/foundation/foundation-sites"
   },
   {
+    "name": "Fremtind Jokul",
+    "site_url": "https://jokul.fremtind.no/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/fremtind/jokul"
+  },
+  {
     "name": "French Government Design System",
     "site_url": "https://www.systeme-de-design.gouv.fr/",
     "has_components": true,
     "has_voice_and_tone": true,
     "has_designers_kit": true,
     "source_url": "https://github.com/GouvernementFR/dsfr"
+  },
+  {
+    "name": "Freshworks Crayons",
+    "site_url": "https://crayons.freshworks.com/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/freshworks-oss/crayons"
   },
   {
     "name": "FutureLearn Pattern Library",
@@ -566,6 +598,14 @@
     "has_voice_and_tone": true,
     "has_designers_kit": true,
     "source_url": "https://github.com/INPS-it/sirio-kit-web"
+  },
+  {
+    "name": "Instructure UI",
+    "site_url": "https://instructure.design/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/instructure/instructure-ui"
   },
   {
     "name": "JB Design System",
@@ -798,6 +838,14 @@
     "has_voice_and_tone": false,
     "has_designers_kit": true,
     "source_url": "https://github.com/ITS-HCD/nysds"
+  },
+  {
+    "name": "NewsKit",
+    "site_url": "https://newskit.co.uk/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/newscorp-ghfb/newskit"
   },
   {
     "name": "Nigerian Design System",
@@ -1088,6 +1136,14 @@
     "source_url": "https://github.com/sumup-oss/circuit-ui"
   },
   {
+    "name": "Talend Coral",
+    "site_url": "https://talend.github.io/ui/main/design-system/",
+    "has_components": true,
+    "has_voice_and_tone": true,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/Talend/ui"
+  },
+  {
     "name": "Teambition Clarity Design",
     "site_url": "https://design.teambition.com/",
     "has_components": true,
@@ -1182,6 +1238,14 @@
     "has_voice_and_tone": true,
     "has_designers_kit": true,
     "source_url": "https://github.com/ux4g-negd/web_design_system"
+  },
+  {
+    "name": "Vaadin",
+    "site_url": "https://vaadin.com/docs/latest/components",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": true,
+    "source_url": "https://github.com/vaadin/web-components"
   },
   {
     "name": "Visa Product Design System",
@@ -1318,6 +1382,14 @@
     "has_voice_and_tone": false,
     "has_designers_kit": true,
     "source_url": "https://github.com/shoelace-style/webawesome"
+  },
+  {
+    "name": "Wonderflow Wanda",
+    "site_url": "https://design.wonderflow.ai/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/wonderflow-bv/wanda"
   },
   {
     "name": "Workday Canvas",

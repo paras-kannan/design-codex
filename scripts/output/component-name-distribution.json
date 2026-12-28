@@ -1,13 +1,13 @@
 {
   "button": {
     "canonicalName": "Button",
-    "systemCoverage": 57,
-    "implementationCount": 57,
+    "systemCoverage": 66,
+    "implementationCount": 66,
     "names": [
       {
         "name": "Button",
         "relationshipType": "primary",
-        "systems": 56
+        "systems": 65
       },
       {
         "name": "Link button",
@@ -18,18 +18,18 @@
   },
   "checkbox": {
     "canonicalName": "Checkbox",
-    "systemCoverage": 51,
-    "implementationCount": 51,
+    "systemCoverage": 60,
+    "implementationCount": 62,
     "names": [
       {
         "name": "Checkbox",
         "relationshipType": "primary",
-        "systems": 47
+        "systems": 55
       },
       {
         "name": "Checkbox group",
         "relationshipType": "alias",
-        "systems": 2
+        "systems": 3
       },
       {
         "name": "Checkbox input",
@@ -37,7 +37,17 @@
         "systems": 1
       },
       {
+        "name": "Checkbox panel",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
         "name": "Checkboxes",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Selection controls",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -45,23 +55,43 @@
   },
   "text-field": {
     "canonicalName": "Text field",
-    "systemCoverage": 53,
-    "implementationCount": 55,
+    "systemCoverage": 62,
+    "implementationCount": 71,
     "names": [
       {
         "name": "Input",
         "relationshipType": "alias",
-        "systems": 28
+        "systems": 30
       },
       {
         "name": "Text input",
         "relationshipType": "alias",
-        "systems": 16
+        "systems": 18
       },
       {
         "name": "Text field",
         "relationshipType": "primary",
-        "systems": 8
+        "systems": 11
+      },
+      {
+        "name": "Number field",
+        "relationshipType": "alias",
+        "systems": 3
+      },
+      {
+        "name": "Password field",
+        "relationshipType": "alias",
+        "systems": 2
+      },
+      {
+        "name": "Input number",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Country phone",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Input otp",
@@ -69,7 +99,7 @@
         "systems": 1
       },
       {
-        "name": "Number field",
+        "name": "Text",
         "relationshipType": "alias",
         "systems": 1
       },
@@ -77,26 +107,41 @@
         "name": "Text input field",
         "relationshipType": "alias",
         "systems": 1
+      },
+      {
+        "name": "Email field",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Textfield",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "switch": {
     "canonicalName": "Switch",
-    "systemCoverage": 46,
-    "implementationCount": 49,
+    "systemCoverage": 54,
+    "implementationCount": 58,
     "names": [
       {
         "name": "Switch",
         "relationshipType": "primary",
-        "systems": 30
+        "systems": 35
       },
       {
         "name": "Toggle",
         "relationshipType": "alias",
-        "systems": 18
+        "systems": 19
       },
       {
         "name": "Toggle switch",
+        "relationshipType": "alias",
+        "systems": 3
+      },
+      {
+        "name": "Selection controls",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -104,40 +149,55 @@
   },
   "text-area": {
     "canonicalName": "Text area",
-    "systemCoverage": 13,
-    "implementationCount": 13,
+    "systemCoverage": 18,
+    "implementationCount": 18,
     "names": [
       {
         "name": "Text area",
         "relationshipType": "primary",
-        "systems": 9
+        "systems": 13
       },
       {
         "name": "Textarea",
         "relationshipType": "alias",
         "systems": 4
+      },
+      {
+        "name": "Text area field",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "date-picker": {
     "canonicalName": "Date picker",
-    "systemCoverage": 37,
-    "implementationCount": 50,
+    "systemCoverage": 44,
+    "implementationCount": 62,
     "names": [
       {
         "name": "Date picker",
         "relationshipType": "primary",
-        "systems": 29
+        "systems": 32
       },
       {
         "name": "Calendar",
         "relationshipType": "alias",
-        "systems": 16
+        "systems": 18
       },
       {
         "name": "Date input",
         "relationshipType": "alias",
-        "systems": 3
+        "systems": 4
+      },
+      {
+        "name": "Date range picker",
+        "relationshipType": "alias",
+        "systems": 2
+      },
+      {
+        "name": "Datepicker",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Date field",
@@ -145,7 +205,22 @@
         "systems": 1
       },
       {
-        "name": "Date range picker",
+        "name": "Date input2",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Date time input",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Date",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Date time picker",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -153,26 +228,36 @@
   },
   "combobox": {
     "canonicalName": "Combobox",
-    "systemCoverage": 24,
-    "implementationCount": 24,
+    "systemCoverage": 30,
+    "implementationCount": 32,
     "names": [
       {
         "name": "Combobox",
         "relationshipType": "primary",
-        "systems": 16
+        "systems": 19
       },
       {
         "name": "Combo box",
         "relationshipType": "alias",
-        "systems": 6
+        "systems": 7
+      },
+      {
+        "name": "Autosuggest",
+        "relationshipType": "alias",
+        "systems": 2
       },
       {
         "name": "Autocomplete",
         "relationshipType": "alias",
+        "systems": 2
+      },
+      {
+        "name": "Auto complete",
+        "relationshipType": "alias",
         "systems": 1
       },
       {
-        "name": "Autosuggest",
+        "name": "Multi select combo box",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -180,30 +265,35 @@
   },
   "slider": {
     "canonicalName": "Slider",
-    "systemCoverage": 30,
-    "implementationCount": 26,
+    "systemCoverage": 36,
+    "implementationCount": 32,
     "names": [
       {
         "name": "Slider",
         "relationshipType": "primary",
-        "systems": 23
+        "systems": 28
       },
       {
         "name": "Range",
         "relationshipType": "alias",
         "systems": 3
+      },
+      {
+        "name": "Range input",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "avatar": {
     "canonicalName": "Avatar",
-    "systemCoverage": 34,
-    "implementationCount": 34,
+    "systemCoverage": 40,
+    "implementationCount": 40,
     "names": [
       {
         "name": "Avatar",
         "relationshipType": "primary",
-        "systems": 34
+        "systems": 40
       }
     ]
   },
@@ -221,13 +311,23 @@
   },
   "badge": {
     "canonicalName": "Badge",
-    "systemCoverage": 44,
-    "implementationCount": 42,
+    "systemCoverage": 50,
+    "implementationCount": 49,
     "names": [
       {
         "name": "Badge",
         "relationshipType": "primary",
-        "systems": 41
+        "systems": 46
+      },
+      {
+        "name": "Flag",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Status",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Dot badges",
@@ -238,23 +338,28 @@
   },
   "tag": {
     "canonicalName": "Tag",
-    "systemCoverage": 33,
-    "implementationCount": 38,
+    "systemCoverage": 41,
+    "implementationCount": 49,
     "names": [
       {
         "name": "Tag",
         "relationshipType": "primary",
-        "systems": 27
+        "systems": 33
       },
       {
         "name": "Chip",
         "relationshipType": "alias",
-        "systems": 5
+        "systems": 7
       },
       {
         "name": "Tag group",
         "relationshipType": "alias",
-        "systems": 3
+        "systems": 4
+      },
+      {
+        "name": "Pill",
+        "relationshipType": "alias",
+        "systems": 2
       },
       {
         "name": "Chips",
@@ -270,13 +375,13 @@
   },
   "accordion": {
     "canonicalName": "Accordion",
-    "systemCoverage": 47,
-    "implementationCount": 51,
+    "systemCoverage": 56,
+    "implementationCount": 63,
     "names": [
       {
         "name": "Accordion",
         "relationshipType": "primary",
-        "systems": 42
+        "systems": 48
       },
       {
         "name": "Collapsible",
@@ -286,10 +391,25 @@
       {
         "name": "Disclosure",
         "relationshipType": "alias",
-        "systems": 3
+        "systems": 4
+      },
+      {
+        "name": "Expander",
+        "relationshipType": "alias",
+        "systems": 2
       },
       {
         "name": "Details",
+        "relationshipType": "alias",
+        "systems": 2
+      },
+      {
+        "name": "Collapse",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Toggle details",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -297,18 +417,18 @@
   },
   "divider": {
     "canonicalName": "Divider",
-    "systemCoverage": 28,
-    "implementationCount": 28,
+    "systemCoverage": 33,
+    "implementationCount": 33,
     "names": [
       {
         "name": "Divider",
         "relationshipType": "primary",
-        "systems": 26
+        "systems": 29
       },
       {
         "name": "Separator",
         "relationshipType": "alias",
-        "systems": 1
+        "systems": 3
       },
       {
         "name": "Dividers",
@@ -319,18 +439,23 @@
   },
   "progress-bar": {
     "canonicalName": "Progress bar",
-    "systemCoverage": 37,
-    "implementationCount": 39,
+    "systemCoverage": 43,
+    "implementationCount": 44,
     "names": [
       {
         "name": "Progress bar",
         "relationshipType": "primary",
-        "systems": 21
+        "systems": 24
       },
       {
         "name": "Progress",
         "relationshipType": "alias",
-        "systems": 15
+        "systems": 16
+      },
+      {
+        "name": "Progress loader",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Progress circle",
@@ -351,23 +476,28 @@
   },
   "alert": {
     "canonicalName": "Alert",
-    "systemCoverage": 54,
-    "implementationCount": 56,
+    "systemCoverage": 61,
+    "implementationCount": 66,
     "names": [
       {
         "name": "Alert",
         "relationshipType": "primary",
-        "systems": 27
+        "systems": 30
       },
       {
         "name": "Banner",
         "relationshipType": "alias",
-        "systems": 19
+        "systems": 20
       },
       {
         "name": "Inline message",
         "relationshipType": "alias",
-        "systems": 2
+        "systems": 5
+      },
+      {
+        "name": "Message",
+        "relationshipType": "alias",
+        "systems": 3
       },
       {
         "name": "Notice",
@@ -375,7 +505,7 @@
         "systems": 1
       },
       {
-        "name": "Message",
+        "name": "System message",
         "relationshipType": "alias",
         "systems": 1
       },
@@ -413,13 +543,23 @@
   },
   "toast": {
     "canonicalName": "Toast",
-    "systemCoverage": 26,
-    "implementationCount": 26,
+    "systemCoverage": 32,
+    "implementationCount": 33,
     "names": [
       {
         "name": "Toast",
         "relationshipType": "primary",
-        "systems": 23
+        "systems": 26
+      },
+      {
+        "name": "Notification",
+        "relationshipType": "alias",
+        "systems": 2
+      },
+      {
+        "name": "Snackbar",
+        "relationshipType": "alias",
+        "systems": 2
       },
       {
         "name": "Flag",
@@ -427,7 +567,7 @@
         "systems": 2
       },
       {
-        "name": "Snackbar",
+        "name": "Message",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -435,13 +575,13 @@
   },
   "link": {
     "canonicalName": "Link",
-    "systemCoverage": 43,
-    "implementationCount": 36,
+    "systemCoverage": 49,
+    "implementationCount": 42,
     "names": [
       {
         "name": "Link",
         "relationshipType": "primary",
-        "systems": 31
+        "systems": 37
       },
       {
         "name": "Anchor",
@@ -452,13 +592,13 @@
   },
   "tabs": {
     "canonicalName": "Tabs",
-    "systemCoverage": 49,
-    "implementationCount": 48,
+    "systemCoverage": 58,
+    "implementationCount": 58,
     "names": [
       {
         "name": "Tabs",
         "relationshipType": "primary",
-        "systems": 46
+        "systems": 54
       },
       {
         "name": "Tab list",
@@ -466,7 +606,17 @@
         "systems": 1
       },
       {
+        "name": "Segmented control",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
         "name": "Tab group",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Tab",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -474,30 +624,30 @@
   },
   "breadcrumbs": {
     "canonicalName": "Breadcrumbs",
-    "systemCoverage": 46,
-    "implementationCount": 46,
+    "systemCoverage": 52,
+    "implementationCount": 52,
     "names": [
       {
         "name": "Breadcrumb",
         "relationshipType": "alias",
-        "systems": 25
+        "systems": 27
       },
       {
         "name": "Breadcrumbs",
         "relationshipType": "primary",
-        "systems": 21
+        "systems": 25
       }
     ]
   },
   "menu": {
     "canonicalName": "Menu",
-    "systemCoverage": 32,
-    "implementationCount": 16,
+    "systemCoverage": 39,
+    "implementationCount": 23,
     "names": [
       {
         "name": "Menu",
         "relationshipType": "primary",
-        "systems": 14
+        "systems": 20
       },
       {
         "name": "Context menu item",
@@ -508,18 +658,23 @@
         "name": "Menu popover",
         "relationshipType": "alias",
         "systems": 1
+      },
+      {
+        "name": "Menu bar",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "tooltip": {
     "canonicalName": "Tooltip",
-    "systemCoverage": 48,
-    "implementationCount": 49,
+    "systemCoverage": 57,
+    "implementationCount": 58,
     "names": [
       {
         "name": "Tooltip",
         "relationshipType": "primary",
-        "systems": 48
+        "systems": 57
       },
       {
         "name": "Toggletip",
@@ -530,18 +685,23 @@
   },
   "dialog": {
     "canonicalName": "Dialog",
-    "systemCoverage": 54,
-    "implementationCount": 59,
+    "systemCoverage": 63,
+    "implementationCount": 69,
     "names": [
       {
         "name": "Modal",
         "relationshipType": "alias",
-        "systems": 39
+        "systems": 46
       },
       {
         "name": "Dialog",
         "relationshipType": "primary",
-        "systems": 17
+        "systems": 19
+      },
+      {
+        "name": "Popconfirm",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Alert dialog",
@@ -562,18 +722,33 @@
   },
   "table": {
     "canonicalName": "Table",
-    "systemCoverage": 50,
-    "implementationCount": 51,
+    "systemCoverage": 57,
+    "implementationCount": 60,
     "names": [
       {
         "name": "Table",
         "relationshipType": "primary",
-        "systems": 43
+        "systems": 48
       },
       {
         "name": "Data table",
         "relationshipType": "alias",
-        "systems": 7
+        "systems": 8
+      },
+      {
+        "name": "Summary table",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Grid",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Tree grid",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Data grid",
@@ -584,16 +759,21 @@
   },
   "radio": {
     "canonicalName": "Radio",
-    "systemCoverage": 38,
-    "implementationCount": 38,
+    "systemCoverage": 47,
+    "implementationCount": 48,
     "names": [
       {
         "name": "Radio",
         "relationshipType": "primary",
-        "systems": 30
+        "systems": 33
       },
       {
         "name": "Radio group",
+        "relationshipType": "alias",
+        "systems": 4
+      },
+      {
+        "name": "Radio button",
         "relationshipType": "alias",
         "systems": 3
       },
@@ -608,6 +788,16 @@
         "systems": 1
       },
       {
+        "name": "Radio panel",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Radio input group",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
         "name": "Radios",
         "relationshipType": "alias",
         "systems": 1
@@ -618,7 +808,12 @@
         "systems": 1
       },
       {
-        "name": "Radio button",
+        "name": "Rich radio button",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Selection controls",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -626,13 +821,23 @@
   },
   "icon": {
     "canonicalName": "Icon",
-    "systemCoverage": 35,
-    "implementationCount": 32,
+    "systemCoverage": 42,
+    "implementationCount": 39,
     "names": [
       {
         "name": "Icon",
         "relationshipType": "primary",
-        "systems": 32
+        "systems": 35
+      },
+      {
+        "name": "Icons",
+        "relationshipType": "alias",
+        "systems": 3
+      },
+      {
+        "name": "Symbol",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
@@ -650,13 +855,28 @@
   },
   "page-header": {
     "canonicalName": "Page header",
-    "systemCoverage": 7,
-    "implementationCount": 6,
+    "systemCoverage": 10,
+    "implementationCount": 10,
     "names": [
       {
         "name": "Page header",
         "relationshipType": "primary",
-        "systems": 6
+        "systems": 7
+      },
+      {
+        "name": "Header",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Plugin header",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Title bar",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
@@ -686,13 +906,23 @@
   },
   "spinner": {
     "canonicalName": "Spinner",
-    "systemCoverage": 28,
-    "implementationCount": 29,
+    "systemCoverage": 34,
+    "implementationCount": 35,
     "names": [
       {
         "name": "Spinner",
         "relationshipType": "primary",
-        "systems": 26
+        "systems": 29
+      },
+      {
+        "name": "Loader",
+        "relationshipType": "alias",
+        "systems": 2
+      },
+      {
+        "name": "Spin",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Progress spinner",
@@ -700,12 +930,12 @@
         "systems": 1
       },
       {
-        "name": "Loader",
+        "name": "Loader overlay",
         "relationshipType": "alias",
         "systems": 1
       },
       {
-        "name": "Loader overlay",
+        "name": "Loading",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -713,25 +943,35 @@
   },
   "empty-state": {
     "canonicalName": "Empty state",
-    "systemCoverage": 16,
-    "implementationCount": 16,
+    "systemCoverage": 20,
+    "implementationCount": 20,
     "names": [
       {
         "name": "Empty state",
         "relationshipType": "primary",
-        "systems": 16
+        "systems": 18
+      },
+      {
+        "name": "Empty",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Info state",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "pagination": {
     "canonicalName": "Pagination",
-    "systemCoverage": 50,
-    "implementationCount": 50,
+    "systemCoverage": 56,
+    "implementationCount": 56,
     "names": [
       {
         "name": "Pagination",
         "relationshipType": "primary",
-        "systems": 49
+        "systems": 55
       },
       {
         "name": "Pagination arrows",
@@ -742,13 +982,18 @@
   },
   "list": {
     "canonicalName": "List",
-    "systemCoverage": 35,
-    "implementationCount": 23,
+    "systemCoverage": 43,
+    "implementationCount": 36,
     "names": [
       {
         "name": "List",
         "relationshipType": "primary",
-        "systems": 17
+        "systems": 22
+      },
+      {
+        "name": "List box",
+        "relationshipType": "alias",
+        "systems": 3
       },
       {
         "name": "Action list",
@@ -756,12 +1001,32 @@
         "systems": 3
       },
       {
-        "name": "List box",
+        "name": "Ordered list",
         "relationshipType": "alias",
         "systems": 2
       },
       {
+        "name": "Unordered list",
+        "relationshipType": "alias",
+        "systems": 2
+      },
+      {
+        "name": "Link list",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Options list",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
         "name": "Listbox",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Structured list",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -769,25 +1034,25 @@
   },
   "grid": {
     "canonicalName": "Grid",
-    "systemCoverage": 32,
-    "implementationCount": 25,
+    "systemCoverage": 38,
+    "implementationCount": 31,
     "names": [
       {
         "name": "Grid",
         "relationshipType": "primary",
-        "systems": 25
+        "systems": 31
       }
     ]
   },
   "select": {
     "canonicalName": "Select",
-    "systemCoverage": 48,
-    "implementationCount": 49,
+    "systemCoverage": 57,
+    "implementationCount": 58,
     "names": [
       {
         "name": "Select",
         "relationshipType": "primary",
-        "systems": 45
+        "systems": 54
       },
       {
         "name": "Single select",
@@ -808,25 +1073,25 @@
   },
   "form": {
     "canonicalName": "Form",
-    "systemCoverage": 23,
-    "implementationCount": 15,
+    "systemCoverage": 27,
+    "implementationCount": 19,
     "names": [
       {
         "name": "Form",
         "relationshipType": "primary",
-        "systems": 15
+        "systems": 19
       }
     ]
   },
   "time-picker": {
     "canonicalName": "Time picker",
-    "systemCoverage": 15,
-    "implementationCount": 15,
+    "systemCoverage": 20,
+    "implementationCount": 20,
     "names": [
       {
         "name": "Time picker",
         "relationshipType": "primary",
-        "systems": 12
+        "systems": 14
       },
       {
         "name": "Time input",
@@ -834,7 +1099,22 @@
         "systems": 2
       },
       {
+        "name": "Timepicker",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
         "name": "Time field",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Time select",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Time",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -842,18 +1122,23 @@
   },
   "dropdown-menu": {
     "canonicalName": "Dropdown menu",
-    "systemCoverage": 28,
-    "implementationCount": 28,
+    "systemCoverage": 31,
+    "implementationCount": 31,
     "names": [
       {
         "name": "Dropdown",
         "relationshipType": "alias",
-        "systems": 21
+        "systems": 23
       },
       {
         "name": "Dropdown menu",
         "relationshipType": "primary",
         "systems": 6
+      },
+      {
+        "name": "Kebab menu",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Menu dropdown",
@@ -864,25 +1149,30 @@
   },
   "image": {
     "canonicalName": "Image",
-    "systemCoverage": 20,
-    "implementationCount": 13,
+    "systemCoverage": 24,
+    "implementationCount": 17,
     "names": [
       {
         "name": "Image",
         "relationshipType": "primary",
-        "systems": 13
+        "systems": 16
+      },
+      {
+        "name": "Img",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "card": {
     "canonicalName": "Card",
-    "systemCoverage": 51,
-    "implementationCount": 46,
+    "systemCoverage": 58,
+    "implementationCount": 53,
     "names": [
       {
         "name": "Card",
         "relationshipType": "primary",
-        "systems": 44
+        "systems": 51
       },
       {
         "name": "Cards",
@@ -898,25 +1188,30 @@
   },
   "skeleton": {
     "canonicalName": "Skeleton",
-    "systemCoverage": 21,
-    "implementationCount": 21,
+    "systemCoverage": 27,
+    "implementationCount": 27,
     "names": [
       {
         "name": "Skeleton",
         "relationshipType": "primary",
-        "systems": 21
+        "systems": 26
+      },
+      {
+        "name": "Skeleton loader",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "drawer": {
     "canonicalName": "Drawer",
-    "systemCoverage": 27,
-    "implementationCount": 26,
+    "systemCoverage": 32,
+    "implementationCount": 31,
     "names": [
       {
         "name": "Drawer",
         "relationshipType": "primary",
-        "systems": 22
+        "systems": 25
       },
       {
         "name": "Sheet",
@@ -932,35 +1227,55 @@
         "name": "Side sheet",
         "relationshipType": "alias",
         "systems": 1
+      },
+      {
+        "name": "Tray",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Floating drawer",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "heading": {
     "canonicalName": "Heading",
-    "systemCoverage": 12,
-    "implementationCount": 11,
+    "systemCoverage": 15,
+    "implementationCount": 14,
     "names": [
       {
         "name": "Heading",
         "relationshipType": "primary",
-        "systems": 11
+        "systems": 12
+      },
+      {
+        "name": "Title",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Headline",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "search": {
     "canonicalName": "Search",
-    "systemCoverage": 29,
-    "implementationCount": 21,
+    "systemCoverage": 32,
+    "implementationCount": 24,
     "names": [
       {
         "name": "Search",
         "relationshipType": "primary",
-        "systems": 15
+        "systems": 17
       },
       {
         "name": "Search field",
         "relationshipType": "alias",
-        "systems": 5
+        "systems": 6
       },
       {
         "name": "Search input",
@@ -971,8 +1286,8 @@
   },
   "file-upload": {
     "canonicalName": "File upload",
-    "systemCoverage": 16,
-    "implementationCount": 15,
+    "systemCoverage": 22,
+    "implementationCount": 21,
     "names": [
       {
         "name": "File upload",
@@ -980,17 +1295,79 @@
         "systems": 10
       },
       {
-        "name": "File input",
-        "relationshipType": "alias",
-        "systems": 2
-      },
-      {
         "name": "Upload",
         "relationshipType": "alias",
-        "systems": 2
+        "systems": 4
+      },
+      {
+        "name": "File input",
+        "relationshipType": "alias",
+        "systems": 3
+      },
+      {
+        "name": "File uploader",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "File drop",
+        "relationshipType": "alias",
+        "systems": 1
       },
       {
         "name": "Drop zone",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "File",
+        "relationshipType": "alias",
+        "systems": 1
+      }
+    ]
+  },
+  "progress-indicator": {
+    "canonicalName": "Progress indicator",
+    "systemCoverage": 33,
+    "implementationCount": 28,
+    "names": [
+      {
+        "name": "Stepper",
+        "relationshipType": "alias",
+        "systems": 18
+      },
+      {
+        "name": "Progress indicator",
+        "relationshipType": "primary",
+        "systems": 4
+      },
+      {
+        "name": "Steps",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Progress tracker",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Steppers",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Progress circle",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Step indicator",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Circular progress",
         "relationshipType": "alias",
         "systems": 1
       }
@@ -998,18 +1375,18 @@
   },
   "navigation-system": {
     "canonicalName": "Navigation system",
-    "systemCoverage": 8,
-    "implementationCount": 15,
+    "systemCoverage": 11,
+    "implementationCount": 19,
     "names": [
       {
-        "name": "Navigation vertical",
+        "name": "Side nav",
         "relationshipType": "alias",
         "systems": 2
       },
       {
-        "name": "Side nav",
+        "name": "Navigation vertical",
         "relationshipType": "alias",
-        "systems": 1
+        "systems": 2
       },
       {
         "name": "Top nav",
@@ -1037,7 +1414,22 @@
         "systems": 1
       },
       {
+        "name": "Nav link",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
         "name": "Navigation horizontal",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Side nav bar",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
+        "name": "Top nav bar",
         "relationshipType": "alias",
         "systems": 1
       },
@@ -1073,42 +1465,10 @@
       }
     ]
   },
-  "progress-indicator": {
-    "canonicalName": "Progress indicator",
-    "systemCoverage": 28,
-    "implementationCount": 23,
-    "names": [
-      {
-        "name": "Stepper",
-        "relationshipType": "alias",
-        "systems": 17
-      },
-      {
-        "name": "Progress indicator",
-        "relationshipType": "primary",
-        "systems": 3
-      },
-      {
-        "name": "Progress tracker",
-        "relationshipType": "alias",
-        "systems": 1
-      },
-      {
-        "name": "Steppers",
-        "relationshipType": "alias",
-        "systems": 1
-      },
-      {
-        "name": "Step indicator",
-        "relationshipType": "alias",
-        "systems": 1
-      }
-    ]
-  },
   "code-block": {
     "canonicalName": "Code block",
-    "systemCoverage": 8,
-    "implementationCount": 8,
+    "systemCoverage": 9,
+    "implementationCount": 9,
     "names": [
       {
         "name": "Code",
@@ -1121,6 +1481,11 @@
         "systems": 2
       },
       {
+        "name": "Source code editor",
+        "relationshipType": "alias",
+        "systems": 1
+      },
+      {
         "name": "Code highlighter",
         "relationshipType": "alias",
         "systems": 1
@@ -1129,13 +1494,13 @@
   },
   "visually-hidden": {
     "canonicalName": "Visually hidden",
-    "systemCoverage": 6,
-    "implementationCount": 6,
+    "systemCoverage": 7,
+    "implementationCount": 7,
     "names": [
       {
         "name": "Visually hidden",
         "relationshipType": "primary",
-        "systems": 5
+        "systems": 6
       },
       {
         "name": "Offscreen",
@@ -1146,8 +1511,8 @@
   },
   "inline-edit": {
     "canonicalName": "Inline edit",
-    "systemCoverage": 4,
-    "implementationCount": 4,
+    "systemCoverage": 5,
+    "implementationCount": 5,
     "names": [
       {
         "name": "Inline edit",
@@ -1158,18 +1523,23 @@
         "name": "Inline editable fields",
         "relationshipType": "alias",
         "systems": 1
+      },
+      {
+        "name": "In place edit",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
   "logo": {
     "canonicalName": "Logo",
-    "systemCoverage": 6,
-    "implementationCount": 4,
+    "systemCoverage": 7,
+    "implementationCount": 5,
     "names": [
       {
         "name": "Logo",
         "relationshipType": "primary",
-        "systems": 4
+        "systems": 5
       }
     ]
   }
