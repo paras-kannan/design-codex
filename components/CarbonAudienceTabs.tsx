@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { Accessibility, ArrowUpRight, BookOpen, ListChecks, Palette, RefreshCw } from "lucide-react";
+import { AudienceSwitcher, type Audience } from "./AudienceSwitcher";
 import { CodeSnippet } from "./CodeSnippet";
 import styles from "./CarbonAudienceTabs.module.css";
 
@@ -25,18 +26,15 @@ export function CarbonAudienceTabs({
   storybookUrl: string | null;
   githubUrl: string | null;
 }) {
-  const [audience, setAudience] = useState<"design" | "developer">("design");
+  const [audience, setAudience] = useState<Audience>("design");
 
   return (
     <section className={styles.section} aria-labelledby="audience-title">
       <p className={styles.eyebrow}>Use Carbon</p>
       <div className={styles.heading}>
         <h2 id="audience-title">Choose your perspective</h2>
-        <div className={styles.tabs} aria-label="Audience">
-          <button aria-pressed={audience === "design"} onClick={() => setAudience("design")}>Design</button>
-          <button aria-pressed={audience === "developer"} onClick={() => setAudience("developer")}>Developer</button>
-        </div>
       </div>
+      <AudienceSwitcher value={audience} onChange={setAudience} />
 
       {audience === "design" ? (
         <div className={styles.panel}>
