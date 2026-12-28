@@ -10,6 +10,10 @@
 .intro { max-width: 560px; color: var(--gray-muted); font-size: 1.08rem; line-height: 1.65; }
 .heroCover { aspect-ratio: 690 / 388; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card, var(--background)); }
 .heroCover img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.successor { max-width: 560px; padding: var(--space-4) var(--space-5); border: 1px solid var(--border-hover); border-radius: var(--radius); background: var(--card, var(--background)); }
+.successor p { color: var(--foreground); font-size: .94rem; line-height: 1.55; }
+.successor a { margin-top: var(--space-2); display: inline-flex; align-items: center; gap: .35rem; color: var(--atlas-ink, var(--atlas)); font-size: .94rem; font-weight: 600; }
+.successor a:hover { text-decoration: underline; }
 .actions { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: .75rem; }
 .actions a svg:last-child { transition: color 150ms ease, transform 150ms ease; }
 .actions a:hover svg:last-child { transform: translate(2px, -2px); }
