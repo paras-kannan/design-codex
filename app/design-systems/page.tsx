@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { CatalogView } from "@/components/CatalogView";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getCatalog } from "@/lib/catalog";
+import { getComponentsCatalog } from "@/lib/components-catalog";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -17,6 +18,8 @@ export default async function DesignSystemsPage({
   const q = (await searchParams).q;
   const query = typeof q === "string" ? q : "";
 
+  const components = getComponentsCatalog().map(({ name, slug, searchTerms }) => ({ name, slug, searchTerms }));
+
   return (
     <>
       <SiteHeader />
@@ -25,7 +28,7 @@ export default async function DesignSystemsPage({
           <h1>Design systems</h1>
           <p>Explore design systems from products and organizations around the world.</p>
         </header>
-        <CatalogView key={query} systems={getCatalog()} initialQuery={query} />
+        <CatalogView key={query} systems={getCatalog()} components={components} />
       </main>
     </>
   );

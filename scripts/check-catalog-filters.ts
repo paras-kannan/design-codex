@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { getCatalog } from "../lib/catalog";
-import { matchesFilters, searchSystems, sortSystems, suggestSystems, type CatalogFilters } from "../lib/catalog-filters";
+import { matchesFilters, searchComponents, searchSystems, sortSystems, suggestSystems, type CatalogFilters } from "../lib/catalog-filters";
+import { getComponentsCatalog } from "../lib/components-catalog";
 import { TECHNOLOGY_ICONS } from "../lib/technology-icons";
 import { EDITORIAL_PROFILES } from "../lib/editorial-profiles";
 
@@ -29,6 +30,18 @@ assert.equal(searchSystems(systems, "nice desgin sytem")[0]?.name, "NICE Design 
 assert.equal(searchSystems(systems, "cloudscpe")[0]?.name, "Cloudscape");
 assert.deepEqual(searchSystems(systems, "patern").map((system) => system.name).sort(), ["FutureLearn Pattern Library", "PatternFly"]);
 assert.equal(suggestSystems(systems, "", 3).length, 3);
+for (const technology of ["Vue", "React"]) {
+  const found = searchSystems(systems, technology.toLowerCase());
+  assert.ok(systems.filter((system) => system.frameworks.includes(technology)).every((system) => found.includes(system)));
+  assert.equal(new Set(found).size, found.length);
+}
+const components = getComponentsCatalog();
+assert.ok(searchComponents(components, "button").some((component) => component.slug === "button"));
+assert.ok(searchComponents(components, "Buttons").some((component) => component.slug === "button"));
+assert.ok(searchComponents(components, "date picker").some((component) => component.slug === "date-picker"));
+assert.ok(searchComponents(components, "modal").some((component) => component.slug === "dialog"));
+assert.deepEqual(searchComponents(components, "carbon"), []);
+assert.equal(systems.find((system) => system.id === "shopify-polaris")?.npm_package, null);
 assert.deepEqual([...technologies].filter((technology) => !TECHNOLOGY_ICONS[technology]), []);
 assert.equal(Object.keys(EDITORIAL_PROFILES).length, systems.length - 1);
 assert.deepEqual(Object.keys(EDITORIAL_PROFILES).filter((id) => !systems.some((system) => system.id === id)), []);
