@@ -1,4 +1,4 @@
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { getCatalog } from "../lib/catalog";
 import type { CommitWeek, CuratedSystem, LiveData, LiveDataMap } from "../lib/types";
@@ -200,10 +200,15 @@ async function fetchOne(system: CuratedSystem): Promise<LiveData> {
 async function main() {
   const systems: CuratedSystem[] = getCatalog();
 
+  const previous: LiveDataMap = JSON.parse(await readFile(LIVE_PATH, "utf8"));
+
   const live: LiveDataMap = {};
   for (const system of systems) {
     console.log(`Fetching ${system.id}...`);
-    live[system.id] = await fetchOne(system);
+    const fresh = await fetchOne(system);
+    // GitHub answers 202 while it computes commit stats. Keep the last known history instead of blanking it.
+    if (fresh.stars !== null) fresh.commit_activity ??= previous[system.id]?.commit_activity ?? null;
+    live[system.id] = fresh;
     // Stay well under GitHub's unauthenticated/authenticated rate limits.
     await new Promise((resolve) => setTimeout(resolve, 500));
   }
