@@ -1,4 +1,4 @@
-import { CircleCheck, CircleHelp, Clock, TriangleAlert } from "lucide-react";
+import { Archive, CircleCheck, CircleHelp, Clock, TriangleAlert } from "lucide-react";
 import type { HealthLabel } from "@/lib/types";
 import styles from "./HealthFlag.module.css";
 
@@ -6,6 +6,7 @@ export const HEALTH_FLAG = {
   Active: { icon: CircleCheck, text: "Active", title: "Commits in the last 3 months." },
   Slowing: { icon: Clock, text: "Slowing", title: "No commits in the last 3+ months." },
   Stale: { icon: TriangleAlert, text: "Stale", title: "No commits in over a year." },
+  Archived: { icon: Archive, text: "Repo archived", title: "This GitHub repository is archived and gets no more updates. The system may continue somewhere else." },
   Unknown: { icon: CircleHelp, text: "No data", title: "Commit history unavailable, maintenance status not verified." },
 } as const;
 

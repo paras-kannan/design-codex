@@ -8,6 +8,7 @@ import type { CuratedSystem, DesignSystem, LiveData } from "./types";
 
 const EMPTY_LIVE: LiveData = {
   stars: null,
+  archived: null,
   open_issues: null,
   issues_enabled: null,
   last_commit_at: null,
