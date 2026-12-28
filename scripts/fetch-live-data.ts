@@ -13,6 +13,7 @@ const GITHUB_HEADERS: Record<string, string> = {
 
 const EMPTY_LIVE: LiveData = {
   stars: null,
+  archived: null,
   open_issues: null,
   issues_enabled: null,
   last_commit_at: null,
@@ -142,6 +143,7 @@ async function fetchGithubData(repo: string): Promise<Partial<LiveData>> {
 
   return {
     stars: repoData.stargazers_count ?? null,
+    archived: repoData.archived ?? null,
     last_commit_at: repoData.pushed_at ?? null,
     contributors_count,
     latest_release_tag,
