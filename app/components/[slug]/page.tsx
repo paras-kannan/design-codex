@@ -37,7 +37,8 @@ export default async function ComponentDetailPage({
 
   const names = getNameDistribution(slug);
   const implementations = getImplementations(slug);
-  const systemCountLabel = `${component.systemCount} verified design ${component.systemCount === 1 ? "system" : "systems"}`;
+  // Names other than the component's own, so a page never says "also called Button" on Button.
+  const otherNames = names.filter((entry) => entry.name.toLowerCase() !== component.name.toLowerCase());
   const implementationsHeading =
     implementations.length === 0
       ? "Implementations"
@@ -57,28 +58,22 @@ export default async function ComponentDetailPage({
         <header className={styles.hero}>
           <h1>{component.name}</h1>
           <p className={styles.description}>{component.description}</p>
-          <p className={styles.count}>{component.category} component · {systemCountLabel}</p>
+          <div className={styles.meta}>
+            <span>{component.category} component</span>
+            {otherNames.length > 0 && (
+              <>
+                <span aria-hidden="true">·</span>
+                <span>Also called</span>
+                <ul className={styles.nameList} aria-label="Other names">
+                  {otherNames.map((entry) => (
+                    <li key={entry.name} className={styles.nameBadge}>{entry.name}</li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </div>
         </header>
 
-        <section className={styles.section} aria-labelledby="names-title">
-          <h2 id="names-title">How systems name this</h2>
-          {names.length === 0 ? (
-            <p className={styles.empty}>No verified name data found yet for this component.</p>
-          ) : (
-            <>
-              <p className={styles.tip}>
-                {names.length === 1
-                  ? "Every verified system uses the same name. Search docs with it."
-                  : "Systems use different names for this. Try each one when searching docs or Figma libraries."}
-              </p>
-              <ul className={styles.nameList}>
-                {names.map((entry) => (
-                  <li key={entry.name} className={styles.nameBadge}>{entry.name}</li>
-                ))}
-              </ul>
-            </>
-          )}
-        </section>
 
         <section className={styles.section} aria-labelledby="systems-title">
           <h2 id="systems-title">{implementationsHeading}</h2>
