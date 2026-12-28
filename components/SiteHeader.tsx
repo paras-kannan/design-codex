@@ -24,8 +24,8 @@ export function SiteHeader({
         <form className={styles.search} action="/design-systems" role="search">
           <SearchInput
             name="q"
-            aria-label="Search design systems"
-            placeholder="Search design systems"
+            aria-label="Search design systems and components"
+            placeholder="Search systems or components"
             value={onQueryChange ? query : undefined}
             onChange={(event) => onQueryChange?.(event.target.value)}
           />

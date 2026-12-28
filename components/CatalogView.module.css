@@ -24,6 +24,11 @@
 .suggestions button span { font-size: .84rem; font-weight: 650; }
 .suggestions button small { color: var(--gray-muted); font-size: .72rem; text-align: right; }
 .results { min-height: 560px; padding-top: var(--space-5); }
+.componentMatches { margin-bottom: var(--space-5); display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.componentMatches > span { margin-right: var(--space-2); color: var(--gray-muted); font-size: .84rem; }
+.componentMatches a { min-height: 40px; padding: 0 var(--space-4); display: inline-flex; align-items: center; gap: .4rem; border: 1px solid var(--border-hover); border-radius: 999px; background: var(--card, var(--background)); color: var(--atlas-ink, var(--atlas)); font-size: .88rem; font-weight: 600; transition: border-color var(--motion-fast) ease; }
+.componentMatches a:hover { border-color: var(--atlas); }
+.componentMatches a:focus-visible { outline: 2px solid var(--atlas); outline-offset: 2px; }
 .emptyState { min-height: 420px; padding: var(--space-8); display: grid; place-content: center; justify-items: center; border: 1px dashed var(--border); border-radius: var(--radius); background: var(--surface); text-align: center; }
 .emptyState > svg { margin-bottom: var(--space-3); color: var(--gray-muted); }
 .emptyState h3 { margin: 0; font-size: 1.1rem; }

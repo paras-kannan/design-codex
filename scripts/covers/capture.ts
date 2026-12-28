@@ -71,10 +71,12 @@ async function hideOverlays(target: Page | Frame, demo: string, css?: string) {
 }
 
 async function capture(context: BrowserContext, link: Link, rule: SiteRule): Promise<Outcome> {
-  const demo = rule.components?.[link.matchedComponentName]?.demo ?? rule.demo!;
+  const override = rule.components?.[link.matchedComponentName]?.demo;
+  const coversPage = override ? undefined : rule.coversPage;
+  const demo = override ?? (coversPage ? `a[href$="${new URL(link.componentUrl).pathname}"] ${rule.demo}` : rule.demo!);
   const page = await context.newPage();
   try {
-    const response = await visit(page, link.componentUrl);
+    const response = await visit(page, coversPage ?? link.componentUrl);
     const status = response?.status() ?? 0;
     if ([401, 403, 429].includes(status)) return { status: "blocked", reason: `http ${status}` };
     if (status >= 400) return { status: "dead", reason: `http ${status}` };
@@ -97,7 +99,8 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
     }
 
     const headings = await target.locator("h1, h2").evaluateAll((all) => all.slice(0, 12).map((h) => h.textContent ?? ""));
-    if (!isRightPage({ requested: link.componentUrl, final: page.url(), title: await page.title(), headings, name: link.matchedComponentName })) {
+    // On a covers page the selector already ties the picture to this component.
+    if (!coversPage && !isRightPage({ requested: link.componentUrl, final: page.url(), title: await page.title(), headings, name: link.matchedComponentName })) {
       return { status: "wrong-page", reason: page.url() };
     }
 
