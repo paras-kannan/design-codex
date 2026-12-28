@@ -351,7 +351,8 @@
     "best_for": ["enterprise", "developer-tools", "content-heavy-products"],
     "license": "MIT",
     "token_format": "Forma 36 tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/contentful.svg"
   },
   "Decathlon Design System - Vitamin": {
     "company": "Decathlon",
@@ -673,7 +674,8 @@
     "best_for": ["developer-tools", "enterprise", "data-heavy-products"],
     "license": "MPL-2.0",
     "token_format": "Helios design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/hashicorp.svg"
   },
   "Heroku Purple3": {
     "company": "Heroku",
@@ -923,7 +925,8 @@
     "best_for": ["developer-tools", "enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "TypeScript theme objects and CSS variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/mantine.svg"
   },
   "Marvel Styleguide": {
     "company": "Marvel",
@@ -1003,7 +1006,8 @@
     "best_for": ["developer-tools", "enterprise", "data-heavy-products"],
     "license": "Apache-2.0",
     "token_format": "LeafyGreen design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/mongodb.svg"
   },
   "Monzo Tone of Voice": {
     "company": "Monzo",
@@ -1012,7 +1016,8 @@
     "guidance": ["accessibility", "content", "internationalization"],
     "best_for": ["consumer-products", "content-heavy-products"],
     "license": "Proprietary",
-    "theming": "none"
+    "theming": "none",
+    "logo_path": "/system-logos/monzo.svg"
   },
   "Morningstar Design System": {
     "company": "Morningstar",
@@ -1033,7 +1038,8 @@
     "best_for": ["content-heavy-products", "consumer-products"],
     "license": "MPL-2.0",
     "token_format": "Sass variables",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/mozilla.svg"
   },
   "NationBuilder Radius": {
     "company": "NationBuilder",
@@ -1210,7 +1216,8 @@
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "Porsche design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/porsche.svg"
   },
   "Priceline Design System": {
     "company": "Priceline",
@@ -1372,7 +1379,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Semi design tokens and CSS variables",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/bytedance.svg"
   },
   "Semrush Intergalactic Design System": {
     "company": "Semrush",
@@ -1384,7 +1392,8 @@
     "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
     "license": "MIT",
     "token_format": "Intergalactic design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/semrush.svg"
   },
   "Shoelace": {
     "company": "Font Awesome",
@@ -1396,7 +1405,8 @@
     "best_for": ["developer-tools", "multi-brand-products"],
     "license": "MIT",
     "token_format": "CSS custom properties",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/fontawesome.svg"
   },
   "Shopify Polaris": {
     "company": "Shopify",
@@ -1433,7 +1443,8 @@
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Siemens iX design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/siemens.svg"
   },
   "Singapore Government Design System": {
     "company": "Government Technology Agency of Singapore",
@@ -1608,7 +1619,8 @@
     "best_for": ["enterprise", "commerce", "multi-brand-products"],
     "license": "Proprietary",
     "token_format": "VPDS design tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/visa.svg"
   },
   "Vibe": {
     "company": "monday.com",
@@ -1677,7 +1689,8 @@
     "best_for": ["enterprise", "consumer-products", "multi-brand-products"],
     "license": "MIT",
     "token_format": "Theme object and semantic scales",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/welcometothejungle.svg"
   },
   "Wikimedia Codex": {
     "company": "Wikimedia Foundation",
@@ -1735,7 +1748,8 @@
     "best_for": ["commerce", "developer-tools", "consumer-products"],
     "license": "MIT",
     "token_format": "Tailwind theme configuration",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/lemonsqueezy.svg"
   },
   "Michelin Motion": {
     "company": "Michelin",
@@ -1778,7 +1792,8 @@
     "best_for": ["developer-tools", "enterprise", "data-heavy-products"],
     "license": "Proprietary documentation; selected assets open source",
     "token_format": "Geist semantic design tokens",
-    "theming": "single-brand"
+    "theming": "single-brand",
+    "logo_path": "/system-logos/vercel.svg"
   },
   "Workday Canvas": {
     "company": "Workday",
@@ -1811,6 +1826,7 @@
     "best_for": ["enterprise", "content-heavy-products", "data-heavy-products", "multi-brand-products"],
     "license": "Apache-2.0",
     "token_format": "Garden semantic theme tokens",
-    "theming": "multi-brand"
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/zendesk.svg"
   }
 }
