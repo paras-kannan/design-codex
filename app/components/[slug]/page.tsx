@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { ArrowLeft } from "lucide-react";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/Button";
-import { ComponentSpecimen } from "@/components/ComponentSpecimen";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getComponentsCatalog } from "@/lib/components-catalog";
 import { getImplementations, getNameDistribution } from "@/lib/component-relationships";
@@ -56,15 +55,9 @@ export default async function ComponentDetailPage({
       </nav>
       <main className={`paper ${styles.main}`}>
         <header className={styles.hero}>
-          <div className={styles.specimen}>
-            <ComponentSpecimen type={component.specimenType} />
-          </div>
-          <div className={styles.heroCopy}>
-            <p className={styles.eyebrow}>{component.category}</p>
-            <h1>{component.name}</h1>
-            <p className={styles.description}>{component.description}</p>
-            <p className={styles.count}>{systemCountLabel}</p>
-          </div>
+          <h1>{component.name}</h1>
+          <p className={styles.description}>{component.description}</p>
+          <p className={styles.count}>{component.category} component · {systemCountLabel}</p>
         </header>
 
         <section className={styles.section} aria-labelledby="names-title">
