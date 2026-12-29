@@ -921,6 +921,8 @@ export const SITES: Record<string, SiteRule> = {
     },
     aliases: { badge: ["badge group"], "dropdown-menu": ["dropdown", "context menu"], menu: ["command menu"], icon: ["featured icon"], "text-field": ["input", "verification code input"], "progress-bar": ["progress indicator"], "progress-indicator": ["progress steps"], radio: ["radio button", "radio group"], combobox: ["multi select"], "text-area": ["textarea"], switch: ["toggle"], "date-picker": ["calendar", "date picker"], "code-block": ["code snippet"], divider: ["content divider"], "file-upload": ["file uploader"], "navigation-system": ["header navigation", "sidebar navigation"], spinner: ["loading indicator"], dialog: ["modal"], toast: ["notification"], "page-header": ["page header", "section header"], card: ["card header"] },
   },
+  // Its links were copied from the site by hand and are marked "by-hand", so a rebuild keeps them.
+  "servicenow-horizon": { demo: "main", skip: "the site refuses automated visits" },
   "astro-uxds": { demo: "main", skip: "component pages now redirect to a sign in page" },
   "adjust-atlas": {
     demo: "main",

@@ -2294,5 +2294,18 @@
     "token_format": "JavaScript and Sass design tokens",
     "theming": "single-brand",
     "logo_path": "/system-logos/okta.svg"
+  },
+  "ServiceNow Horizon": {
+    "company": "ServiceNow",
+    "description": "ServiceNow’s system for workspace apps, where agents and operations staff handle cases, incidents, and requests across many open records.",
+    "npm_package": "@servicenow/react-components",
+    "figma_url": "https://www.figma.com/@servicenow",
+    "tokens_url": "https://horizon.servicenow.com/workspace/foundations/color/palettes",
+    "frameworks": ["React", "Web Components"],
+    "guidance": ["accessibility", "forms", "data-visualization", "navigation"],
+    "best_for": ["enterprise", "data-heavy-products"],
+    "license": "MIT",
+    "theming": "multi-brand",
+    "logo_path": "/system-logos/servicenow.png"
   }
 }

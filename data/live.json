@@ -96076,5 +96076,20 @@
     "fetched_at": "2026-12-29T14:55:19.341Z",
     "commit_activity": null,
     "top_issues": null
+  },
+  "servicenow-horizon": {
+    "stars": null,
+    "archived": null,
+    "open_issues": null,
+    "issues_enabled": null,
+    "last_commit_at": null,
+    "contributors_count": null,
+    "latest_release_tag": "0.1.8",
+    "latest_release_at": "2026-03-17T05:22:56.213Z",
+    "npm_weekly_downloads": 601,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-12-29T15:08:42.247Z",
+    "commit_activity": null,
+    "top_issues": null
   }
 }

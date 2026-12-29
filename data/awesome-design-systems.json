@@ -1422,5 +1422,13 @@
     "has_voice_and_tone": false,
     "has_designers_kit": false,
     "source_url": "https://github.com/okta/odyssey"
+  },
+  {
+    "name": "ServiceNow Horizon",
+    "site_url": "https://horizon.servicenow.com/workspace/overview",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": true,
+    "source_url": "https://horizon.servicenow.com/workspace/overview"
   }
 ]

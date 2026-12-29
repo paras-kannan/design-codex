@@ -22,7 +22,8 @@ type Relationship = {
   componentUrl: string;
   relationshipType: RelationshipType;
   verified: boolean;
-  verificationMethod: "http-200" | "unchecked";
+  // "by-hand": copied from the site by a person, because it refuses automated visits.
+  verificationMethod: "http-200" | "unchecked" | "by-hand";
 };
 
 type FailureReason =
@@ -348,8 +349,9 @@ async function main() {
   const relationships: Relationship[] = [];
   const failures: UnmatchedSystem[] = [];
   const previousLinks = new Map<string, Relationship[]>();
+  const previous = JSON.parse(await readFile(OUTPUT_PATH, "utf8")) as { relationships: Relationship[] };
+  const byHand = previous.relationships.filter((r) => r.verificationMethod === "by-hand");
   if (only) {
-    const previous = JSON.parse(await readFile(OUTPUT_PATH, "utf8")) as { relationships: Relationship[] };
     relationships.push(...previous.relationships.filter((r) => !only.includes(r.systemId)));
     for (const r of previous.relationships) {
       if (only.includes(r.systemId)) previousLinks.set(r.systemId, [...(previousLinks.get(r.systemId) ?? []), r]);
@@ -359,6 +361,11 @@ async function main() {
   }
 
   for (const system of systems) {
+    const checkedByHand = byHand.filter((r) => r.systemId === system.id);
+    if (checkedByHand.length > 0) {
+      relationships.push(...checkedByHand);
+      continue;
+    }
     console.log(`Crawling ${system.id}...`);
     try {
       const rule = SITES[system.id];
