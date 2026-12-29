@@ -45,6 +45,7 @@ export interface CuratedSystem {
   theming: Theming;
   tags: string[]; // Legacy discovery metadata; don't expose as a primary filter.
   listing_only?: boolean;
+  successor?: { name: string; url: string; note: string }; // what the same team works on now; name is the link label
   has_components?: boolean;
   has_voice_and_tone?: boolean;
   has_designers_kit?: boolean;

@@ -89,6 +89,7 @@
   "Aragon UI": {
     "company": "Aragon",
     "description": "A public React component library created for interfaces in the Aragon ecosystem.",
+    "successor": { "name": "See Governance UI Kit", "url": "https://www.npmjs.com/package/@aragon/gov-ui-kit", "note": "The repository for this library is archived. Aragon now publishes a newer one called Governance UI Kit, built for governance apps." },
     "github_repo": "aragon/ui",
     "frameworks": ["React"],
     "guidance": ["accessibility", "forms", "navigation", "responsive-design"],
@@ -189,9 +190,9 @@
   "Backpack (Skyscanner)": {
     "company": "Skyscanner",
     "description": "Skyscanner’s traveller-focused system of foundations, accessible guidance, Figma libraries, and reusable product components.",
-    "github_repo": "skyscanner/backpack",
-    "npm_package": "@skyscanner/backpack-web",
-    "frameworks": ["React", "React Native", "iOS", "Android"],
+    "github_repo": "Skyscanner/backpack-foundations",
+    "npm_package": null,
+    "frameworks": ["iOS", "Android", "Jetpack Compose"],
     "tokens_url": "https://www.skyscanner.design/latest/foundations/colours/overview-DOFKsdZ0",
     "guidance": ["accessibility", "content", "motion", "forms", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["consumer-products", "commerce"],
@@ -340,6 +341,7 @@
   "Cloudflare": {
     "company": "Cloudflare",
     "description": "Cloudflare’s legacy React UI repository of components, styles, icons, and utilities for web dashboards.",
+    "successor": { "name": "Continues as Kumo", "url": "https://kumo-ui.com", "note": "This library is no longer maintained. Cloudflare now publishes a newer one called Kumo." },
     "github_repo": "cloudflare/cf-ui",
     "frameworks": ["React"],
     "guidance": ["forms", "data-visualization", "navigation", "responsive-design"],
@@ -758,6 +760,8 @@
   "HubSpot Canvas": {
     "company": "HubSpot",
     "description": "HubSpot’s legacy public design reference for brand expression, interface foundations, content, components, and product patterns.",
+    "site_url": "https://developers.hubspot.com/docs/apps/developer-platform/add-features/ui-extensions/ui-components/overview",
+    "successor": { "name": "See HubSpot UI extension components", "url": "https://developers.hubspot.com/docs/apps/developer-platform/add-features/ui-extensions/ui-components/overview", "note": "Canvas's public site is gone. HubSpot publishes components for building app extensions, which is not a full replacement." },
     "github_repo": "HubSpot/canvas",
     "frameworks": [],
     "guidance": ["content", "forms", "data-visualization", "navigation", "responsive-design"],
@@ -1368,6 +1372,7 @@
   "Salesforce Lightning Design System": {
     "company": "Salesforce",
     "description": "Salesforce’s enterprise design language with accessible components, interaction patterns, design tokens, content standards, and tools for Lightning experiences.",
+    "successor": { "name": "Continues as SLDS 2", "url": "https://www.lightningdesignsystem.com", "note": "The repository for the first version is archived. Salesforce now develops SLDS 2." },
     "github_repo": "salesforce-ux/design-system",
     "npm_package": "@salesforce-ux/design-system",
     "frameworks": ["HTML", "Sass", "CSS", "Lightning Web Components"],
@@ -1491,6 +1496,7 @@
   "Shoelace": {
     "company": "Font Awesome",
     "description": "A sunset but still usable library of accessible, framework-agnostic Lit web components, succeeded by the actively developed Web Awesome project.",
+    "successor": { "name": "Continues as Web Awesome", "url": "https://webawesome.com", "note": "Shoelace is no longer developed. The same team now builds Web Awesome." },
     "github_repo": "shoelace-style/shoelace",
     "npm_package": "@shoelace-style/shoelace",
     "frameworks": ["Web Components"],
@@ -1745,10 +1751,10 @@
   },
   "VMware Clarity Design System": {
     "company": "Broadcom",
-    "description": "An open enterprise system with Angular components, framework-neutral web components, accessible patterns, icons, design tokens, and detailed product guidance.",
-    "github_repo": "vmware-clarity/core",
-    "npm_package": "@cds/core",
-    "frameworks": ["Web Components", "Angular", "React", "Vue"],
+    "description": "An open enterprise system with Angular components, CSS styles, accessible patterns, icons, design tokens, and detailed product guidance.",
+    "github_repo": "vmware-clarity/ng-clarity",
+    "npm_package": "@clr/angular",
+    "frameworks": ["Angular", "CSS"],
     "guidance": ["accessibility", "content", "motion", "forms", "data-visualization", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["enterprise", "developer-tools", "data-heavy-products", "multi-brand-products"],
     "license": "MIT",
