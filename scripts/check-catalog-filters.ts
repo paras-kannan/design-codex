@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import { getCatalog } from "../lib/catalog";
 import { matchesFilters, searchComponents, searchSystems, sortSystems, suggestSystems, type CatalogFilters } from "../lib/catalog-filters";
 import { getComponentsCatalog } from "../lib/components-catalog";
 import { computeHealthLabel } from "../lib/health";
 import { TECHNOLOGY_ICONS } from "../lib/technology-icons";
 import { EDITORIAL_PROFILES } from "../lib/editorial-profiles";
+import { systemLogo } from "../lib/system-logo";
 
 const systems = getCatalog();
 const sample = systems.find((system) => system.id === "carbon")!.live;
@@ -49,7 +51,11 @@ assert.deepEqual(searchComponents(components, "carbon"), []);
 assert.equal(systems.find((system) => system.id === "shopify-polaris")?.npm_package, null);
 assert.deepEqual(systems.filter((system) => system.successor).map((system) => system.id).sort(), ["aragon-ui", "cloudflare", "hubspot-canvas", "salesforce-lightning-design-system", "shoelace"]);
 assert.equal(systems.find((system) => system.id === "vmware-clarity-design-system")?.github_repo, "vmware-clarity/ng-clarity");
-assert.equal(systems.length, 155);
+assert.equal(systems.length, 176);
+// Component cards show the system logo next to its name.
+assert.deepEqual(systems.filter((system) => !existsSync(`public${systemLogo(system)}`)).map((system) => system.id), []);
+assert.equal(systems.find((system) => system.id === "juspay-blend")?.name, "Blend");
+assert.equal(systems.find((system) => system.id === "ux4g")?.github_repo, "ux4g-negd/web_design_system");
 assert.equal(systems.find((system) => system.id === "aragon-ui")?.license, "MIT");
 assert.deepEqual([...technologies].filter((technology) => !TECHNOLOGY_ICONS[technology]), []);
 assert.equal(Object.keys(EDITORIAL_PROFILES).length, systems.length - 1);

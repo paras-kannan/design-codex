@@ -18,7 +18,9 @@ export function isRightPage(page: { requested: string; final: string; title: str
   if (!squash(new URL(page.final).pathname).includes(lastSegment(page.requested))) return false;
   // Singular stem, so "Buttons" still names the Button page and vice versa.
   const stem = squash(page.name).replace(/s$/, "");
-  return words.some((text) => squash(text).includes(stem));
+  // Any order, so "Input - Aadhaar" still names the Aadhaar input page.
+  const parts = page.name.split(/\s+/).map((part) => squash(part).replace(/s$/, ""));
+  return words.some((text) => squash(text).includes(stem) || parts.every((part) => squash(text).includes(part)));
 }
 
 // Longest matching rule for "User-agent: *" wins, Allow beats Disallow on ties.

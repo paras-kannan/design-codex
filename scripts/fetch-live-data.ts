@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { parseArgs } from "node:util";
 import { getCatalog } from "../lib/catalog";
 import type { CommitWeek, CuratedSystem, LiveData, LiveDataMap } from "../lib/types";
 
@@ -200,11 +201,14 @@ async function fetchOne(system: CuratedSystem): Promise<LiveData> {
 }
 
 async function main() {
-  const systems: CuratedSystem[] = getCatalog();
+  // --system a,b refreshes only those and keeps every other entry as is.
+  const { values } = parseArgs({ options: { system: { type: "string" } } });
+  const only = values.system?.split(",");
+  const systems: CuratedSystem[] = getCatalog().filter((system) => !only || only.includes(system.id));
 
   const previous: LiveDataMap = JSON.parse(await readFile(LIVE_PATH, "utf8"));
 
-  const live: LiveDataMap = {};
+  const live: LiveDataMap = only ? { ...previous } : {};
   for (const system of systems) {
     console.log(`Fetching ${system.id}...`);
     const fresh = await fetchOne(system);
