@@ -2,15 +2,23 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
-import { ArrowRight, Search } from "lucide-react";
+import { useEffect, useEffectEvent, useId, useRef, useState, type KeyboardEvent } from "react";
+import { flushSync } from "react-dom";
+import { ArrowRight, LoaderCircle, Search } from "lucide-react";
 import type { DesignSystem } from "@/lib/types";
+import { CATALOG_POSITION } from "./BackToCatalog";
 import { SystemCard } from "./SystemCard";
 import { FilterBar, type Filters } from "./FilterBar";
 import { SearchInput } from "./SearchInput";
 import { Button } from "./Button";
 import { matchesFilters, searchComponents, searchSystems, sortSystems, suggestSystems, type SearchableComponent } from "@/lib/catalog-filters";
 import styles from "./CatalogView.module.css";
+
+const PAGE_SIZE = 24;
+const LOAD_DELAY_MS = 1000;
+// The most systems shown so far. Kept while moving between pages, so the list
+// does not load step by step again. A full page refresh resets it.
+let mostShown = PAGE_SIZE;
 
 const EMPTY_FILTERS: Filters = {
   query: "",
@@ -125,8 +133,16 @@ export function CatalogView({
   const [filters, setFilters] = useState<Filters>({
     ...EMPTY_FILTERS,
     query: searchParams.get("q") ?? "",
+    technology: searchParams.getAll("technology"),
+    includes: searchParams.getAll("includes"),
+    guidelines: searchParams.getAll("guidelines"),
+    status: searchParams.getAll("status"),
+    sort: (searchParams.get("sort") ?? EMPTY_FILTERS.sort) as Filters["sort"],
   });
-  const [view, setView] = useState<"grid" | "list">("grid");
+  const [shown, setShown] = useState(Math.max(mostShown, Number(searchParams.get("show")) || 0));
+  const listRef = useRef<HTMLDivElement>(null);
+  const moreRef = useRef<HTMLDivElement>(null);
+  const [view, setView] = useState<"grid" | "list">(searchParams.get("view") === "list" ? "list" : "grid");
   const stickySentinelRef = useRef<HTMLDivElement>(null);
   const [isControlsStuck, setIsControlsStuck] = useState(false);
 
@@ -140,15 +156,46 @@ export function CatalogView({
     return () => observer.disconnect();
   }, []);
 
-  // Keep the address bar in step with the search box, so a search can be shared or reloaded.
+  const changeFilters = (next: Filters) => {
+    setFilters(next);
+    setShown(PAGE_SIZE);
+  };
+
+  // The exact spot is kept with this page's history entry, because browsers lose
+  // it when the system page was refreshed. BackToCatalog hands it back.
+  const rememberPosition = () => window.history.replaceState({ ...window.history.state, catalogY: window.scrollY }, "");
+  useEffect(() => {
+    const position = window.sessionStorage.getItem(CATALOG_POSITION);
+    if (!position) return;
+    window.sessionStorage.removeItem(CATALOG_POSITION);
+    window.scrollTo({ top: Number(position), behavior: "instant" });
+  }, []);
+
+  useEffect(() => {
+    mostShown = Math.max(mostShown, shown);
+  }, [shown]);
+
+  // Keep the address bar in step with the list, so it can be shared and Back
+  // returns to the same place.
   useEffect(() => {
     const url = new URL(window.location.href);
-    const query = filters.query.trim();
-    if ((url.searchParams.get("q") ?? "") === query) return;
-    if (query) url.searchParams.set("q", query);
-    else url.searchParams.delete("q");
-    window.history.replaceState(null, "", url);
-  }, [filters.query]);
+    const params = url.searchParams;
+    const values = {
+      q: [filters.query.trim()].filter(Boolean),
+      technology: filters.technology,
+      includes: filters.includes,
+      guidelines: filters.guidelines,
+      status: filters.status,
+      sort: filters.sort === EMPTY_FILTERS.sort ? [] : [filters.sort],
+      view: view === "grid" ? [] : [view],
+      show: shown > PAGE_SIZE ? [String(shown)] : [],
+    };
+    for (const [name, list] of Object.entries(values)) {
+      params.delete(name);
+      for (const value of list) params.append(name, value);
+    }
+    if (url.href !== window.location.href) window.history.replaceState(null, "", url);
+  }, [filters, shown, view]);
 
   const matchingComponents = searchComponents(components, filters.query);
   const searched = searchSystems(systems, filters.query);
@@ -157,12 +204,36 @@ export function CatalogView({
     ? filteredByControls
     : sortSystems(filteredByControls, filters.sort);
 
+  const hasMore = filtered.length > shown;
+  const showMore = () => {
+    const wasFocused = moreRef.current?.contains(document.activeElement);
+    flushSync(() => setShown(shown + PAGE_SIZE));
+    // Continue from the first new card, not from the button that moved below them.
+    if (wasFocused) listRef.current?.children[shown]?.querySelector("a")?.focus({ preventScroll: true });
+  };
+  const loadNext = useEffectEvent(showMore);
+
+  // Loads the next systems once the button has been on screen for a moment.
+  useEffect(() => {
+    if (!hasMore || !moreRef.current) return;
+    let timer: number | undefined;
+    const observer = new IntersectionObserver(([entry]) => {
+      window.clearTimeout(timer);
+      if (entry.isIntersecting) timer = window.setTimeout(loadNext, LOAD_DELAY_MS);
+    });
+    observer.observe(moreRef.current);
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(timer);
+    };
+  }, [hasMore, shown]);
+
   return (
     <section id="catalog" className={styles.catalog}>
       <div ref={stickySentinelRef} className={styles.stickySentinel} aria-hidden="true" />
       <div className={styles.stickyControls} data-stuck={isControlsStuck}>
-        <CatalogSearch systems={systems} query={filters.query} onChange={(query) => setFilters({ ...filters, query })} />
-        <FilterBar systems={systems} filters={filters} onChange={setFilters} view={view} onViewChange={setView} resultCount={filtered.length} />
+        <CatalogSearch systems={systems} query={filters.query} onChange={(query) => changeFilters({ ...filters, query })} />
+        <FilterBar systems={systems} filters={filters} onChange={changeFilters} view={view} onViewChange={setView} resultCount={filtered.length} />
       </div>
       <div className={styles.results}>
         {matchingComponents.length > 0 && (
@@ -178,16 +249,25 @@ export function CatalogView({
             <Search size={24} aria-hidden="true" />
             <h3>No systems found</h3>
             <p>{matchingComponents.length > 0 ? "This looks like a component. Open a match above to compare it across systems." : "Try another search or clear the filters to explore all systems."}</p>
-            <Button type="button" onClick={() => setFilters(EMPTY_FILTERS)}>
+            <Button type="button" onClick={() => changeFilters(EMPTY_FILTERS)}>
               Clear search and filters
             </Button>
           </div>
         ) : (
-          <div className={view === "grid" ? styles.grid : styles.list}>
-            {filtered.map((system) => (
-              <SystemCard key={system.id} system={system} view={view} />
-            ))}
-          </div>
+          <>
+            <div ref={listRef} onClickCapture={rememberPosition} className={view === "grid" ? styles.grid : styles.list}>
+              {filtered.slice(0, shown).map((system) => (
+                <SystemCard key={system.id} system={system} view={view} />
+              ))}
+            </div>
+            {hasMore && (
+              <div ref={moreRef} className={styles.more}>
+                <Button hierarchy="secondaryGray" size="lg" leadingIcon={<LoaderCircle aria-hidden="true" />} onClick={showMore}>
+                  Show more
+                </Button>
+              </div>
+            )}
+          </>
         )}
       </div>
     </section>
