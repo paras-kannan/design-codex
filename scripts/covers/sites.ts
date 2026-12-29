@@ -75,7 +75,30 @@ const ixPages = (extra: Overrides): Overrides =>
     page: `https://ix.siemens.io/demo/v2/preview/html/preview-examples/${file}.html?no-margin=true&theme=brand&colorSchema=light`, demo: "body", ...extra[name],
   }]));
 
+// Okta Odyssey: the id of each component's docs, and the story that shows it best.
+const ODYSSEY: Record<string, [string, string]> = { Accordion: ["components-accordion", "multi"], Button: ["components-button", "all-variants"], Callout: ["components-callout", "all-variants"], Card: ["components-card", "default"], "Circular progress": ["components-circularprogress", "indeterminate"], "Data table": ["components-data-visualizations-datatable", "default"], "Data view": ["components-data-visualizations-dataview", "default"], "Empty state": ["components-data-visualizations-emptystate", "default"], Autocomplete: ["components-fields-autocomplete", "playground"], Checkbox: ["components-fields-checkbox", "all-states"], "Checkbox group": ["components-fields-checkboxgroup", "playground"], "Date picker": ["components-fields-datepicker", "default"], "Date time picker": ["components-fields-datetimepicker", "default"], "File uploader": ["components-fields-fileuploader", "drag-and-drop-with-icon"], Form: ["components-fields-form", "simple"], "Radio group": ["components-fields-radiogroup", "playground"], "Search field": ["components-fields-searchfield", "playground"], Select: ["components-fields-select", "playground"], Switch: ["components-fields-switch", "all-states"], "Text field": ["components-fields-textfield", "playground"], Link: ["components-link", "all-variants"], Dialog: ["components-overlays-dialog", "default"], Drawer: ["components-overlays-drawer", "overlay"], "Menu button": ["components-overlays-menubutton", "simple"], Toast: ["components-overlays-toast", "playground"], Tooltip: ["components-overlays-tooltip", "default"], "Breadcrumb list": ["components-page-structures-breadcrumbs-breadcrumblist", "default"], Status: ["components-status", "all-variants"], Tabs: ["components-tabs", "icons"], Tag: ["components-tag", "all-variants"], "Side nav": ["unified-ui-shell-sidenav", "default"], "Top nav": ["unified-ui-shell-topnav", "default"], "Page template": ["components-page-structures-pagetemplate", "form"] };
+const ODYSSEY_URL = "https://odyssey-storybook.okta.design/odyssey-core-storybook/";
+
 export const SITES: Record<string, SiteRule> = {
+  "okta-odyssey": {
+    docsUrl: ODYSSEY_URL,
+    pages: Object.fromEntries(Object.entries(ODYSSEY).map(([name, [id]]) => [name, `index.html?path=/docs/${id}--docs`])),
+    demo: "body",
+    // Room for lists that open by themselves, and no line that describes the example.
+    css: "body { box-sizing: border-box; width: 640px; min-height: 880px; padding: 24px !important; } #storybook-root section > p:first-child { display: none; }",
+    wait: 1500,
+    components: storyPages(ODYSSEY_URL, Object.fromEntries(Object.entries(ODYSSEY).map(([name, [id, story]]) => [name, `${id}--${story}`])), "", {
+      Dialog: { shot: "[role=dialog]" },
+      Drawer: { shot: "[role=presentation] .MuiDrawer-paper" },
+      "Menu button": { shot: "[role=menu]" },
+      Toast: { shot: "[role=status]" },
+      "Data table": { css: "body { width: 1000px !important; } tbody tr:nth-child(n+7) { display: none; }" },
+      "Data view": { css: "body { width: 900px !important; } tbody tr:nth-child(n+7) { display: none; }" },
+      "Side nav": { css: "#side-nav-expandable { height: 460px !important; } #side-nav-expandable > div:first-child { display: none; }" },
+      Tooltip: { open: "hover" },
+    }, "", "body"),
+    aliases: { alert: ["callout"], spinner: ["circular progress"], table: ["data table", "data view"], combobox: ["autocomplete"], checkbox: ["checkbox group"], "date-picker": ["date time picker"], "file-upload": ["file uploader"], radio: ["radio group"], search: ["search field"], menu: ["menu button"], button: [], breadcrumbs: ["breadcrumb list"], badge: ["status"], "navigation-system": ["side nav", "top nav"], page: ["page template"] },
+  },
   astryx: {
     docsUrl: "https://astryx.atmeta.com/components/",
     pages: ["Collapsible", "Avatar", "AvatarGroup", "Badge", "Banner", "Breadcrumbs", "Button", "IconButton", "ToggleButton", "Calendar", "Card", "ClickableCard", "SelectableCard", "CheckboxInput", "CodeBlock", "ContextMenu", "ContextMenuItem", "DateInput", "Dialog", "AlertDialog", "Divider", "Drawer", "DropdownMenu", "EmptyState", "FileInput", "Grid", "Heading", "Icon", "Link", "List", "MultiSelector", "NumberInput", "Pagination", "PowerSearch", "ProgressBar", "RadioList", "Selector", "SideNav", "Skeleton", "Slider", "Spinner", "Stepper", "Switch", "Table", "TextArea", "TextInput", "TimeInput", "Toast", "Tooltip", "TopNav", "VisuallyHidden"],

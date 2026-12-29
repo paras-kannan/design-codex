@@ -11,6 +11,7 @@ export const coverImages: Record<string, string> = {
   "red-hat-design-system": "/system-cover-image/red-hat-system.png",
   "ons-design-system": "/system-cover-image/ons-system.png",
   "cisco-momentum": "/system-cover-image/momentum-system.png",
+  "okta-odyssey": "/system-cover-image/odyssey-system.png",
   "deque-cauldron": "/system-cover-image/cauldron-system.png",
   "the-guardian-source": "/system-cover-image/source-system.png",
   "web-awesome": "/system-cover-image/web-awesome-system.png",

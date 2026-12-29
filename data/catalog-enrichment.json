@@ -2279,5 +2279,20 @@
     "token_format": "Garden semantic theme tokens",
     "theming": "multi-brand",
     "logo_path": "/system-logos/zendesk.svg"
+  },
+  "Okta Odyssey": {
+    "company": "Okta",
+    "description": "Okta’s React system for its own products, built on MUI, with data views, form fields, dark mode, right-to-left layouts, and 28 languages.",
+    "github_repo": "okta/odyssey",
+    "npm_package": "@okta/odyssey-react-mui",
+    "storybook_url": "https://odyssey-storybook.okta.design/",
+    "tokens_url": "https://odyssey-storybook.okta.design/odyssey-core-storybook/index.html?path=/docs/docs-design-tokens--docs",
+    "frameworks": ["React", "TypeScript"],
+    "guidance": ["accessibility", "forms", "internationalization", "dark-mode", "navigation"],
+    "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
+    "license": "Apache-2.0",
+    "token_format": "JavaScript and Sass design tokens",
+    "theming": "single-brand",
+    "logo_path": "/system-logos/okta.svg"
   }
 }
