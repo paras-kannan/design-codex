@@ -62,6 +62,17 @@ const storyPages = (base: string, stories: Record<string, string>, suffix: strin
 
 const MOMENTUM = { Accordion: "accordion-accordion", "App header": "appheader", Avatar: "avatar-avatar", Badge: "badge", Banner: "banner", Button: "button", "Link button": "linkbutton", Calendar: "calendar", Card: "card-card", Checkbox: "checkbox", Chip: "chip-chip", Combobox: "combobox", "Date picker": "datepicker", Dialog: "dialog", "Empty state": "emptystate", Icon: "icon", Input: "input", Link: "link", List: "list", "List box": "listbox", "Menu popover": "menupopover-menupopover", "Number input": "numberinput", "Progress bar": "progressbar", "Progress spinner": "progressspinner", Radio: "radio", "Search field": "searchfield", Select: "select-select", "Side navigation": "sidenavigation-sidenavigation", Skeleton: "skeleton", Slider: "slider", Spinner: "spinner", Stepper: "stepper-stepper", "Tab list": "tablist", Textarea: "textarea", "Time picker": "timepicker", Toast: "toast", Toggle: "toggle", Toggletip: "toggletip", Tooltip: "tooltip" };
 
+// Siemens iX examples whose file name differs from the component's.
+const IX_EXAMPLES: Record<string, string> = {
+  "Application menu": "vertical-tabs", Button: "buttons", Checkbox: "form-checkbox", "Date picker": "datepicker", "Date time picker": "datetimepicker",
+  Grid: "aggrid", "Html grid": "html-table", "Layout grid": "grid", "Loading modal": "loading", "Message modal": "message", "Time picker": "timepicker", "Toggle button": "toggle-button-secondary",
+};
+const IX_SAME_NAME = ["Avatar", "Badge", "Breadcrumb", "Card", "Chat input", "Date dropdown", "Dropdown", "Dropdown button", "Empty state", "Event list", "Expanding search", "Input", "Key value list", "Modal", "Pagination", "Progress indicator", "Radio", "Select", "Slider", "Spinner", "Split button", "Tabs", "Tile", "Toast", "Toggle", "Tooltip"];
+const ixPages = (extra: Overrides): Overrides =>
+  Object.fromEntries([...IX_SAME_NAME.map((name) => [name, name.toLowerCase().replaceAll(" ", "-")]), ...Object.entries(IX_EXAMPLES)].map(([name, file]) => [name, {
+    page: `https://ix.siemens.io/demo/v2/preview/html/preview-examples/${file}.html?no-margin=true&theme=brand&colorSchema=light`, demo: "body", ...extra[name],
+  }]));
+
 export const SITES: Record<string, SiteRule> = {
   astryx: {
     docsUrl: "https://astryx.atmeta.com/components/",
@@ -458,6 +469,12 @@ export const SITES: Record<string, SiteRule> = {
   "mesh-design-system": {
     demo: "[class*='CodeBlock_Preview']",
     allowPaths: ["/components/"],
+    // The frame leaves a white strip under demos that have their own background.
+    components: {
+      ...Object.fromEntries(["Alert", "Banner", "Card", "Feature panel", "Product card", "Switch toggle"].map((name) => [name, { demo: "[class*='CodeBlock_Preview'] > :first-child" }])),
+      Modal: { open: "click", shot: "dialog > [class*='mds-Wrapper']" },
+      Tooltip: { open: "hover", trigger: "svg", shot: "[role=tooltip]" },
+    },
   },
   "morningstar-design-system": {
     frame: "iframe.component-page__iframe",
@@ -496,41 +513,125 @@ export const SITES: Record<string, SiteRule> = {
     },
     aliases: { tabs: ["tab"], panel: ["resizable"], tooltip: ["popout"] },
   },
-  "singapore-government-design-system": { demo: ".interactive-demo" },
+  "singapore-government-design-system": {
+    // The site itself shows an empty box for these.
+    reject: ["Form", "Multi step form"],
+    threshold: 6,
+    demo: ".interactive-demo [role=tabpanel], .interactive-demo:not(:has([role=tabpanel]))",
+    // Each demo ends with a sentence about the chosen variant.
+    css: ".interactive-demo [role=tabpanel] > div > p, .interactive-demo > div > p { display: none !important; }",
+    components: {
+      Drawer: { open: "click", trigger: "sgds-button", shot: "sgds-drawer .drawer-panel, sgds-drawer [role=dialog]" },
+      Modal: { demo: ".interactive-demo .portal-modal-preview" },
+      Dropdown: { open: "click", trigger: "sgds-button", shot: "sgds-dropdown .dropdown-menu" },
+      "Overflow menu": { open: "click", trigger: "sgds-overflow-menu", shot: ".interactive-demo >> nth=0 >> .dropdown-menu" },
+      Tooltip: { open: "hover", trigger: "sgds-button", shot: "sgds-tooltip [role=tooltip], sgds-tooltip .tooltip" },
+    },
+  },
   reshaped: { demo: "[class*='ComponentPreview-module'][class*='__root']" },
   "shadcn-ui": { demo: "[data-slot='preview']" },
   "scottish-government-design-system": { demo: ".mg_preview__iframe, .mg_preview__illustration" },
   "gitlab-design-system-pajamas": {
-    demo: ".background-example-pattern",
-    css: ".background-example-pattern { background: #ffffff !important; }",
+    demo: ".background-example-pattern .live-example-preview",
+    css: ".background-example-pattern { background: #ffffff !important; } .live-example-resize-handle, .background-example-pattern::before { display: none !important; } .live-example-preview { padding: 16px !important; } .gl-drawer { left: auto !important; width: 400px !important; }",
+    components: {
+      Drawer: { open: "click", shot: ".gl-drawer" },
+      Modal: { open: "click", shot: ".modal-content" },
+      Toast: { open: "click", shot: ".gl-toast, .b-toast .toast" },
+      Tooltip: { open: "hover", shot: ".gl-tooltip" },
+    },
   },
   shoelace: {
     demo: ".code-preview__preview",
     // A "now Web Awesome" announcement dialog opens on every visit.
-    css: "body > sl-dialog { display: none !important; }",
+    css: "body > sl-dialog, .code-preview__resizer { display: none !important; } .code-preview__preview { border-color: transparent !important; }",
+    components: {
+      Dialog: { open: "click", trigger: "sl-button", shot: ".code-preview__preview sl-dialog .dialog__panel" },
+      Drawer: { open: "click", trigger: "sl-button", shot: ".code-preview__preview sl-drawer .drawer__panel" },
+      Dropdown: { open: "click", trigger: "sl-button", shot: ".code-preview__preview sl-menu" },
+      Tooltip: { open: "hover", trigger: "sl-button", shot: ".code-preview__preview sl-tooltip .tooltip__body" },
+    },
   },
   "u-s-cms-gov-design-system": { demo: ".c-storybook-example__iframe" },
-  kolibri: { demo: ".preview", allowPaths: ["/docs/components/"] },
-  duet: { demo: ".component-iframe iframe" },
-  "aws-cloudscape-design-system": { demo: "[data-testid='preview']" },
-  "zendesk-garden": { demo: "[class*='CodeExample___StyledDiv-']" },
+  kolibri: {
+    demo: ".preview > div:first-child",
+    css: ".preview > div:first-child { padding: 16px !important; } .kol-tooltip__floating { display: none !important; } .kol-modal { width: 480px !important; }",
+    allowPaths: ["/docs/components/"],
+    components: {
+      Dialog: { open: "click", trigger: "kol-button", shot: "kol-dialog dialog[open], kol-modal dialog[open]" },
+      Drawer: { open: "click", trigger: "kol-button", shot: "kol-drawer .kol-drawer__wrapper--open" },
+      Modal: { open: "click", trigger: "kol-button", shot: "kol-modal dialog[open], kol-dialog dialog[open]" },
+    },
+  },
+  // Visually hidden has nothing to show.
+  duet: { reject: ["Visually hidden"], demo: ".component-iframe iframe", css: ".component-iframe > :not(iframe), html::after { display: none !important; }" },
+  "aws-cloudscape-design-system": {
+    // The box around the demo has its own "Preview" heading and a button.
+    demo: "#playground .playground__custom-preview, #playground > div > [class*='awsui_content_']:not(:has(.playground__custom-preview))",
+    // Notes about the example itself.
+    css: ".playground__custom-preview .system-alert { display: none !important; } .playground__custom-preview { padding: 16px !important; }",
+    components: {
+      Dropdown: { open: "click", shot: "#playground [class*='awsui_dropdown_'][data-open='true'], [class*='awsui_dropdown-content-wrapper']" },
+      Modal: { open: "click", shot: "[role=dialog] [class*='awsui_container_'], [role=dialog] > div" },
+      Dialog: { open: "click", shot: "#playground [role=dialog]" },
+      "Split panel": { demo: "main [role=tabpanel] img" },
+      Tooltip: { open: "hover", shot: "[class*='awsui_container_']:has(> [class*='awsui_container-arrow'])" },
+    },
+  },
+  "zendesk-garden": {
+    demo: "[class*='CodeExample___StyledDiv2-']",
+    components: {
+      // These examples spread several across a wide row.
+      Avatar: { demo: "[class*='CodeExample___StyledDiv2-'] [data-garden-id='grid.col']" },
+      Spinner: { demo: "[class*='CodeExample___StyledDiv2-'] [data-garden-id='grid.col']" },
+      Drawer: { open: "click", shot: "[data-garden-id='modals.drawer_modal']" },
+      Menu: { open: "click", shot: "[role=menu]" },
+      Modal: { open: "click", shot: "[data-garden-id='modals.modal']" },
+      Tooltip: { open: "hover", shot: "[class*='CodeExample___StyledDiv2-'] [role=tooltip]" },
+    },
+  },
   "nsw-design-system": { demo: ".nsw-docs__example" },
   // The top demo is a props panel with code; the examples below show the component alone.
   "amplify-ui": { demo: ".example", css: ".example-code { display: none !important; }" },
   patternfly: { demo: "[class^='ws-react-']" },
   "contentful-forma-36": { demo: ".css-1tuyv8s" },
-  // The live playground sits on a /code tab; the default guide tab has an image.
-  "siemens-ix": { demo: "[class*='img_']" },
+  // The guide pages only have numbered drawings. The live examples have a page of their own.
+  "siemens-ix": {
+    demo: "[class*='img_']",
+    // White parts on a light gray page.
+    threshold: 6,
+    css: "body:not(:has(#__docusaurus)) { box-sizing: border-box; width: 640px; padding: 24px !important; }",
+    components: ixPages({
+      "Application menu": { css: "body { height: 340px !important; overflow: hidden; }" },
+      Dropdown: { open: "click", trigger: "ix-button", shot: "ix-dropdown" },
+      "Dropdown button": { open: "click", trigger: "ix-dropdown-button", shot: "ix-dropdown" },
+      "Date dropdown": { open: "click", trigger: "ix-date-dropdown", shot: "ix-dropdown" },
+      "Loading modal": { open: "click", trigger: "ix-button", shot: "ix-modal dialog" },
+      "Message modal": { open: "click", trigger: "ix-button", shot: "ix-modal dialog" },
+      Modal: { open: "click", trigger: "ix-button", shot: "ix-modal dialog" },
+      Toast: { open: "click", trigger: "ix-button", shot: "ix-toast:last-of-type" },
+      Tooltip: { open: "hover", trigger: "ix-button", shot: "ix-tooltip dialog" },
+    }),
+  },
   "u-s-web-design-standards": { demo: ".site-component-preview .usa-accordion__content" },
   "just-eat-takeaway-com-pie-design-system": { demo: ".c-contentPage-img" },
-  "michelin-motion": { demo: ".intro" },
+  "michelin-motion": { demo: ".intro img" },
   "dell-design-system": { demo: ".visualCue" },
   cedar: { frame: ".storybook-demo__iframe >> #storybook-preview-iframe", demo: ".docs-story", wait: 1500 },
   "nhs-uk-service-manual": { demo: ".app-design-example__frame" },
   "new-york-state-design-system": { demo: ".code-preview__preview" },
   "priceline-design-system": { demo: ".react-live-preview" },
   kontur: { demo: ".yt-example" },
-  "lemon-squeezy-wedges": { demo: ".preview" },
+  "lemon-squeezy-wedges": {
+    demo: ".preview > div:first-child",
+    threshold: 4,
+    // The dark mode switch floats over the demo.
+    css: ".preview > button { display: none !important; }",
+    components: {
+      "Dropdown menu": { open: "click", shot: "[role=menu]" },
+      Tooltip: { open: "hover", trigger: "span", shot: "[data-radix-popper-content-wrapper] > div" },
+    },
+  },
   "mozilla-protocol": { demo: ".Preview-iframe" },
   "denmark-common-design-system": { demo: ".component-example" },
   "enigma-boundless": { demo: ".demo-section-example" },

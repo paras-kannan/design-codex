@@ -11,11 +11,11 @@ const MAX_EDGE_BAND = 36;
 const CORNER = 60;
 const CORNER_ARC = 600;
 
-export type Cover = { webp: Buffer; background: string };
+export type Cover = { webp: Buffer; background: string; problems: string[] };
 
 // For a picture that already has the cover's shape, such as an open side panel.
 export async function fullCover(png: Buffer): Promise<Cover> {
-  return { webp: await sharp(png).resize(WIDTH, HEIGHT, { fit: "cover" }).webp({ quality: 90 }).toBuffer(), background: "#ffffff" };
+  return { webp: await sharp(png).resize(WIDTH, HEIGHT, { fit: "cover" }).webp({ quality: 90 }).toBuffer(), background: "#ffffff", problems: [] };
 }
 
 // Crops a demo box to the component inside it and centers that on a canvas in
@@ -101,6 +101,14 @@ export async function normalizeCover(png: Buffer, threshold = THRESHOLD): Promis
   }
   if (total < 120) return null;
 
+  const problems: string[] = [];
+  // A component that runs into the side of its box usually continues past it.
+  const sides = [x0 <= left && "left", y0 <= top && "top", x1 >= right && "right", y1 >= bottom && "bottom"].filter(Boolean);
+  if (!framed && sides.length > 0) problems.push(`may be cut off (${sides.join(", ")})`);
+  // Something far away from the component shrinks it, or the example itself is tiny.
+  if (total / ((x1 - x0 + 1) * (y1 - y0 + 1)) < 0.01) problems.push("mostly empty");
+  if (x1 - x0 < 60 && y1 - y0 < 60) problems.push("very small");
+
   const content = await sharp(png)
     .extract({ left: x0, top: y0, width: x1 - x0 + 1, height: y1 - y0 + 1 })
     .resize({ width: Math.round(WIDTH * (1 - PADDING * 2)), height: Math.round(HEIGHT * (1 - PADDING * 2)), fit: "inside", withoutEnlargement: true })
@@ -111,5 +119,5 @@ export async function normalizeCover(png: Buffer, threshold = THRESHOLD): Promis
     .composite([{ input: content }])
     .webp({ quality: 88 })
     .toBuffer();
-  return { webp, background };
+  return { webp, background, problems };
 }
