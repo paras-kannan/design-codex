@@ -1,16 +1,15 @@
 # Component image fix list
 
-Checked by eye on 29 December 2026. 2,035 component images exist. 246 need work and 269 components have no image. An image can be in more than one group.
+Checked by eye on 29 December 2026. 2,030 component images exist. 180 need work and 270 components have no image. An image can be in more than one group.
 
 | Problem | Images | Fix |
 |---|---|---|
 | Popup is closed, so only its button shows | 1 | Open the popup before the picture is taken. |
-| Blank, broken or not showing the component | 34 | Pick another example, or drop the image. |
-| Cut off at an edge | 40 | Give the example more room. |
-| Docs page extras are in the picture | 2 | One hiding rule per system fixes the whole group. |
-| Too small to read | 165 | Narrow the example or choose a simpler one. |
+| Blank, broken or not showing the component | 2 | The system shows nothing better. Keep, or drop the image. |
+| Cut off at an edge | 5 | The system's own pictures are cropped this way. Keep, or drop the image. |
+| Too small to read | 168 | Narrow the example or choose a simpler one. |
 | Zoomed in too far | 4 | Retake at normal size. |
-| No image | 269 | Find a live example, or keep the wireframe. |
+| No image | 270 | Find a live example, or keep the wireframe. |
 
 ## Popup is closed, so only its button shows
 
@@ -18,47 +17,13 @@ Checked by eye on 29 December 2026. 2,035 component images exist. 246 need work 
 
 ## Blank, broken or not showing the component
 
-- **cedar** (7): Accordion, Modal, Pagination, Radio, Skeleton, Toast, Tooltip
 - **dell-design-system** (1): Date picker
 - **deque-cauldron** (1): Drawer
-- **hashicorp-helios** (1): List
-- **heroui** (1): Disclosure
-- **innovaccer-masala** (2): Empty state, Inline editable fields
-- **instructure-ui** (1): Close button
-- **just-eat-takeaway-com-pie-design-system** (1): Divider
-- **mesh-design-system** (1): Table
-- **new-york-state-design-system** (2): Select, Stepper
-- **nhs-uk-service-manual** (1): Skip link
-- **nordhealth** (1): Resizable
-- **nsw-design-system** (4): Button, Close button, Grid, Progress indicator
-- **patternfly** (5): Checkbox, Panel, Radio, Text area, Text input
-- **priceline-design-system** (1): Tooltip
-- **reshaped** (1): Accordion
-- **singapore-government-design-system** (1): Divider
-- **u-s-web-design-standards** (1): Icon
-- **visa-product-design-system** (1): Progress
 
 ## Cut off at an edge
 
-- **bold-bridge-design-system** (4): Form, Multi select, Select, Text field
-- **cedar** (2): Grid, Table
 - **dell-design-system** (2): Divider, Dropdown
-- **duet** (4): Hero area image, Link, Panel, Status icon
-- **innovaccer-masala** (1): Avatar
-- **nigerian-design-system** (2): Data table, Stepper
-- **nsw-design-system** (2): Breadcrumbs, Tag
-- **patternfly** (9): Alert, Bulk select, Date picker, Dropdown, Notification badge, Number input, Options menu, Pagination, Time picker
-- **red-hat-design-system** (3): Navigation vertical, Skip link, Table
-- **semrush-intergalactic-design-system** (1): Breadcrumbs
 - **shopify-polaris** (3): Banner, Date picker, Modal
-- **siemens-ix** (1): Grid
-- **u-s-cms-gov-design-system** (5): Accordion, Alert, Icon, Radio, Table
-- **ux4g** (1): Checkbox
-
-## Docs page extras are in the picture
-
-- **google-material-design** (1): Buttons floating action button
-- **vaadin** (1): Card
 
 ## Too small to read
 
@@ -87,13 +52,13 @@ Checked by eye on 29 December 2026. 2,035 component images exist. 246 need work 
 - **patternfly** (26): About modal, Accordion, Button, Catalog tile, Data list, Description list, Divider, Drawer, Empty state, Filter side panel, Form, Grid, Menu, Multi content card, Multiple file upload, Notification drawer, Page, Progress stepper, Properties side panel, Simple file upload, Simple list, Slider, Spinner, Table, Tabs, Vertical tabs
 - **priceline-design-system** (1): Flag
 - **scottish-government-design-system** (3): Button, Cookies page, Question page
-- **siemens-ix** (3): Expanding search, Funneling input, Tabs
+- **siemens-ix** (4): Expanding search, Funneling input, Grid, Tabs
 - **singapore-government-design-system** (1): Close button
 - **talend-coral** (2): Form, Message
 - **the-guardian-source** (2): Alerts banner, Cards
-- **u-s-web-design-standards** (9): Accordion, Address form, Card, Checkbox, Documentation page, File input, Landing page, Name form, Search
+- **u-s-web-design-standards** (10): Accordion, Address form, Card, Checkbox, Documentation page, File input, Icon, Landing page, Name form, Search
 - **untitled-ui** (5): Calendar, File uploader, Header navigation, Sidebar navigation, Table
-- **ux4g** (4): Context alert, Input, Range slider, Tabs
+- **ux4g** (5): Checkbox, Context alert, Input, Range slider, Tabs
 - **vaadin** (1): Tabs
 - **vercel** (1): Load more button
 - **visa-product-design-system** (9): Accordion, Combobox, Content card, Input, Navigation drawer, Panel, Select, Table, Tabs
@@ -132,7 +97,7 @@ Checked by eye on 29 December 2026. 2,035 component images exist. 246 need work 
 - **kontur** (4): Calendar, Grid, Kebab menu, Progress bar
 - **mantine** (1): Visually hidden
 - **marvel-styleguide** (2): Card, Pagination
-- **mesh-design-system** (1): Drawer
+- **mesh-design-system** (2): Drawer, Table
 - **mongodb-design-system** (2): Control list, Grid
 - **monzo-tone-of-voice** (1): Switch
 - **morningstar-design-system** (4): Avatar, Button, Icon, Layout grid
