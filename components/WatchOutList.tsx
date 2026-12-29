@@ -1,4 +1,5 @@
 import { ArrowUpRight, Bug, CircleCheck, CircleDot, CircleSlash, CloudOff, MessageSquare, Sparkles } from "lucide-react";
+import type { RepoHost } from "@/lib/repo";
 import type { TopIssue } from "@/lib/types";
 import { PanelEmptyState } from "./PanelEmptyState";
 import styles from "./WatchOutList.module.css";
@@ -9,21 +10,22 @@ function iconFor(labels: string[]) {
   return <CircleDot size={15} aria-hidden="true" className={styles.iconDefault} />;
 }
 
-function emptyStateFor(total: number | null, issuesEnabled: boolean | null) {
+function emptyStateFor(total: number | null, issuesEnabled: boolean | null, host: RepoHost) {
   if (issuesEnabled === false) {
-    return <PanelEmptyState icon={CircleSlash} title="Issues are turned off" reason="This team doesn't use GitHub Issues for this repository, so there is nothing to list. Check the documentation for how to report a problem." />;
+    return <PanelEmptyState icon={CircleSlash} title="Issues are turned off" reason={`This team doesn't use ${host} Issues for this repository, so there is nothing to list. Check the documentation for how to report a problem.`} />;
   }
   if (total === 0) {
-    return <PanelEmptyState icon={CircleCheck} tone="positive" title="No open issues" reason="All clear. Nothing reported on GitHub is waiting for a fix right now." />;
+    return <PanelEmptyState icon={CircleCheck} tone="positive" title="No open issues" reason={`All clear. Nothing reported on ${host} is waiting for a fix right now.`} />;
   }
-  return <PanelEmptyState icon={CloudOff} title="Couldn't load issues" reason="GitHub didn't return issue data for this repository at the last refresh. It may have moved or become private. We check again every day." />;
+  return <PanelEmptyState icon={CloudOff} title="Couldn't load issues" reason={`${host} didn't return issue data for this repository at the last refresh. It may have moved or become private. We check again every day.`} />;
 }
 
-export function WatchOutList({ issues, total, issuesEnabled, repoUrl }: {
+export function WatchOutList({ issues, total, issuesEnabled, repoUrl, host }: {
   issues: TopIssue[] | null;
   total: number | null;
   issuesEnabled: boolean | null;
   repoUrl: string;
+  host: RepoHost;
 }) {
   const hasIssues = issues !== null && issues.length > 0;
   return (
@@ -34,7 +36,7 @@ export function WatchOutList({ issues, total, issuesEnabled, repoUrl }: {
           <p className={styles.count}>Showing {issues.length} of {total.toLocaleString("en-US")}</p>
         )}
       </div>
-      {!hasIssues ? emptyStateFor(total, issuesEnabled) : (
+      {!hasIssues ? emptyStateFor(total, issuesEnabled, host) : (
         <>
           <ul className={styles.list}>
             {issues.map((issue) => (
@@ -47,8 +49,8 @@ export function WatchOutList({ issues, total, issuesEnabled, repoUrl }: {
               </li>
             ))}
           </ul>
-          <a className={styles.viewAll} href={`${repoUrl}/issues`} target="_blank" rel="noopener noreferrer">
-            {total !== null && total > issues.length ? `View all ${total.toLocaleString("en-US")} open issues on GitHub` : "View open issues on GitHub"}
+          <a className={styles.viewAll} href={`${repoUrl}${host === "GitLab" ? "/-" : ""}/issues`} target="_blank" rel="noopener noreferrer">
+            {total !== null && total > issues.length ? `View all ${total.toLocaleString("en-US")} open issues on ${host}` : `View open issues on ${host}`}
             <ArrowUpRight size={14} aria-hidden="true" />
           </a>
         </>

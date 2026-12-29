@@ -139,6 +139,7 @@
   "Atlassian Design System": {
     "company": "Atlassian",
     "description": "Atlassian’s React components, design tokens, content guidance, and patterns for collaborative product interfaces.",
+    "repo_url": "https://bitbucket.org/atlassian/atlassian-frontend-mirror",
     "npm_package": "@atlaskit/primitives",
     "frameworks": ["React"],
     "tokens_url": "https://atlassian.design/components/tokens",
@@ -256,6 +257,7 @@
     "company": "Pegasystems",
     "description": "A shared visual foundation with separate React and Twig implementations for applications and content-driven Drupal sites.",
     "github_repo": null,
+    "npm_package": "@bolt/core-v3.x",
     "frameworks": ["React", "Twig", "Web Components"],
     "guidance": ["accessibility", "content", "forms", "navigation", "responsive-design"],
     "best_for": ["enterprise", "content-heavy-products"],
@@ -454,13 +456,13 @@
   "eBay Evo": {
     "company": "eBay",
     "description": "eBay’s unified product and brand design system, with foundations, tokens, accessible components, patterns, content guidance, and responsive experiences across web and native platforms.",
-    "github_repo": null,
-    "npm_package": null,
+    "github_repo": "eBay/evo-web",
+    "npm_package": "@ebay/skin",
     "frameworks": ["CSS", "Marko", "React", "Native"],
     "tokens_url": "https://playbook.ebay.com/design-system/tokens",
     "guidance": ["accessibility", "content", "motion", "forms", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["commerce", "consumer-products", "multi-brand-products"],
-    "license": "Proprietary",
+    "license": "MIT",
     "token_format": "Core, semantic, and component tokens",
     "theming": "multi-brand",
     "logo_path": "/system-logos/cover-ebay-evo.png"
@@ -553,13 +555,14 @@
   },
   "Firefox Photon Design System": {
     "company": "Mozilla",
-    "description": "Firefox’s current design system for browser interfaces, with shared foundations, tokens, reusable components, interaction guidance, and accessible patterns. It succeeds the legacy Photon system.",
-    "site_url": "https://firefox-source-docs.mozilla.org/toolkit/themes/shared/design-system/docs/README.design-tokens.stories.html",
-    "github_repo": null,
-    "frameworks": [],
+    "description": "Firefox’s current design system for browser interfaces, with shared foundations, tokens, reusable components, interaction guidance, and accessible patterns. It succeeds the legacy Photon system. The linked web component library is built by Mozilla’s add-ons team with Firefox design tokens.",
+    "site_url": "https://acorn.firefox.com/",
+    "github_repo": "mozilla/lit-web-components",
+    "npm_package": "@mozilla/lit-web-components",
+    "frameworks": ["Web Components", "React"],
     "guidance": ["accessibility", "content", "motion", "forms", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["consumer-products", "content-heavy-products"],
-    "license": "Open source",
+    "license": "MPL-2.0",
     "theming": "single-brand",
     "logo_path": "/system-logos/cover-firefox-photon-design-system.png"
   },
@@ -647,6 +650,7 @@
   "GitLab Design System - Pajamas": {
     "company": "GitLab",
     "description": "GitLab’s open design system of product foundations, semantic tokens, accessible Vue components, patterns, and public design resources.",
+    "repo_url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com",
     "npm_package": "@gitlab/ui",
     "frameworks": ["Vue", "Ruby", "CSS"],
     "tokens_url": "https://design.gitlab.com/product-foundations/design-tokens/",
@@ -1034,7 +1038,6 @@
   "Mesh Design System": {
     "company": "nib Group",
     "description": "nib’s multi-brand system with accessible React components, semantic design tokens, content patterns, Figma libraries, and prototyping tools.",
-    "npm_package": "@nib-group/mesh-theme",
     "frameworks": ["React", "CSS", "Tailwind CSS"],
     "tokens_url": "https://www.meshdesignsystem.com/foundations/design-tokens",
     "guidance": ["accessibility", "content", "forms", "internationalization", "dark-mode", "navigation", "responsive-design"],
@@ -1674,11 +1677,12 @@
   "Reshaped": {
     "company": "Reshaped",
     "description": "A professionally maintained React design system with accessible components, semantic tokens, responsive APIs, theming, and matching Figma libraries.",
+    "github_repo": "reshaped-ui/reshaped",
     "npm_package": "reshaped",
     "frameworks": ["React"],
     "guidance": ["accessibility", "motion", "forms", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["developer-tools", "enterprise", "multi-brand-products"],
-    "license": "Commercial with free tier",
+    "license": "MIT",
     "token_format": "Semantic CSS design tokens",
     "theming": "multi-brand",
     "logo_path": "/system-logos/cover-reshaped.png"
@@ -1723,6 +1727,8 @@
   "SAP Fiori": {
     "company": "SAP",
     "description": "SAP’s role-based enterprise design language, with accessible foundations, controls, floorplans, data patterns, themes, and cross-platform implementation guidance.",
+    "npm_package": "@ui5/webcomponents",
+    "github_repo": "UI5/webcomponents",
     "frameworks": ["SAPUI5", "Web Components", "iOS", "Android"],
     "tokens_url": "https://experience.sap.com/fiori-design-web/design-tokens/",
     "guidance": ["accessibility", "content", "motion", "forms", "data-visualization", "internationalization", "dark-mode", "navigation", "responsive-design"],
@@ -1773,6 +1779,7 @@
   "Seeds": {
     "company": "Sprout Social",
     "description": "Sprout Social’s product system of inclusive foundations, React components, data-visualization guidance, content standards, and shared design resources.",
+    "npm_package": "@sproutsocial/racine",
     "frameworks": ["React"],
     "guidance": ["accessibility", "content", "motion", "forms", "data-visualization", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["enterprise", "data-heavy-products", "multi-brand-products"],
@@ -1826,7 +1833,7 @@
     "description": "Shopify’s design system for building apps in the Shopify admin, now delivered as framework-agnostic web components with commerce patterns and design guidelines.",
     "site_url": "https://shopify.dev/docs/api/polaris",
     "github_repo": null,
-    "npm_package": null,
+    "npm_package": "@shopify/polaris-types",
     "frameworks": ["Web Components"],
     "guidance": ["accessibility", "content", "motion", "forms", "data-visualization", "internationalization", "dark-mode", "navigation", "responsive-design"],
     "best_for": ["commerce", "enterprise", "data-heavy-products"],
@@ -2042,10 +2049,12 @@
   "Visa Product Design System": {
     "company": "Visa",
     "description": "Visa’s public system of accessible foundations, components, patterns, content standards, and implementation guidance for payment experiences.",
+    "npm_package": "@visa/nova-react",
+    "github_repo": "visa/nova-react",
     "frameworks": ["React", "Angular", "Flutter", "HTML", "CSS"],
     "guidance": ["accessibility", "content", "forms", "data-visualization", "internationalization", "navigation", "responsive-design"],
     "best_for": ["enterprise", "commerce", "multi-brand-products"],
-    "license": "Proprietary",
+    "license": "Apache-2.0",
     "token_format": "VPDS design tokens",
     "theming": "multi-brand",
     "logo_path": "/system-logos/visa.svg"

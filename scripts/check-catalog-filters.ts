@@ -6,6 +6,7 @@ import { getComponentsCatalog } from "../lib/components-catalog";
 import { computeHealthLabel } from "../lib/health";
 import { TECHNOLOGY_ICONS } from "../lib/technology-icons";
 import { EDITORIAL_PROFILES } from "../lib/editorial-profiles";
+import { repoLink } from "../lib/repo";
 import { systemIcon, systemLogo } from "../lib/system-logo";
 
 const systems = getCatalog();
@@ -13,12 +14,17 @@ const sample = systems.find((system) => system.id === "carbon")!.live;
 const today = new Date().toISOString();
 assert.equal(computeHealthLabel({ ...sample, archived: true, last_commit_at: today }), "Archived");
 assert.equal(computeHealthLabel({ ...sample, archived: false, last_commit_at: today }), "Active");
+assert.equal(computeHealthLabel({ ...sample, archived: null, last_commit_at: null, latest_release_at: today }), "Active");
+assert.equal(computeHealthLabel({ ...sample, archived: null, last_commit_at: null, latest_release_at: null }), "Unknown");
+assert.deepEqual(systems.filter((system) => system.repo_url).map((system) => [system.id, repoLink(system)?.host]).sort(), [["atlassian-design-system", "Bitbucket"], ["gitlab-design-system-pajamas", "GitLab"]]);
+assert.deepEqual(systems.filter((system) => system.repo_url && system.github_repo).map((system) => system.id), []);
 const technologies = new Set(systems.flatMap((system) => system.frameworks));
 const filters: CatalogFilters = { query: "", resources: ["figma"], technology: ["React"], guidance: ["accessibility"], bestFor: ["enterprise"], sort: "recommended" };
 
 assert.ok(systems.length > 100);
 assert.ok(systems.filter((system) => system.github_repo).length > 100);
 assert.equal(matchesFilters(systems.find((system) => system.id === "carbon")!, filters), true);
+assert.deepEqual(systems.filter((system) => system.health === "NoCode" && (repoLink(system) || system.npm_package)).map((system) => system.id), []);
 assert.equal(sortSystems(systems, "name")[0].name, [...systems].sort((a, b) => a.name.localeCompare(b.name))[0].name);
 const recommended = sortSystems(systems, "recommended");
 assert.ok(systems.every((system) => system.recommendation_score >= 0 && system.recommendation_score <= 100));
@@ -48,7 +54,7 @@ assert.ok(searchComponents(components, "Buttons").some((component) => component.
 assert.ok(searchComponents(components, "date picker").some((component) => component.slug === "date-picker"));
 assert.ok(searchComponents(components, "modal").some((component) => component.slug === "dialog"));
 assert.deepEqual(searchComponents(components, "carbon"), []);
-assert.equal(systems.find((system) => system.id === "shopify-polaris")?.npm_package, null);
+assert.equal(systems.find((system) => system.id === "shopify-polaris")?.npm_package, "@shopify/polaris-types");
 assert.deepEqual(systems.filter((system) => system.successor).map((system) => system.id).sort(), ["aragon-ui", "cloudflare", "hubspot-canvas", "salesforce-lightning-design-system", "shoelace"]);
 assert.equal(systems.find((system) => system.id === "vmware-clarity-design-system")?.github_repo, "vmware-clarity/ng-clarity");
 assert.equal(systems.length, 176);

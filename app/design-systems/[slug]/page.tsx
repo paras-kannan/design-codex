@@ -10,6 +10,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SystemAudienceTabs } from "@/components/SystemAudienceTabs";
 import { coverImages } from "@/components/SystemCard";
 import { WatchOutList } from "@/components/WatchOutList";
+import { repoLink } from "@/lib/repo";
 import { getCatalog } from "@/lib/catalog";
 import { BEST_FOR_OPTIONS, GUIDANCE_OPTIONS } from "@/lib/catalog-filters";
 import { EDITORIAL_PROFILES } from "@/lib/editorial-profiles";
@@ -105,9 +106,10 @@ export default async function DesignSystemPage({
   const editorialProfile = EDITORIAL_PROFILES[system.id];
   const coverImage = coverImages[system.id];
 
+  const repo = repoLink(system);
   const resources: ResourceLink[] = [
     { label: "Documentation", detail: "Official guidance, foundations, and component documentation.", href: system.site_url, icon: BookOpen },
-    system.github_repo && { label: "Source code", detail: "Repository, releases, issues, and contribution history.", href: `https://github.com/${system.github_repo}`, icon: Code2, brandIcon: "/icons/github.svg" },
+    repo && { label: "Source code", detail: "Repository, releases, issues, and contribution history.", href: repo.url, icon: Code2, brandIcon: repo.host === "GitHub" ? "/icons/github.svg" : undefined },
     system.figma_url && { label: "Figma library", detail: "Design assets and reusable component libraries for Figma.", href: system.figma_url, icon: Boxes, brandIcon: "/icons/figma.svg" },
     system.sketch_url && { label: "Sketch library", detail: "Reusable design assets provided for Sketch.", href: system.sketch_url, icon: Diamond },
     system.storybook_url && { label: "Storybook", detail: "Rendered component examples and implementation states.", href: system.storybook_url, icon: PanelsTopLeft, brandIcon: "/icons/storybook.svg" },
@@ -164,9 +166,9 @@ export default async function DesignSystemPage({
                 >
                   Open documentation
                 </ButtonLink>
-                {system.github_repo && (
+                {repo && (
                   <ButtonLink
-                    href={`https://github.com/${system.github_repo}`}
+                    href={repo.url}
                     target="_blank"
                     rel="noopener noreferrer"
                     hierarchy="secondaryGray"
@@ -336,7 +338,7 @@ export default async function DesignSystemPage({
               siteUrl={system.site_url}
               figmaUrl={system.figma_url}
               storybookUrl={system.storybook_url}
-              githubUrl={system.github_repo ? `https://github.com/${system.github_repo}` : null}
+              githubUrl={repo?.url ?? null}
             />
           )}
 
@@ -345,6 +347,7 @@ export default async function DesignSystemPage({
               systemName={system.name}
               audience={editorialProfile.audience}
               metrics={{
+                starsLabel: `${repo?.host ?? "GitHub"} stars`,
                 stars: metric(system.live.stars),
                 contributors: metric(system.live.contributors_count),
                 openIssues: metric(system.live.open_issues),
@@ -379,18 +382,18 @@ export default async function DesignSystemPage({
             </div>
           </section>
 
-          {system.github_repo && (
+          {repo && (
             <section className={styles.section} aria-labelledby="maintenance-title">
-              <p className={styles.eyebrow}>Live from GitHub</p>
+              <p className={styles.eyebrow}>Live from {repo.host}</p>
               <div className={styles.sectionHeading}>
                 <h2 id="maintenance-title">Maintenance trend and open issues</h2>
               </div>
               <div className={styles.maintenanceGrid}>
                 <div className={styles.maintenancePane}>
-                  <MaintenanceTrend commits={system.live.commit_activity} />
+                  <MaintenanceTrend commits={system.live.commit_activity} host={repo.host} />
                 </div>
                 <div className={styles.maintenancePane}>
-                  <WatchOutList issues={system.live.top_issues} total={system.live.open_issues} issuesEnabled={system.live.issues_enabled} repoUrl={`https://github.com/${system.github_repo}`} />
+                  <WatchOutList issues={system.live.top_issues} total={system.live.open_issues} issuesEnabled={system.live.issues_enabled} repoUrl={repo.url} host={repo.host} />
                 </div>
               </div>
             </section>
