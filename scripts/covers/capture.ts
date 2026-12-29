@@ -81,7 +81,8 @@ function store(link: Link, cover: Cover): Outcome {
 }
 
 async function capture(context: BrowserContext, link: Link, rule: SiteRule): Promise<Outcome> {
-  const { page: demoPage, demo: override, open, trigger, shot, freezeAt } = rule.components?.[link.matchedComponentName] ?? {};
+  const { page: demoPage, demo: override, open, trigger, shot, freezeAt, css: ownCss } = rule.components?.[link.matchedComponentName] ?? {};
+  const css = [rule.css, ownCss].filter(Boolean).join(" ") || undefined;
   const coversPage = override ? undefined : rule.coversPage;
   const demo = override ?? (coversPage ? `a[href$="${new URL(link.componentUrl).pathname}"] ${rule.demo}` : rule.demo!);
   // These rules already name the page or picture for each component by hand.
@@ -122,8 +123,8 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
 
     const count = Math.min(await boxes.count(), MAX_BOXES);
     if (count === 0) return { status: "no-demo" };
-    await hideOverlays(page, framePath[0] ?? demo, rule.css);
-    if (target !== page) await hideOverlays(target, demo, rule.css);
+    await hideOverlays(page, framePath[0] ?? demo, css);
+    if (target !== page) await hideOverlays(target, demo, css);
 
     // The first box is the basic example. Later ones are only a fallback.
     let reason = "";
@@ -135,9 +136,10 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
         ((element as HTMLElement).innerText ?? element.textContent ?? "").trim().length > 400 && !element.querySelector("button, input, select, textarea, img, svg, iframe, table, [role]")
         // Web components keep their buttons and roles out of reach of the query above.
         && ![...element.querySelectorAll("*")].some((child) => child.localName.includes("-")));
-      if (textOnly) { reason = "text"; continue; }
+      // A box picked by hand is right even when its example is only text.
+      if (textOnly && !override) { reason = "text"; continue; }
       // Frames that loaded after the first pass need the CSS too.
-      if (rule.css) await hideOverlays(page, framePath[0] ?? demo, rule.css);
+      if (css) await hideOverlays(page, framePath[0] ?? demo, css);
       if (shot) {
         await box.evaluate((element) => element.scrollIntoView({ block: "center" }));
         // Menus close when the page scrolls, so let it settle before opening one.

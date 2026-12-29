@@ -12,6 +12,7 @@ import styles from "./ComponentGallery.module.css";
 import filterStyles from "@/components/FilterBar.module.css";
 import { MobileFilters } from "@/components/MobileFilters";
 import { ResourceIcon } from "@/components/ResourceIcon";
+import { SearchInput } from "@/components/SearchInput";
 import { TechnologyIcon } from "@/components/TechnologyIcon";
 
 // Resources shown as small icons on each card; the label lives in the tooltip and screen reader text.
@@ -72,6 +73,7 @@ export function ComponentGallery({ implementations, specimenType, componentName 
   const techOptions = useMemo(() => uniqueSorted(implementations.flatMap((item) => item.tech)), [implementations]);
   const featureOptions = useMemo(() => uniqueSorted(implementations.flatMap((item) => item.features)), [implementations]);
 
+  const [query, setQuery] = useState("");
   const [activeTech, setActiveTech] = useState<string[]>([]);
   const [activeFeatures, setActiveFeatures] = useState<string[]>([]);
   const stickySentinelRef = useRef<HTMLDivElement>(null);
@@ -89,8 +91,11 @@ export function ComponentGallery({ implementations, specimenType, componentName 
     return () => observer.disconnect();
   }, []);
 
+  const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   const filtered = implementations.filter(
     (item) =>
+      // The id keeps the full name, so "talend" finds the system shown as "Coral".
+      words.every((word) => `${item.systemName} ${item.systemId}`.toLowerCase().includes(word)) &&
       (activeTech.length === 0 || activeTech.some((tech) => item.tech.includes(tech))) &&
       (activeFeatures.length === 0 || activeFeatures.some((feature) => item.features.includes(feature))),
   );
@@ -100,8 +105,17 @@ export function ComponentGallery({ implementations, specimenType, componentName 
   return (
     <div>
       <div ref={stickySentinelRef} className={styles.stickySentinel} aria-hidden="true" />
-      {(techOptions.length > 0 || featureOptions.length > 0) && (
+      {implementations.length > 1 && (
         <div ref={controlsRef} className={styles.controls} data-stuck={isControlsStuck}>
+          <div className={styles.searchWrap}>
+            <SearchInput
+              aria-label="Search design systems by name"
+              placeholder="Search design systems…"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              onClear={() => setQuery("")}
+            />
+          </div>
           {techOptions.length > 0 && <PillFilter label="Tech" options={techOptions} selected={activeTech} onChange={setActiveTech} />}
           {featureOptions.length > 0 && <PillFilter label="Resources" options={featureOptions} selected={activeFeatures} onChange={setActiveFeatures} />}
           {activeCount > 0 && (
@@ -120,8 +134,13 @@ export function ComponentGallery({ implementations, specimenType, componentName 
         </div>
       )}
 
+      <p className={styles.srOnly} role="status">
+        {query.trim() || activeCount > 0 ? `${filtered.length} of ${implementations.length} results shown` : ""}
+      </p>
       {filtered.length === 0 ? (
-        <p className={styles.empty}>No implementations match these filters.</p>
+        <p className={styles.empty}>
+          {words.length > 0 ? `No design system matches “${query.trim()}” here.` : "No implementations match these filters."}
+        </p>
       ) : (
         <ul className={styles.grid}>
           {filtered.map((item) => (
@@ -157,11 +176,11 @@ export function ComponentGallery({ implementations, specimenType, componentName 
                   aria-label={`${item.systemName} ${item.matchedComponentName} docs (opens in a new tab)`}
                 >
                   {item.logo ? (
-                    <Image className={styles.logo} src={item.logo} alt="" width={88} height={24} />
+                    <Image className={styles.logo} src={item.logo} alt="" width={24} height={24} />
                   ) : (
                     <span className={`${styles.logo} ${styles.logoFallback}`} aria-hidden="true">{item.systemName.charAt(0)}</span>
                   )}
-                  <span className={styles.name}>{item.systemName}</span>
+                  <span className={styles.name} title={item.systemName}>{item.systemName}</span>
                   <span className={styles.docsLink}>
                     Docs <ArrowUpRight size={14} aria-hidden="true" />
                   </span>

@@ -5,7 +5,7 @@ import coverScreenshotsJson from "@/scripts/output/cover-screenshot-matches.json
 import previewBackgroundsJson from "@/scripts/output/preview-backgrounds.json";
 import capturedCoversJson from "@/scripts/output/covers.json";
 import { getCatalog } from "./catalog";
-import { systemLogo } from "./system-logo";
+import { systemIcon } from "./system-logo";
 
 type RelationshipType = "primary" | "alias" | "specialized";
 
@@ -116,7 +116,7 @@ export function getImplementations(componentSlug: string): Implementation[] {
       screenshotPath,
       sourceBackground,
       previewBackground: sourceBackground ?? (screenshotPath ? (PREVIEW_BACKGROUNDS[screenshotPath] ?? null) : null),
-      logo: system ? systemLogo(system) : null,
+      logo: system ? systemIcon(system) : null,
       tech: system?.frameworks ?? [],
       features: system ? featureTags(system) : [],
     };
