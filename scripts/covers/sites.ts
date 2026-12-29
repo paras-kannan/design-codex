@@ -43,6 +43,8 @@ export type SiteRule = {
     trigger?: string;
     /** Capture only this opened element, with the rest of the page hidden behind it. */
     shot?: string;
+    /** CSS for this component only, on top of the site's own. */
+    css?: string;
     /** Freeze the demo animation at this many milliseconds. */
     freezeAt?: number;
   }>;
@@ -236,6 +238,8 @@ export const SITES: Record<string, SiteRule> = {
     components: {
       Modal: { open: "click", shot: "fw-modal, fw-modal .modal" },
       Toast: { open: "click", shot: "fw-toast, fw-toast-message, fw-toast-message .toast" },
+      "Country phone": { demo: ".preview fw-country-phone", css: "fw-country-phone { display: block; width: 420px; min-height: 96px; padding: 8px; }" },
+      Input: { demo: ".preview fw-input", css: "fw-input { display: block; width: 320px; padding: 8px; }" },
       "Options list": { open: "click", trigger: "fw-button" },
       Tooltip: { open: "hover", trigger: "fw-button" },
     },
@@ -283,6 +287,9 @@ export const SITES: Record<string, SiteRule> = {
     css: "#storybook-root:not(:has([role=dialog])) { box-sizing: border-box; width: 640px; padding: 24px; }",
     wait: 1000,
     components: storyPages("https://talend.github.io/ui/main/design-system/", { "Accordion": "navigation-accordion--simple-collapsible-panel", "Badge": "messaging-badge--story-badge-value", "Breadcrumbs": "navigation-breadcrumbs--basic", "Button": "clickable-button--primary", "Button icon": "clickable-buttonicon--default", "Card": "layout-card--default-card", "Checkbox": "form-fields-checkbox--basic", "Combobox": "form-fields-combobox--default", "Date": "form-fields-date--date", "Divider": "navigation-divider--default", "Dropdown": "clickable-dropdown--basic", "Empty state": "feedback-emptystate--large", "File": "form-fields-file--file", "Floating drawer": "navigation-floatingdrawer--with-disclosure", "Form": "form-form--default", "Icon": "icons-icon--all-icons", "Inline editing": "form-inlineediting--text", "Inline message": "messaging-inlinemessage--default-demo", "Link": "clickable-link--default", "Loading": "feedback-loading--default", "Message": "messaging-message--default-message-demo", "Modal": "layout-modal--with-disclosure", "Popover": "messaging-popover--default-story", "Radio": "form-fields-radio--basic", "Rich radio button": "form-richradiobutton--default-story", "Search": "form-fields-search--search", "Select": "form-fields-select--select", "Skeleton": "feedback-skeleton--skeleton-paragraph-story", "Status": "feedback-status--successful", "Stepper": "navigation-stepper-stepper--horizontal", "Switch": "form-switch--default", "Tabs": "navigation-tabs--styles", "Tag": "messaging-tag--default", "Text": "form-fields-text--text", "Textarea": "form-fields-textarea--textarea", "Time": "form-fields-time--time", "Toggle switch": "form-fields-toggleswitch--toggle-switch-inline", "Tooltip": "messaging-tooltip--top" }, "", {
+      // The icon never loads and leaves a gap.
+      Button: { css: "[class*=button__icon] { display: none !important; }" },
+      Message: { css: "#storybook-root { width: 1180px !important; }" },
       Dropdown: { open: "click", shot: "[role=menu]" },
       "Floating drawer": { open: "click", shot: "[role=dialog]" },
       Modal: { open: "click", shot: "[role=dialog]" },
@@ -306,6 +313,7 @@ export const SITES: Record<string, SiteRule> = {
     components: {
       Toast: { open: "click" },
       ...storyPages("https://fremtind.github.io/jokul/latest/", { Expander: "expander--standalone-in-card", List: "list-ordered-list--ordered-list", Logo: "logo-logo--logo", Menu: "menu-menu--standard", Modal: "modal--bekreft-kansellering", Tooltip: "tooltip--tooltip" }, "", {
+        List: { demo: "#storybook-root" },
         Menu: { open: "click", shot: "[role=menu]" },
         // Opens by itself.
         Modal: { shot: ".jkl-modal" },
@@ -341,6 +349,7 @@ export const SITES: Record<string, SiteRule> = {
       Popover: { open: "click" },
       // Another example keeps its tooltip open further down the page.
       Tooltip: { open: "hover", shot: "[class*=contextView__content]:has-text('Hello')" },
+      Grid: { demo: "[class*=playground] [class*=preview]" },
       "Top nav bar": { open: "click", shot: "[role=dialog]" },
       Tray: { open: "click", shot: "[role=dialog]" },
     },
@@ -473,7 +482,20 @@ export const SITES: Record<string, SiteRule> = {
     allowPaths: ["/components/"],
   },
   "semrush-intergalactic-design-system": { demo: ".canvas-runtime" },
-  nordhealth: { demo: ".example-preview" },
+  // Templates and CSS examples are whole pages, not components.
+  nordhealth: {
+    demo: ".example-preview",
+    allowPaths: ["/components/"],
+    // Room for the open menu inside the example box.
+    css: ".example-preview:has(nord-dropdown, nord-popout) { min-height: 220px; }",
+    components: {
+      Dropdown: { open: "click" },
+      Popout: { open: "click" },
+      Toast: { open: "click", shot: "nord-toast:last-child" },
+      Tooltip: { open: "hover" },
+    },
+    aliases: { tabs: ["tab"], panel: ["resizable"], tooltip: ["popout"] },
+  },
   "singapore-government-design-system": { demo: ".interactive-demo" },
   reshaped: { demo: "[class*='ComponentPreview-module'][class*='__root']" },
   "shadcn-ui": { demo: "[data-slot='preview']" },
@@ -517,7 +539,25 @@ export const SITES: Record<string, SiteRule> = {
   "welcome-ui": { demo: "[class^='card_body'] > div" },
   "google-material-design": { demo: "iframe", wait: 1500 },
   "semi-design": { demo: ".liveCodeDemoCenter" },
-  "untitled-ui": { demo: "iframe", skip: "demos are Figma embeds that answer 403 to automated visits" },
+  "untitled-ui": {
+    docsUrl: "https://www.untitledui.com/react/components/",
+    pages: { "Avatar": "avatars", "Badge group": "badge-groups", "Badge": "badges", "Button group": "button-groups", "Button": "buttons", "Social button": "social-buttons", "Utility button": "utility-buttons", "Checkbox": "checkboxes", "Context menu": "context-menus", "Dropdown": "dropdowns", "Featured icon": "featured-icons", "Input": "inputs", "Verification code input": "verification-code-inputs", "Progress indicator": "progress-indicators", "Radio button": "radio-buttons", "Radio group": "radio-groups", "Select": "select", "Multi select": "multi-select", "Slider": "sliders", "Tag": "tags", "Textarea": "textareas", "Toggle": "toggles", "Tooltip": "tooltips", "Alert": "alerts", "Breadcrumbs": "breadcrumbs", "Calendar": "calendars", "Card header": "card-headers", "Code snippet": "code-snippets", "Command menu": "command-menus", "Content divider": "content-dividers", "Date picker": "date-pickers", "Empty state": "empty-states", "File uploader": "file-uploaders", "Header navigation": "header-navigations", "Loading indicator": "loading-indicators", "Modal": "modals", "Notification": "notifications", "Page header": "page-headers", "Pagination": "pagination", "Progress steps": "progress-steps", "Section header": "section-headers", "Sidebar navigation": "sidebar-navigations", "Drawer": "drawers", "Table": "tables", "Tabs": "tabs" },
+    demo: "[id*='tabpanel-preview']",
+    // Full width examples shrink to nothing on a card. Tables and headers need the room.
+    css: "[data-handle] { display: none !important; } [id*='tabpanel-preview']:not(:has(table, header)) { width: 640px !important; }",
+    wait: 1500,
+    components: {
+      "Context menu": { open: "rightclick", shot: "[role=menu]" },
+      Dropdown: { open: "click", shot: "[role=menu]" },
+      Tooltip: { open: "hover", shot: "[role=tooltip]" },
+      // These examples sit in frames, and open by themselves.
+      "Command menu": { page: "https://www.untitledui.com/react/iframe/command-menus/command-menu-actions", demo: "body", shot: "[role=dialog]" },
+      Drawer: { page: "https://www.untitledui.com/react/iframe/drawers/user-settings-menu", demo: "body", shot: "[role=dialog]" },
+      Modal: { page: "https://www.untitledui.com/react/iframe/modals/stacked-left-aligned-modal", demo: "[role=dialog]", shot: "[role=dialog]" },
+      "Sidebar navigation": { page: "https://www.untitledui.com/react/iframe/sidebar-navigation/sidebar-navigation-simple-demo", demo: "aside" },
+    },
+    aliases: { badge: ["badge group"], "dropdown-menu": ["dropdown", "context menu"], menu: ["command menu"], icon: ["featured icon"], "text-field": ["input", "verification code input"], "progress-bar": ["progress indicator"], "progress-indicator": ["progress steps"], radio: ["radio button", "radio group"], combobox: ["multi select"], "text-area": ["textarea"], switch: ["toggle"], "date-picker": ["calendar", "date picker"], "code-block": ["code snippet"], divider: ["content divider"], "file-upload": ["file uploader"], "navigation-system": ["header navigation", "sidebar navigation"], spinner: ["loading indicator"], dialog: ["modal"], toast: ["notification"], "page-header": ["page header", "section header"], card: ["card header"] },
+  },
   "astro-uxds": { demo: "main", skip: "component pages now redirect to a sign in page" },
   "adjust-atlas": {
     demo: "main",

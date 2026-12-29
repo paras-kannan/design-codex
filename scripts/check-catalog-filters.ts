@@ -6,7 +6,7 @@ import { getComponentsCatalog } from "../lib/components-catalog";
 import { computeHealthLabel } from "../lib/health";
 import { TECHNOLOGY_ICONS } from "../lib/technology-icons";
 import { EDITORIAL_PROFILES } from "../lib/editorial-profiles";
-import { systemLogo } from "../lib/system-logo";
+import { systemIcon, systemLogo } from "../lib/system-logo";
 
 const systems = getCatalog();
 const sample = systems.find((system) => system.id === "carbon")!.live;
@@ -54,6 +54,7 @@ assert.equal(systems.find((system) => system.id === "vmware-clarity-design-syste
 assert.equal(systems.length, 176);
 // Component cards show the system logo next to its name.
 assert.deepEqual(systems.filter((system) => !existsSync(`public${systemLogo(system)}`)).map((system) => system.id), []);
+assert.deepEqual(systems.filter((system) => { const icon = systemIcon(system); return icon && !existsSync(`public${icon}`); }).map((system) => system.id), []);
 assert.equal(systems.find((system) => system.id === "juspay-blend")?.name, "Blend");
 assert.equal(systems.find((system) => system.id === "ux4g")?.github_repo, "ux4g-negd/web_design_system");
 assert.equal(systems.find((system) => system.id === "aragon-ui")?.license, "MIT");
