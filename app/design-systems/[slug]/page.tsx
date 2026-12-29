@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight, BookOpen, Boxes, Braces, Briefcase, Code2, Diamond, FileCheck2, Inbox, LockKeyhole, PackageOpen, PanelsTopLeft, RefreshCw, TriangleAlert, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, BookOpen, Boxes, Braces, Briefcase, Code2, Diamond, FileCheck2, Inbox, LockKeyhole, PackageOpen, PanelsTopLeft, RefreshCw, TriangleAlert, type LucideIcon } from "lucide-react";
 import { notFound } from "next/navigation";
+import { BackToCatalog } from "@/components/BackToCatalog";
 import { CarbonAudienceTabs } from "@/components/CarbonAudienceTabs";
 import { ButtonLink } from "@/components/Button";
 import { HealthFlag } from "@/components/HealthFlag";
@@ -133,13 +134,7 @@ export default async function DesignSystemPage({
       <SiteHeader />
       <nav className={styles.backBar} aria-label="Back navigation">
         <div className={styles.backBarInner}>
-          <ButtonLink
-            href="/design-systems"
-            hierarchy="tertiaryGray"
-            leadingIcon={<ArrowLeft aria-hidden="true" />}
-          >
-            Back to catalog
-          </ButtonLink>
+          <BackToCatalog />
         </div>
       </nav>
       <main className="paper">

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ButtonHTMLAttributes, ReactNode } from "react";
+import type { ButtonHTMLAttributes, MouseEventHandler, ReactNode } from "react";
 import styles from "./Button.module.css";
 
 export type ButtonHierarchy =
@@ -26,6 +26,7 @@ type ButtonProps = SharedProps &
 
 type ButtonLinkProps = SharedProps & {
   href: string;
+  onClick?: MouseEventHandler<HTMLAnchorElement>;
   target?: string;
   rel?: string;
 };
@@ -73,6 +74,7 @@ export function ButtonLink({
   hierarchy = "primary",
   href,
   leadingIcon,
+  onClick,
   size = "md",
   trailingIcon,
   target,
@@ -87,14 +89,14 @@ export function ButtonLink({
 
   if (/^https?:\/\//.test(href)) {
     return (
-      <a href={href} className={classNames} target={target} rel={rel}>
+      <a href={href} className={classNames} onClick={onClick} target={target} rel={rel}>
         {content}
       </a>
     );
   }
 
   return (
-    <Link href={href} className={classNames}>
+    <Link href={href} className={classNames} onClick={onClick}>
       {content}
     </Link>
   );
