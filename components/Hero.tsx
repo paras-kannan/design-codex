@@ -20,7 +20,7 @@ const systemPresentation: Record<string, { logo: string; accent: string; column:
   "fluent-ui": { logo: "/system-logos/microsoft.svg?v=3", accent: "#0078d4", column: "18", row: "3", scale: 0.9 },
   "atlassian-design-system": { logo: "/system-logos/atlassian.svg?v=3", accent: "#0052cc", column: "1", row: "4", scale: 0.88 },
   "shopify-polaris": { logo: "/system-logos/shopify.svg?v=3", accent: "#008060", column: "16", row: "6", scale: 0.94 },
-  patternfly: { logo: "/system-logos/redhat.svg?v=3", accent: "#ee0000", column: "20", row: "6", scale: 0.9 },
+  patternfly: { logo: "/system-logos/patternfly.svg", accent: "#0066cc", column: "20", row: "6", scale: 0.9 },
   "google-material-design": { logo: "/system-logos/materialdesign.svg", accent: "#6750a4", column: "5", row: "6", scale: 0.92 },
   "alibaba-ant-design": { logo: "/system-logos/antdesign.svg?v=3", accent: "#1677ff", column: "3", row: "5", scale: 0.84 },
   "gitlab-design-system-pajamas": { logo: "/system-logos/gitlab.svg", accent: "#fc6d26", column: "1", row: "6", scale: 0.82 },
@@ -97,7 +97,7 @@ export function Hero({
           <div className={styles.copy}>
             <p className={styles.eyebrow}>Design systems, decoded</p>
             <h1>Explore the systems behind great products.</h1>
-            <p>Research 155+ design systems across foundations, components, patterns, guidance, and code.</p>
+            <p>Research 170+ design systems across foundations, components, patterns, guidance, and code.</p>
             <div className={styles.actions}>
               <Link className={styles.primaryAction} href="/design-systems">
                 Browse systems
