@@ -9,7 +9,7 @@ import { chromium, type Browser, type BrowserContext, type ElementHandle, type F
 import sharp, { type OverlayOptions } from "sharp";
 import validationJson from "../output/component-url-validation.json";
 import { isRightPage, robotsAllows } from "./checks";
-import { normalizeCover } from "./normalize-cover";
+import { fullCover, normalizeCover, type Cover } from "./normalize-cover";
 import { SITES, type SiteRule } from "./sites";
 
 type Link = { systemId: string; canonicalComponentId: string; matchedComponentName: string; componentUrl: string };
@@ -24,6 +24,8 @@ const SITES_AT_ONCE = 5;
 const PAGES_PER_SITE = 2;
 const PAUSE_MS = 500;
 const MAX_BOXES = 4;
+// Same 3:2 shape as a cover.
+const PANEL = { width: 630, height: 420 };
 const USER_AGENT_ROBOTS = "Mozilla/5.0 (compatible; cover-capture)";
 
 const { values: args } = parseArgs({
@@ -70,27 +72,41 @@ async function hideOverlays(target: Page | Frame, demo: string, css?: string) {
   }, demo);
 }
 
+function store(link: Link, cover: Cover): Outcome {
+  const image = imagePath(link);
+  const file = path.join(ROOT, "public", image);
+  mkdirSync(path.dirname(file), { recursive: true });
+  writeFileSync(file, cover.webp);
+  return { status: "ok", image, background: cover.background };
+}
+
 async function capture(context: BrowserContext, link: Link, rule: SiteRule): Promise<Outcome> {
-  const override = rule.components?.[link.matchedComponentName]?.demo;
+  const { page: demoPage, demo: override, open, trigger, shot, freezeAt } = rule.components?.[link.matchedComponentName] ?? {};
   const coversPage = override ? undefined : rule.coversPage;
   const demo = override ?? (coversPage ? `a[href$="${new URL(link.componentUrl).pathname}"] ${rule.demo}` : rule.demo!);
+  // These rules already name the page or picture for each component by hand.
+  const tied = coversPage || demoPage || (rule.pages && !Array.isArray(rule.pages));
   const page = await context.newPage();
+  page.setDefaultTimeout(10000);
   try {
-    const response = await visit(page, coversPage ?? link.componentUrl);
+    if (freezeAt !== undefined) await page.emulateMedia({ reducedMotion: "no-preference" });
+    const response = await visit(page, coversPage ?? demoPage ?? link.componentUrl);
     const status = response?.status() ?? 0;
     if ([401, 403, 429].includes(status)) return { status: "blocked", reason: `http ${status}` };
-    if (status >= 400) return { status: "dead", reason: `http ${status}` };
+    if (status >= 400 && status !== rule.ignoreStatus) return { status: "dead", reason: `http ${status}` };
 
+    // A page named by hand shows the demo itself, without the docs frame around it.
+    const framePath = demoPage ? [] : rule.frame?.split(" >> ") ?? [];
     let target: Page | Frame = page;
     // "a >> b" means frame b inside frame a.
-    for (const selector of rule.frame?.split(" >> ") ?? []) {
+    for (const selector of framePath) {
       const handle: ElementHandle | null = await target.waitForSelector(selector, { timeout: 8000 }).catch(() => null);
       const frame: Frame | null | undefined = await handle?.contentFrame();
       if (!frame) return { status: "no-demo", reason: "docs frame missing" };
       target = frame;
     }
     const boxes = target.locator(demo).filter({ visible: true });
-    await boxes.first().waitFor({ timeout: 4000 }).catch(() => undefined);
+    await boxes.first().waitFor({ timeout: 4000 + 2 * (rule.wait ?? 0) }).catch(() => undefined);
     // Some sites only render a demo once it is scrolled near.
     for (let step = 0; step < 10 && (await boxes.count()) === 0; step++) {
       await page.mouse.move(640, 450);
@@ -100,13 +116,13 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
 
     const headings = await target.locator("h1, h2").evaluateAll((all) => all.slice(0, 12).map((h) => h.textContent ?? ""));
     // On a covers page the selector already ties the picture to this component.
-    if (!coversPage && !isRightPage({ requested: link.componentUrl, final: page.url(), title: await page.title(), headings, name: link.matchedComponentName })) {
+    if (!tied && !isRightPage({ requested: link.componentUrl, final: page.url(), title: await page.title(), headings, name: link.matchedComponentName })) {
       return { status: "wrong-page", reason: page.url() };
     }
 
     const count = Math.min(await boxes.count(), MAX_BOXES);
     if (count === 0) return { status: "no-demo" };
-    await hideOverlays(page, rule.frame?.split(" >> ")[0] ?? demo, rule.css);
+    await hideOverlays(page, framePath[0] ?? demo, rule.css);
     if (target !== page) await hideOverlays(target, demo, rule.css);
 
     // The first box is the basic example. Later ones are only a fallback.
@@ -116,19 +132,63 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
       await box.scrollIntoViewIfNeeded({ timeout: 5000 }).catch(() => undefined);
       await page.waitForTimeout(900 + (rule.wait ?? 0));
       const textOnly = await box.evaluate((element) =>
-        (element.textContent ?? "").trim().length > 400 && !element.querySelector("button, input, select, textarea, img, svg, iframe, table, [role]"));
+        ((element as HTMLElement).innerText ?? element.textContent ?? "").trim().length > 400 && !element.querySelector("button, input, select, textarea, img, svg, iframe, table, [role]")
+        // Web components keep their buttons and roles out of reach of the query above.
+        && ![...element.querySelectorAll("*")].some((child) => child.localName.includes("-")));
       if (textOnly) { reason = "text"; continue; }
       // Frames that loaded after the first pass need the CSS too.
-      if (rule.css) await hideOverlays(page, rule.frame?.split(" >> ")[0] ?? demo, rule.css);
-      const png = await box.screenshot({ animations: "disabled", timeout: 10000 });
-      const cover = await normalizeCover(png);
+      if (rule.css) await hideOverlays(page, framePath[0] ?? demo, rule.css);
+      if (shot) {
+        await box.evaluate((element) => element.scrollIntoView({ block: "center" }));
+        // Menus close when the page scrolls, so let it settle before opening one.
+        await page.waitForTimeout(400);
+      }
+      if (open === "rightclick") await box.click({ button: "right" });
+      else if (open === "focus") await box.locator("a, button, input").first().focus();
+      else if (open) {
+        // Some tooltips ignore the first pointer event, because it only tells them a mouse is in use.
+        await page.mouse.move(5, 5);
+        await box.locator(trigger ?? "button, [role=button]").filter({ visible: true }).first()[open]();
+      }
+      if (open) await page.waitForTimeout(800 + (rule.wait ?? 0));
+      // A closed popup already on the page was hidden with the other overlays above.
+      if (shot) {
+        await target.locator(shot).evaluateAll((all) => all.forEach((element) => {
+          for (let node: HTMLElement | null = element as HTMLElement; node; node = node.parentElement) node.style.removeProperty("visibility");
+        }));
+      }
+      if (freezeAt !== undefined) {
+        await box.evaluate((element, time) => element.getAnimations({ subtree: true }).forEach((animation) => { animation.pause(); animation.currentTime = time; }), freezeAt);
+      }
+      let png: Buffer;
+      if (shot) {
+        // The last match, so a backdrop can be listed before the element that sits on it.
+        const bounds = (await target.locator(shot).filter({ visible: true }).last().boundingBox({ timeout: 5000 }))!;
+        const { width, height } = page.viewportSize()!;
+        // Marked by hand, because :has() misses a popup named together with its own parent.
+        await target.locator(shot).evaluateAll((all) => all.forEach((element) => element.setAttribute("data-cover-shot", "")));
+        const popup = "[data-cover-shot]";
+        const wide = bounds.width >= width;
+        // Some drawers float with a small gap around them.
+        const tall = bounds.height >= height * 0.95;
+        if (wide || tall) {
+          await target.addStyleTag({ content: `body * { visibility: hidden !important; } ${popup}, ${popup} * { visibility: visible !important; }` });
+          // Some popups fade between the two.
+          await page.waitForTimeout(400);
+          // An overlay with its dimmed page around it already has the cover's shape.
+          const x = wide && tall ? (width - PANEL.width) / 2 : wide ? 0 : Math.max(0, bounds.x + bounds.width - PANEL.width);
+          const y = wide && tall ? (height - PANEL.height) / 2 : wide && bounds.y > 0 ? height - PANEL.height : 0;
+          return store(link, await fullCover(await page.screenshot({ clip: { x, y, ...PANEL } })));
+        }
+        // Some menus close when their trigger is hidden, so only fade it.
+        const around = `body *:not(${popup}, ${popup} *)`;
+        await target.addStyleTag({ content: `${around} { border-color: transparent !important; background: none !important; } ${around}:not(:has(${popup})) { opacity: 0 !important; }` });
+        png = await page.screenshot({ clip: { x: bounds.x - 32, y: bounds.y - 32, width: bounds.width + 64, height: bounds.height + 64 } });
+      } else png = await box.screenshot({ animations: freezeAt === undefined ? "disabled" : "allow", timeout: 10000 });
+      const cover = await normalizeCover(png, rule.threshold);
       if (!cover) { reason = "blank"; continue; }
 
-      const image = imagePath(link);
-      const file = path.join(ROOT, "public", image);
-      mkdirSync(path.dirname(file), { recursive: true });
-      writeFileSync(file, cover.webp);
-      return { status: "ok", image, background: cover.background };
+      return store(link, cover);
     }
     return { status: "rejected", reason };
   } catch (error) {
@@ -174,7 +234,7 @@ async function runSystem(browser: Browser, systemId: string, links: Link[]) {
   }
   // Being told to slow down ends this site for the run and keeps earlier covers.
   let stopped = false;
-  await inBatches(links, PAGES_PER_SITE, async (link) => {
+  await inBatches(links, rule.pause ? 1 : PAGES_PER_SITE, async (link) => {
     if (rule.reject?.includes(link.matchedComponentName)) {
       rmSync(path.join(ROOT, "public", imagePath(link)), { force: true });
       return save(link, { status: "rejected", reason: "review" });
@@ -191,7 +251,7 @@ async function runSystem(browser: Browser, systemId: string, links: Link[]) {
       return;
     }
     save(link, outcome);
-    await new Promise((resolve) => setTimeout(resolve, PAUSE_MS));
+    await new Promise((resolve) => setTimeout(resolve, rule.pause ?? PAUSE_MS));
   });
   await context.close();
   await contactSheet(systemId, links);

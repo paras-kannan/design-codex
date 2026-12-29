@@ -13,9 +13,14 @@ const CORNER_ARC = 600;
 
 export type Cover = { webp: Buffer; background: string };
 
+// For a picture that already has the cover's shape, such as an open side panel.
+export async function fullCover(png: Buffer): Promise<Cover> {
+  return { webp: await sharp(png).resize(WIDTH, HEIGHT, { fit: "cover" }).webp({ quality: 90 }).toBuffer(), background: "#ffffff" };
+}
+
 // Crops a demo box to the component inside it and centers that on a canvas in
 // the demo's own background color. Returns null when the box holds nothing.
-export async function normalizeCover(png: Buffer): Promise<Cover | null> {
+export async function normalizeCover(png: Buffer, threshold = THRESHOLD): Promise<Cover | null> {
   const { data, info } = await sharp(png).removeAlpha().raw().toBuffer({ resolveWithObject: true });
   const { width, height, channels } = info;
   if (width < 24 || height < 12) return null;
@@ -36,7 +41,7 @@ export async function normalizeCover(png: Buffer): Promise<Cover | null> {
   const bg = [color >> 16, (color >> 8) & 255, color & 255];
   const marked = (x: number, y: number) => {
     const i = pixel(x, y);
-    return Math.abs(data[i] - bg[0]) > THRESHOLD || Math.abs(data[i + 1] - bg[1]) > THRESHOLD || Math.abs(data[i + 2] - bg[2]) > THRESHOLD;
+    return Math.abs(data[i] - bg[0]) > threshold || Math.abs(data[i + 1] - bg[1]) > threshold || Math.abs(data[i + 2] - bg[2]) > threshold;
   };
 
   // A demo box often has its own thin border. Find such full length lines near
