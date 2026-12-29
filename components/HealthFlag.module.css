@@ -11,4 +11,4 @@
 .healthFlag[data-level="Stale"] { color: #d92d20; }
 .healthFlag[data-level="Slowing"] { color: #b54708; }
 .healthFlag[data-level="Archived"] { color: #912018; }
-.healthFlag[data-level="Unknown"] { color: var(--gray-muted); }
+.healthFlag[data-level="NoCode"], .healthFlag[data-level="Unknown"] { color: var(--gray-muted); }

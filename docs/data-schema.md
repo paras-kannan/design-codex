@@ -14,6 +14,7 @@ the product — the "live" half is what no competitor has.
 | `description` | string (1-2 sentences) | "IBM's open-source design system..." |
 | `site_url` | url | https://www.carbondesignsystem.com/ |
 | `github_repo` | `owner/repo` | `carbon-design-system/carbon` |
+| `repo_url` | url, only for GitLab or Bitbucket repos | https://bitbucket.org/atlassian/atlassian-frontend-mirror |
 | `figma_url` | url \| null | |
 | `sketch_url` | url \| null | |
 | `storybook_url` | url \| null | |
