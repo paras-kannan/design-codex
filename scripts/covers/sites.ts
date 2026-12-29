@@ -52,6 +52,15 @@ export type SiteRule = {
 
 type Overrides = NonNullable<SiteRule["components"]>;
 
+// Instructure's preview box touches the bottom edge of its field.
+const FIELD = "[class*=playground] [class*=preview] { padding-bottom: 32px !important; }";
+// Wide examples end up tiny on a card. Gives each one a narrower box, in pixels, plus CSS that leaves out repeated parts.
+const narrow = (box: string, sizes: Record<string, number | [number, string]>): Overrides =>
+  Object.fromEntries(Object.entries(sizes).map(([name, size]) => {
+    const [width, extra] = typeof size === "number" ? [size, ""] : size;
+    return [name, { css: `${box} { box-sizing: border-box; width: ${width}px !important; } ${extra}` }];
+  }));
+
 // Some docs are a Storybook, where every address looks alike. Name each component and give its story id.
 const storyDocs = (stories: Record<string, string>) =>
   Object.fromEntries(Object.entries(stories).map(([name, id]) => [name, `index.html?path=/docs/components-${id}--docs`]));
@@ -249,6 +258,10 @@ export const SITES: Record<string, SiteRule> = {
     css: ".live-provider { box-sizing: border-box; width: 640px; } :has(.live-provider) { border-color: transparent !important; } .overflow-scroll:has(> .live-provider), [class*=Card]:has(.live-provider) { overflow: visible !important; }",
     wait: 1000,
     components: {
+      ...narrow(".live-provider", {
+        Calendar: [420, ".live-provider > :nth-child(n+3) { display: none !important; }"],
+        "Navigation vertical": [320, ".live-provider [class*=MenuItem]:nth-child(n+9) { display: none !important; } .live-provider .vh-75 { height: auto !important; }"],
+      }),
       Avatar: { css: ".live-provider { width: 460px !important; } .live-provider .d-flex { flex-wrap: wrap; row-gap: 16px; }" },
       // The picture in this example no longer loads.
       "Empty state": { css: ".live-provider img { display: none !important; }" },
@@ -257,7 +270,7 @@ export const SITES: Record<string, SiteRule> = {
       Dropdown: { open: "click", shot: "[data-test='DesignSystem-Popover']" },
       Card: { demo: ".live-provider:has([class*=Badge])" },
       Icon: { demo: ".gatsby-resp-image-wrapper" },
-      "Interactive card": { demo: ".gatsby-resp-image-wrapper" },
+      "Interactive card": { demo: ".gatsby-resp-image-wrapper:has(img[src*='Custom-interactive-cards'])" },
       Listbox: { demo: ".gatsby-resp-image-wrapper" },
       Menu: { open: "click", shot: "[data-test='DesignSystem-Popover']" },
       Modal: { open: "click", shot: "[data-test='DesignSystem-Modal']" },
@@ -286,6 +299,13 @@ export const SITES: Record<string, SiteRule> = {
     css: ".seeCode { display: none !important; } .preview { border-color: transparent !important; } .preview:has(fw-tooltip) { padding: 72px 96px 24px !important; } .preview:has(fw-list-options) { min-height: 280px; }",
     wait: 1500,
     components: {
+      ...narrow(".preview", {
+        Button: [480, ".preview section:nth-child(n+4) { display: none !important; }"],
+        Form: [460, "fw-form-control:nth-of-type(n+4) { display: none !important; }"],
+        "Progress loader": 420, Tabs: 420, Tag: 360,
+        Select: [400, "fw-select:nth-of-type(n+3), fw-select ~ :not(fw-select) { display: none !important; }"],
+        Skeleton: [400, "fw-skeleton:nth-of-type(n+4), .preview label:nth-of-type(n+4) { display: none !important; }"],
+      }),
       "Kebab menu": { open: "click", trigger: "fw-kebab-menu", shot: "fw-kebab-menu fw-popover .popper-content" },
       Modal: { open: "click", shot: "fw-modal, fw-modal .modal" },
       Toast: { open: "click", shot: "fw-toast, fw-toast-message, fw-toast-message .toast" },
@@ -319,6 +339,13 @@ export const SITES: Record<string, SiteRule> = {
     css: ".codebox-wrapper .demo { border-color: transparent !important; }",
     wait: 1000,
     components: {
+      ...narrow(".codebox-wrapper .demo", {
+        Alert: 400, Collapse: 520, Menu: 640, "Page header": 640, Tabs: 420,
+        Table: [600, ".codebox-wrapper .demo :is(th, td, col):nth-child(4), .codebox-wrapper .demo .arco-pagination { display: none !important; }"],
+        Divider: [660, ".divider-demo:nth-child(n+2) { display: none !important; }"],
+        Steps: [620, ".codebox-wrapper .demo .arco-steps ~ * { display: none !important; }"],
+      }),
+      Calendar: { demo: ".codebox-wrapper .demo:has(.arco-space)" },
       Drawer: { open: "click", shot: ".arco-drawer" },
       Dropdown: { open: "hover", shot: ".arco-dropdown-menu" },
       Message: { open: "click", shot: ".arco-message" },
@@ -395,14 +422,21 @@ export const SITES: Record<string, SiteRule> = {
     demo: "[class*=playground] [class*=preview]",
     wait: 1500,
     components: {
+      ...narrow("[class*=playground] [class*=preview]", {
+        "Date time input": 460, "Range input": [360, "[class*=preview] > div > div > :nth-child(2) { display: none !important; }"], "Number input": [360, FIELD], Select: [340, FIELD], "Simple select": [340, FIELD], "Time select": [340, FIELD], Tabs: 420, "Text area": [380, FIELD], "Toggle details": 380,
+                "Side nav bar": [200, "nav { height: auto !important; } nav li:nth-child(n+6) { display: none !important; }"],
+        "Source code editor": [480, "[class*=view-flexItem]:first-child { display: none !important; } .cm-editor { height: 300px !important; }"],
+        Table: [420, "[class*=preview] [class*=flex-flex] { display: none !important; }"],
+      }),
+      Breadcrumb: { css: "[class*=breadcrumb] > li:is(:nth-child(3), :nth-child(4)) { display: none !important; }" },
+      Grid: { demo: "[class*=playground] [class*=preview]" },
       "Close button": { demo: "[class*=playground] [class*=preview]:has(h2)", css: "[class*=playground] [class*=preview] { width: 480px !important; }" },
       Menu: { open: "click", shot: "[role=menu]" },
       Modal: { open: "click", shot: "[role=dialog]" },
       Popover: { open: "click" },
       // Another example keeps its tooltip open further down the page.
       Tooltip: { open: "hover", shot: "[class*=contextView__content]:has-text('Hello')" },
-      Grid: { demo: "[class*=playground] [class*=preview]" },
-      "Top nav bar": { open: "click", shot: "[role=dialog]" },
+      "Top nav bar": { open: "click", shot: "[role=dialog] nav", css: "[role=dialog] nav { width: 700px !important; }" },
       Tray: { open: "click", shot: "[role=dialog]" },
     },
     aliases: { accordion: ["toggle details"], tag: ["pill"], drawer: ["tray"], dialog: ["modal"], image: ["img"], "inline-edit": ["in place edit"], "file-upload": ["file drop"], "date-picker": ["date input2", "date input", "date time input", "calendar"], "time-picker": ["time select"], "code-block": ["source code editor"], skeleton: ["skeleton loader"], "progress-indicator": ["progress circle"], radio: ["radio input group"], slider: ["range input"], "text-field": ["number input", "text input"], "navigation-system": ["side nav bar", "top nav bar"], checkbox: ["checkbox group"] },
@@ -512,6 +546,12 @@ export const SITES: Record<string, SiteRule> = {
     // No demo box on this site. Examples sit loose between paragraphs, as an
     // example row, a single component, or an image of the component.
     demo: "#guidelines > .doc-layout, #guidelines > p img, #guidelines > [class*='hds-']:not(.hds-icon, .hds-text)",
+    // The first picture on these pages is a row of small variants.
+    components: {
+      Accordion: { demo: "#guidelines img[src*='/content-text']", css: "#guidelines img { box-sizing: content-box; padding: 24px; background: #ffffff; }" },
+      Dropdown: { demo: "#guidelines img[src*='dropdown-button-chevrons']" },
+      Toast: { demo: "#guidelines img[src*='neutral-and-success']" },
+    },
   },
   "shopify-polaris": {
     // Shopify's own component pictures, used only for Polaris.
@@ -571,11 +611,12 @@ export const SITES: Record<string, SiteRule> = {
     reject: ["Banner", "Section message", "Flag"],
     allowPaths: ["/components/"],
     components: {
+      ...narrow(".code-display iframe", { Accordion: 380, Combobox: 360, Input: 360, Select: 360, "Content card": 480, Tabs: 520, Table: [520, ".checkerboard { background-image: none !important; }"] }),
       Progress: { page: "https://design.visa.com/angular/version/7.0.0/examples/components/progress/completed-progress-bar", demo: "body", css: "body { box-sizing: border-box; width: 480px; padding: 24px !important; } .checkerboard { background: #ffffff !important; }" },
       Dialog: { open: "click" },
       "Dropdown menu": { open: "click" },
-      "Navigation drawer": { open: "click" },
-      Panel: { open: "click" },
+      "Navigation drawer": { open: "click", css: ".code-display iframe { width: 560px !important; height: 460px !important; }" },
+      Panel: { open: "click", css: ".code-display iframe { width: 780px !important; }" },
       Tooltip: { open: "hover" },
     },
   },
@@ -749,11 +790,30 @@ export const SITES: Record<string, SiteRule> = {
     // The example box fits tightly, so without room the crop eats into the component.
     css: "[class^='ws-react-'] { box-sizing: border-box; padding: 24px !important; }",
     components: {
+      "About modal": { open: "click", shot: ".pf-v6-c-about-modal-box" },
+      ...narrow("[class^='ws-react-']", {
+        Accordion: 440, Button: 440, "Catalog tile": 360, "Data list": 440, "Empty state": 460, Grid: 560, "Progress stepper": 420, "Simple file upload": 460, "Simple list": 300,
+        "Description list": [360, ".pf-v6-c-description-list__group:nth-child(n+4) { display: none !important; }"],
+        "Filter side panel": [260, ".filter-panel-pf-category:nth-child(n+4) { display: none !important; }"],
+        Form: [420, ".pf-v6-c-form > :nth-child(n+4):not(:last-child) { display: none !important; }"],
+        Menu: [300, ".pf-v6-c-menu ~ div { display: none !important; }"],
+        "Multi content card": [440, ".pf-v6-l-flex > .pf-m-flex-1:nth-last-child(1) { display: none !important; }"],
+        "Multiple file upload": [440, ".pf-v6-c-check { display: none !important; }"],
+        "Notification drawer": [440, ".pf-v6-c-notification-drawer__list-item:nth-child(n+3) { display: none !important; }"],
+        Page: [720, ".pf-v6-c-page { height: 440px !important; min-height: 0 !important; }"],
+        "Properties side panel": [300, ".properties-side-panel-pf-property:nth-child(n+5) { display: none !important; }"],
+        Slider: [420, "[class^='ws-react-'] > :nth-child(n+7) { display: none !important; }"],
+        Table: [560, "thead tr > :nth-child(n+5), tbody tr > :nth-child(n+5):not(:last-child), tbody tr:nth-child(n+5) { display: none !important; }"],
+        Tabs: [400, ".pf-v6-c-tabs__item:nth-child(n+4), .pf-v6-c-check { display: none !important; }"],
+        "Vertical tabs": [300, ".vertical-tabs-pf > li:nth-child(n+3) { display: none !important; }"],
+      }),
+      Divider: { demo: "#ws-react-c-divider-using-li", css: "[class^='ws-react-'] { width: 320px !important; }" },
+      Drawer: { open: "click", css: "[class^='ws-react-'] { width: 600px !important; } .pf-v6-c-drawer__panel { flex-basis: 260px !important; min-width: 0 !important; }" },
+      Spinner: { freezeAt: 700 },
       ...Object.fromEntries(["Alert", "Date picker", "Text area", "Text input", "Time picker"].map((name) => [name, { css: "[class^='ws-react-'] { width: 480px !important; }" }])),
       Dropdown: { open: "click", shot: ".pf-v6-c-menu" },
       "Options menu": { open: "click", shot: ".pf-v6-c-menu" },
       Panel: { demo: "#ws-react-c-panel-header-and-footer", css: "[class^='ws-react-'] { width: 480px !important; }" },
-      "About modal": { open: "click", shot: ".pf-v6-c-about-modal-box" },
       Modal: { open: "click", shot: ".pf-v6-c-modal-box", css: ".pf-v6-c-modal-box { width: 560px !important; }" },
       Tooltip: { open: "hover", shot: ".pf-v6-c-tooltip" },
       "Warning modal": { open: "click", shot: ".pf-v6-c-modal-box" },
@@ -790,7 +850,17 @@ export const SITES: Record<string, SiteRule> = {
   "u-s-web-design-standards": {
     demo: ".site-component-preview .usa-accordion__content",
     components: {
-      Icon: { demo: "#icon-preview-content", css: "#icon-preview-content > [role=region], .icon-example:nth-of-type(n+25) { display: none !important; }" },
+      // Each page shows every variant in one box, so keep the first one or two.
+      Accordion: { demo: "#accordion-preview-content", css: "#accordion-preview-content { width: 480px; } #accordion-preview-content > h3, #accordion-preview-content > :nth-child(n+3) { display: none !important; }" },
+      "Address form": { css: "#address-form-preview-content fieldset > :nth-child(n+9) { display: none !important; }" },
+      Card: { css: "#card-preview-content > h3, #card-preview-content > :nth-child(n+3), #card-preview-content li:nth-child(n+3) { display: none !important; }" },
+      Checkbox: { css: "#checkbox-preview-content > h3, #checkbox-preview-content > :nth-child(n+3) { display: none !important; }" },
+      "Documentation page": { css: "#documentation-page-preview-content .media__link { max-height: 440px; overflow: hidden; } #documentation-page-preview-content .site-button { display: none !important; }" },
+      "File input": { css: "#file-input-preview-content > h3, #file-input-preview-content > :nth-child(n+3) { display: none !important; }" },
+      "Landing page": { css: "#landing-page-preview-content .media__link { max-height: 440px; overflow: hidden; } #landing-page-preview-content .site-button { display: none !important; }" },
+      "Name form": { css: "#name-form-preview-content form:nth-of-type(n+2) { display: none !important; }" },
+      Search: { css: "#search-preview-content > :nth-child(n+5) { display: none !important; } #search-preview-content section { width: 360px; }" },
+      Icon: { demo: "#icon-preview-content", css: "#icon-preview-content > [role=region], .icon-example:nth-of-type(n+7) { display: none !important; } #icon-preview-content { width: 532px; }" },
       Modal: { open: "click", trigger: "a.usa-button", shot: ".usa-modal" },
       Tooltip: { open: "hover", shot: ".usa-tooltip__body.is-visible" },
     },
@@ -872,8 +942,9 @@ export const SITES: Record<string, SiteRule> = {
   },
   "enigma-boundless": {
     demo: ".demo-section-example",
+    // Its example is a YouTube video, which hides the dialog itself.
+    reject: ["Dialog"],
     components: {
-      Dialog: { open: "click", shot: ".b-dialog" },
       Modal: { open: "click", shot: ".b-dialog" },
     },
   },
