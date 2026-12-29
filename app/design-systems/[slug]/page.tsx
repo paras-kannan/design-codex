@@ -12,13 +12,20 @@ import { coverImages } from "@/components/SystemCard";
 import { WatchOutList } from "@/components/WatchOutList";
 import { repoLink } from "@/lib/repo";
 import { getCatalog } from "@/lib/catalog";
-import { BEST_FOR_OPTIONS, GUIDANCE_OPTIONS } from "@/lib/catalog-filters";
+import { GUIDELINES_OPTIONS } from "@/lib/catalog-filters";
 import { EDITORIAL_PROFILES } from "@/lib/editorial-profiles";
 import styles from "./page.module.css";
 
 type ResourceLink = { label: string; detail: string; href: string; icon: LucideIcon; brandIcon?: string };
 
-const guidanceLabels = new Map<string, string>(GUIDANCE_OPTIONS);
+const guidanceLabels = new Map<string, string>(GUIDELINES_OPTIONS);
+const BEST_FOR_OPTIONS = [
+  ["enterprise", "Enterprise products"], ["commerce", "Commerce"],
+  ["public-services", "Public services"], ["consumer-products", "Consumer products"],
+  ["content-heavy-products", "Content-heavy products"],
+  ["developer-tools", "Developer tools"], ["data-heavy-products", "Data-heavy products"],
+  ["multi-brand-products", "Multi-brand products"],
+] as const;
 const productFitLabels = new Map<string, string>(BEST_FOR_OPTIONS);
 
 function readableList(values: string[], labels?: Map<string, string>) {

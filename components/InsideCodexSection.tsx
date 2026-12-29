@@ -20,7 +20,7 @@ type StatFilter = {
 
 export function InsideCodexSection({ systems }: InsideCodexSectionProps) {
   const reactCount = systems.filter((system) => system.frameworks?.includes("React")).length;
-  const figmaCount = systems.filter((system) => systemValues(system, "resources").includes("design-kit")).length;
+  const figmaCount = systems.filter((system) => systemValues(system, "includes").includes("design-kit")).length;
   const tokenCount = systems.filter((system) => system.tokens_url || system.token_format).length;
   const githubCount = systems.filter((system) => system.github_repo).length;
   const statFilters: StatFilter[] = [
