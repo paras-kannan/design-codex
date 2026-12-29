@@ -1250,292 +1250,300 @@
     "image": "/component-covers/aws-cloudscape-design-system/action-card.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/action-card/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Alert": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/alert.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/alert/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Avatar": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/avatar.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/avatar/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Badge": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/badge.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/badge/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Button": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/button.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Calendar": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/calendar.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/calendar/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Checkbox": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/checkbox.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/checkbox/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Date input": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/date-input.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/date-input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Date picker": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/date-picker.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/date-picker/",
-    "date": "2026-12-25"
-  },
-  "aws-cloudscape-design-system::Design tokens": {
-    "status": "no-demo",
-    "url": "https://cloudscape.design/foundation/visual-foundation/design-tokens/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Details page": {
     "status": "no-demo",
     "url": "https://cloudscape.design/patterns/resource-management/details/details-page/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Details page with tabs": {
     "status": "no-demo",
     "url": "https://cloudscape.design/patterns/resource-management/details/details-page-with-tabs/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
+  },
+  "aws-cloudscape-design-system::Dialog": {
+    "status": "ok",
+    "image": "/component-covers/aws-cloudscape-design-system/dialog.webp",
+    "background": "#ffffff",
+    "url": "https://cloudscape.design/components/dialog/",
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Divider": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/divider.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/divider/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Drawer": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/drawer.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/drawer/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Dropdown": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/dropdown.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/dropdown/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::File input": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/file-input.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/file-input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::File upload": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/file-upload.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/file-upload/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Form": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/form.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/form/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Grid": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/grid.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/grid/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Help panel": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/help-panel.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/help-panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Icon": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/icon.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/icon/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::In flow user input": {
-    "status": "dead",
-    "reason": "http 404",
-    "url": "https://cloudscape.design/gen-ai/patterns/in-flow-user-input/",
-    "date": "2026-12-25"
+    "status": "no-demo",
+    "url": "https://cloudscape.design/ai/intervening/in-flow-user-input/",
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Inline edit": {
     "status": "no-demo",
     "url": "https://cloudscape.design/patterns/resource-management/edit/inline-edit/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Input": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/input.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Item card": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/item-card.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/item-card/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Link": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/link.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::List": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/list.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/list/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Modal": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/modal.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
+  },
+  "aws-cloudscape-design-system::Option list": {
+    "status": "ok",
+    "image": "/component-covers/aws-cloudscape-design-system/option-list.webp",
+    "background": "#ffffff",
+    "url": "https://cloudscape.design/components/option-list/",
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Pagination": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/pagination.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/pagination/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Progress bar": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/progress-bar.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/progress-bar/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Prompt input": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/prompt-input.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/prompt-input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Select": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/select.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/select/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Skeleton": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/skeleton.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/skeleton/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Slider": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/slider.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/slider/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Spinner": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/spinner.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/spinner/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Split panel": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/split-panel.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/split-panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Table": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/table.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/table/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Tabs": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/tabs.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/tabs/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Time input": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/time-input.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/time-input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Toggle": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/toggle.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/toggle/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Toggle button": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/toggle-button.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/toggle-button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Tooltip": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/tooltip.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "aws-cloudscape-design-system::Tutorial panel": {
     "status": "ok",
     "image": "/component-covers/aws-cloudscape-design-system/tutorial-panel.webp",
     "background": "#ffffff",
     "url": "https://cloudscape.design/components/tutorial-panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "backstage-ui::Accordion": {
     "status": "ok",
@@ -3362,389 +3370,383 @@
     "image": "/component-covers/duet/action-button.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/action-button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Alert": {
     "status": "ok",
     "image": "/component-covers/duet/alert.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/alert/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Badge": {
     "status": "ok",
     "image": "/component-covers/duet/badge.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/badge/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Banner": {
     "status": "ok",
     "image": "/component-covers/duet/banner.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/banner/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Breadcrumbs": {
     "status": "ok",
     "image": "/component-covers/duet/breadcrumbs.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/breadcrumbs/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Button": {
     "status": "ok",
     "image": "/component-covers/duet/button.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Card": {
     "status": "ok",
     "image": "/component-covers/duet/card.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/card/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Checkbox": {
     "status": "ok",
     "image": "/component-covers/duet/checkbox.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/checkbox/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Collapsible": {
     "status": "ok",
     "image": "/component-covers/duet/collapsible.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/collapsible/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Combobox": {
     "status": "ok",
     "image": "/component-covers/duet/combobox.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/combobox/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Contact card": {
     "status": "ok",
     "image": "/component-covers/duet/contact-card.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/contact-card/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Date picker": {
     "status": "ok",
     "image": "/component-covers/duet/date-picker.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/date-picker/",
-    "date": "2026-12-25"
-  },
-  "duet::Design tokens": {
-    "status": "no-demo",
-    "url": "https://www.duetds.com/pages/changelog/_design-tokens/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Divider": {
     "status": "ok",
     "image": "/component-covers/duet/divider.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/divider/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Editable table": {
     "status": "ok",
     "image": "/component-covers/duet/editable-table.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/editable-table/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Empty state": {
     "status": "ok",
     "image": "/component-covers/duet/empty-state.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/empty-state/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Grid": {
     "status": "ok",
     "image": "/component-covers/duet/grid.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/grid/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Heading": {
     "status": "ok",
     "image": "/component-covers/duet/heading.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/heading/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Hero area image": {
     "status": "ok",
     "image": "/component-covers/duet/hero-area-image.webp",
     "background": "#ffffff",
     "url": "https://www.duetds.com/templates/hero-area-image/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Icon": {
     "status": "ok",
     "image": "/component-covers/duet/icon.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/icon/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Input": {
     "status": "ok",
     "image": "/component-covers/duet/input.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Landing page": {
     "status": "ok",
     "image": "/component-covers/duet/landing-page.webp",
     "background": "#ffffff",
     "url": "https://www.duetds.com/templates/landing-page/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Link": {
     "status": "ok",
     "image": "/component-covers/duet/link.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::List": {
     "status": "ok",
     "image": "/component-covers/duet/list.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/list/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Logo": {
     "status": "ok",
     "image": "/component-covers/duet/logo.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/logo/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Modal": {
     "status": "ok",
     "image": "/component-covers/duet/modal.webp",
     "background": "#b3bec8",
     "url": "https://www.duetds.com/components/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Notification drawer": {
     "status": "ok",
     "image": "/component-covers/duet/notification-drawer.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/notification-drawer/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Number input": {
     "status": "ok",
     "image": "/component-covers/duet/number-input.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/number-input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Pagination": {
     "status": "ok",
     "image": "/component-covers/duet/pagination.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/pagination/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Panel": {
     "status": "ok",
     "image": "/component-covers/duet/panel.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Phone input": {
     "status": "ok",
     "image": "/component-covers/duet/phone-input.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/phone-input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Popup menu": {
     "status": "ok",
     "image": "/component-covers/duet/popup-menu.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/popup-menu/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Progress": {
     "status": "ok",
     "image": "/component-covers/duet/progress.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/progress/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Promo card": {
     "status": "ok",
     "image": "/component-covers/duet/promo-card.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/promo-card/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Radio": {
     "status": "ok",
     "image": "/component-covers/duet/radio.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/radio/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Range slider": {
     "status": "ok",
     "image": "/component-covers/duet/range-slider.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/range-slider/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Range stepper": {
     "status": "ok",
     "image": "/component-covers/duet/range-stepper.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/range-stepper/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Select": {
     "status": "ok",
     "image": "/component-covers/duet/select.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/select/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Shaped image": {
     "status": "ok",
     "image": "/component-covers/duet/shaped-image.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/shaped-image/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Slideout link": {
     "status": "ok",
     "image": "/component-covers/duet/slideout-link.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/slideout-link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Slideout panel": {
     "status": "ok",
     "image": "/component-covers/duet/slideout-panel.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/slideout-panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Slideout panel dropdown": {
     "status": "ok",
     "image": "/component-covers/duet/slideout-panel-dropdown.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/slideout-panel-dropdown/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Spinner": {
     "status": "ok",
     "image": "/component-covers/duet/spinner.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/spinner/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Status icon": {
     "status": "ok",
     "image": "/component-covers/duet/status-icon.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/status-icon/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Stepper": {
     "status": "ok",
     "image": "/component-covers/duet/stepper.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/stepper/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Sub navigation with tabs": {
     "status": "wrong-page",
     "reason": "https://www.duetds.com/templates/sub-navigation-with-tabs/",
     "url": "https://www.duetds.com/templates/sub-navigation-with-tabs/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Submenu bar dropdown": {
     "status": "ok",
     "image": "/component-covers/duet/submenu-bar-dropdown.webp",
     "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/submenu-bar-dropdown/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Submenu bar dropdown link": {
     "status": "ok",
     "image": "/component-covers/duet/submenu-bar-dropdown-link.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/submenu-bar-dropdown-link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Submenu bar link": {
     "status": "ok",
     "image": "/component-covers/duet/submenu-bar-link.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/submenu-bar-link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Table": {
     "status": "ok",
     "image": "/component-covers/duet/table.webp",
     "background": "#fdfdfd",
     "url": "https://www.duetds.com/components/table/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Toggle": {
     "status": "ok",
     "image": "/component-covers/duet/toggle.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/toggle/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Toolbar dropdown": {
     "status": "ok",
     "image": "/component-covers/duet/toolbar-dropdown.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/toolbar-dropdown/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Toolbar dropdown link": {
     "status": "ok",
     "image": "/component-covers/duet/toolbar-dropdown-link.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/toolbar-dropdown-link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Toolbar link": {
     "status": "ok",
     "image": "/component-covers/duet/toolbar-link.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/toolbar-link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Tooltip": {
     "status": "ok",
     "image": "/component-covers/duet/tooltip.webp",
     "background": "#fefefe",
     "url": "https://www.duetds.com/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "duet::Visually hidden": {
-    "status": "ok",
-    "image": "/component-covers/duet/visually-hidden.webp",
-    "background": "#fefefe",
+    "status": "rejected",
+    "reason": "review",
     "url": "https://www.duetds.com/components/visually-hidden/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "enigma-boundless::Button": {
     "status": "ok",
@@ -4472,225 +4474,218 @@
     "image": "/component-covers/gitlab-design-system-pajamas/accordion.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/accordion",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Alert": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/alert.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/alert",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Attribute list": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/attribute-list.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/attribute-list",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Avatar": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/avatar.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/avatar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Badge": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/badge.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/badge",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Banner": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/banner.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/banner",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Breadcrumb": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/breadcrumb.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/breadcrumb",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Button": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/button.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Card": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/card.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Checkbox": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/checkbox.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/checkbox",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Core logo": {
     "status": "no-demo",
     "url": "https://design.gitlab.com/brand-logo/core-logo",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Dashboard panel": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/dashboard-panel.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/dashboard-panel",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Date picker": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/date-picker.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/date-picker",
-    "date": "2026-12-25"
-  },
-  "gitlab-design-system-pajamas::Design tokens": {
-    "status": "ok",
-    "image": "/component-covers/gitlab-design-system-pajamas/design-tokens.webp",
-    "background": "#ffffff",
-    "url": "https://design.gitlab.com/product-foundations/design-tokens",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Drawer": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/drawer.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/drawer",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Dropdown combobox": {
     "status": "wrong-page",
     "reason": "https://design.gitlab.com/components/dropdown-combobox/",
     "url": "https://design.gitlab.com/components/dropdown-combobox",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Dropdown disclosure": {
     "status": "wrong-page",
     "reason": "https://design.gitlab.com/components/dropdown-disclosure/",
     "url": "https://design.gitlab.com/components/dropdown-disclosure",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Link": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/link.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/link",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Modal": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/modal.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Pagination": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/pagination.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/pagination",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Password input": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/password-input.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/password-input",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Progress bar": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/progress-bar.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/progress-bar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Progressive disclosure": {
     "status": "no-demo",
     "url": "https://design.gitlab.com/patterns/progressive-disclosure",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Safe link": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/safe-link.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/directives/safe-link",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Search": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/search.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/search",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Select": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/select.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Spinner": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/spinner.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/spinner",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Table": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/table.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/table",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Tabs": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/tabs.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/tabs",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Text input": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/text-input.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/text-input",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Toast": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/toast.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/toast",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Toggle": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/toggle.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/toggle",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Tooltip": {
     "status": "ok",
     "image": "/component-covers/gitlab-design-system-pajamas/tooltip.webp",
     "background": "#ffffff",
     "url": "https://design.gitlab.com/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "google-material-design::Android banner": {
     "status": "wrong-page",
@@ -6460,185 +6455,186 @@
     "date": "2026-12-25"
   },
   "kolibri::Accordion": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/kolibri/accordion.webp",
+    "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/accordion",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Alert": {
     "status": "ok",
     "image": "/component-covers/kolibri/alert.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/alert",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Avatar": {
     "status": "ok",
     "image": "/component-covers/kolibri/avatar.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/avatar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Badge": {
     "status": "ok",
     "image": "/component-covers/kolibri/badge.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/badge",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Breadcrumb": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/kolibri/breadcrumb.webp",
+    "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/breadcrumb",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Button": {
     "status": "ok",
     "image": "/component-covers/kolibri/button.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Card": {
     "status": "ok",
     "image": "/component-covers/kolibri/card.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Combobox": {
     "status": "ok",
     "image": "/component-covers/kolibri/combobox.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/combobox",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Dialog": {
     "status": "ok",
     "image": "/component-covers/kolibri/dialog.webp",
-    "background": "#ffffff",
+    "background": "#e5e5e5",
     "url": "https://public-ui.github.io/docs/components/dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Drawer": {
     "status": "ok",
     "image": "/component-covers/kolibri/drawer.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/drawer",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Form": {
     "status": "ok",
     "image": "/component-covers/kolibri/form.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/form",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Heading": {
     "status": "ok",
     "image": "/component-covers/kolibri/heading.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/heading",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Icon": {
     "status": "ok",
     "image": "/component-covers/kolibri/icon.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/icon",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Image": {
     "status": "ok",
     "image": "/component-covers/kolibri/image.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/image",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Input checkbox": {
     "status": "ok",
     "image": "/component-covers/kolibri/input-checkbox.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/input-checkbox",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Input radio": {
     "status": "ok",
     "image": "/component-covers/kolibri/input-radio.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/input-radio",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Input range": {
     "status": "ok",
     "image": "/component-covers/kolibri/input-range.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/input-range",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Link": {
     "status": "ok",
     "image": "/component-covers/kolibri/link.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/link",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Modal": {
     "status": "ok",
     "image": "/component-covers/kolibri/modal.webp",
-    "background": "#ffffff",
+    "background": "#e5e5e5",
     "url": "https://public-ui.github.io/docs/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Pagination": {
     "status": "ok",
     "image": "/component-covers/kolibri/pagination.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/pagination",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Popover button": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/kolibri/popover-button.webp",
+    "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/popover-button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Progress": {
     "status": "ok",
     "image": "/component-covers/kolibri/progress.webp",
     "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/progress",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Select": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/kolibri/select.webp",
+    "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Single select": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/kolibri/single-select.webp",
+    "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/single-select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Split button": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/kolibri/split-button.webp",
+    "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/split-button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kolibri::Tabs": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/kolibri/tabs.webp",
+    "background": "#ffffff",
     "url": "https://public-ui.github.io/docs/components/tabs",
-    "date": "2026-12-25"
-  },
-  "kolibri::Tooltip": {
-    "status": "dead",
-    "reason": "http 404",
-    "url": "https://public-ui.github.io/docs/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kontur::Button": {
     "status": "ok",
@@ -6752,111 +6748,112 @@
     "image": "/component-covers/lemon-squeezy-wedges/alert.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/alert",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Avatar": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/avatar.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/avatar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
+  },
+  "lemon-squeezy-wedges::Avatar group": {
+    "status": "ok",
+    "image": "/component-covers/lemon-squeezy-wedges/avatar-group.webp",
+    "background": "#ffffff",
+    "url": "https://www.lemonsqueezy.com/wedges/docs/components/avatar-group",
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Badge": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/badge.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/badge",
-    "date": "2026-12-25"
-  },
-  "lemon-squeezy-wedges::Build email list": {
-    "status": "wrong-page",
-    "reason": "https://www.lemonsqueezy.com/",
-    "url": "https://www.lemonsqueezy.com/blog/build-email-list",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Button": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/button.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Checkbox": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/checkbox.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/checkbox",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Dropdown menu": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/dropdown-menu.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/dropdown-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Input": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/input.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/input",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Progress bar": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/progress-bar.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/progress-bar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Select": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/select.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Slider": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/slider.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/slider",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Switch": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/switch.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/switch",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Tabs": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/tabs.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/tabs",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Tag": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/tag.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/tag",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Toggle": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/toggle.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/toggle",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Tooltip": {
     "status": "ok",
     "image": "/component-covers/lemon-squeezy-wedges/tooltip.webp",
     "background": "#ffffff",
     "url": "https://www.lemonsqueezy.com/wedges/docs/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Accordion": {
     "status": "ok",
@@ -7441,383 +7438,383 @@
     "image": "/component-covers/mesh-design-system/accordion.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/accordion/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Alert": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/alert.webp",
     "background": "#f7e1a8",
     "url": "https://www.meshdesignsystem.com/components/alert/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Banner": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/banner.webp",
     "background": "#f7e1a8",
     "url": "https://www.meshdesignsystem.com/components/banner/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Button": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/button.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Card": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/card.webp",
     "background": "#f1f1f1",
     "url": "https://www.meshdesignsystem.com/components/card/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Checkbox": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/checkbox.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/checkbox/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Date picker": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/date-picker.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/date-picker/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Divider": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/divider.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/divider/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Drawer": {
     "status": "no-demo",
     "url": "https://www.meshdesignsystem.com/components/nav-layout/drawer/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Feature panel": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/feature-panel.webp",
     "background": "#f5f0d6",
     "url": "https://www.meshdesignsystem.com/components/feature-panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Form": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/form.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/form/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Heading": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/heading.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/heading/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Hero panel": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/hero-panel.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/hero-panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Link": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/link.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Logo": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/logo.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/logo/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Modal": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/modal.webp",
-    "background": "#ffffff",
+    "background": "#282828",
     "url": "https://www.meshdesignsystem.com/components/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Otp input": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/otp-input.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/otp-input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Product card": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/product-card.webp",
     "background": "#f1f1f1",
     "url": "https://www.meshdesignsystem.com/components/product-card/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Progress stepper": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/progress-stepper.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/progress-stepper/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Radio": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/radio.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/radio/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Select": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/select.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/select/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Simple table": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/simple-table.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/simple-table/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Skip link": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/skip-link.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/skip-link/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Switch toggle": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/switch-toggle.webp",
     "background": "#f1f1f1",
     "url": "https://www.meshdesignsystem.com/components/switch-toggle/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Table": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/table.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/table/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Tabs": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/tabs.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/tabs/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Tag": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/tag.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/tag/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Tooltip": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/tooltip.webp",
-    "background": "#f1f1f1",
+    "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Utility button": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/utility-button.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/utility-button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mesh-design-system::Villain panel": {
     "status": "ok",
     "image": "/component-covers/mesh-design-system/villain-panel.webp",
     "background": "#ffffff",
     "url": "https://www.meshdesignsystem.com/components/villain-panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Accordion": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/accordion.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/accordion",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Alert": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/alert.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/alert",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Breadcrumb": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/breadcrumb.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/breadcrumb",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Burger menu": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/burger-menu.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/burger-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Button": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/button.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Card": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/card.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Checkbox": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/checkbox.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/checkbox",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Content table": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/content-table.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/content-table",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Date picker": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/date-picker.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/date-picker",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Dropdown": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/dropdown.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Empty state": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/empty-state.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/empty-state",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Icon": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/icon.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/icon",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Link": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/link.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/link",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Logo": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/logo.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/logo",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Modal": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/modal.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Pagination": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/pagination.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/pagination",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Progress bar": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/progress-bar.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/progress-bar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Spinner": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/spinner.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/spinner",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Stepper": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/stepper.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/stepper",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Switch": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/switch.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/switch",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Table": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/table.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/table",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Tag": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/tag.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/tag",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Text field": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/text-field.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/text-field",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Time picker": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/time-picker.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/time-picker",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "michelin-motion::Tooltip": {
     "status": "ok",
     "image": "/component-covers/michelin-motion/tooltip.webp",
     "background": "#d4e7fa",
     "url": "https://designsystem.michelin.com/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "morningstar-design-system::Avatar": {
     "status": "rejected",
@@ -11448,201 +11445,196 @@
     "image": "/component-covers/shoelace/alert.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/alert",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Animated image": {
     "status": "ok",
     "image": "/component-covers/shoelace/animated-image.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/animated-image",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Avatar": {
     "status": "ok",
     "image": "/component-covers/shoelace/avatar.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/avatar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Badge": {
     "status": "ok",
     "image": "/component-covers/shoelace/badge.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/badge",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Breadcrumb": {
     "status": "ok",
     "image": "/component-covers/shoelace/breadcrumb.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/breadcrumb",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Button": {
     "status": "ok",
     "image": "/component-covers/shoelace/button.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Card": {
     "status": "ok",
     "image": "/component-covers/shoelace/card.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Checkbox": {
     "status": "ok",
     "image": "/component-covers/shoelace/checkbox.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/checkbox",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Copy button": {
     "status": "ok",
     "image": "/component-covers/shoelace/copy-button.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/copy-button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Dialog": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/shoelace/dialog.webp",
+    "background": "#ffffff",
     "url": "https://shoelace.style/components/dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Divider": {
     "status": "ok",
     "image": "/component-covers/shoelace/divider.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/divider",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Drawer": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/shoelace/drawer.webp",
+    "background": "#ffffff",
     "url": "https://shoelace.style/components/drawer",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Dropdown": {
     "status": "ok",
     "image": "/component-covers/shoelace/dropdown.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Icon": {
     "status": "ok",
     "image": "/component-covers/shoelace/icon.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/icon",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Input": {
     "status": "ok",
     "image": "/component-covers/shoelace/input.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/input",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Menu": {
     "status": "ok",
     "image": "/component-covers/shoelace/menu.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Progress bar": {
     "status": "ok",
     "image": "/component-covers/shoelace/progress-bar.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/progress-bar",
-    "date": "2026-12-25"
-  },
-  "shoelace::Qr code": {
-    "status": "ok",
-    "image": "/component-covers/shoelace/qr-code.webp",
-    "background": "#ffffff",
-    "url": "https://shoelace.style/components/qr-code",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Radio": {
     "status": "ok",
     "image": "/component-covers/shoelace/radio.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/radio",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Range": {
     "status": "ok",
     "image": "/component-covers/shoelace/range.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/range",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Select": {
     "status": "ok",
     "image": "/component-covers/shoelace/select.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Skeleton": {
     "status": "ok",
     "image": "/component-covers/shoelace/skeleton.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/skeleton",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Spinner": {
     "status": "ok",
     "image": "/component-covers/shoelace/spinner.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/spinner",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Split panel": {
     "status": "ok",
     "image": "/component-covers/shoelace/split-panel.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/split-panel",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Switch": {
     "status": "ok",
     "image": "/component-covers/shoelace/switch.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/switch",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Tab panel": {
     "status": "ok",
     "image": "/component-covers/shoelace/tab-panel.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/tab-panel",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Tag": {
     "status": "ok",
     "image": "/component-covers/shoelace/tag.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/tag",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Tooltip": {
     "status": "ok",
     "image": "/component-covers/shoelace/tooltip.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Visually hidden": {
     "status": "ok",
     "image": "/component-covers/shoelace/visually-hidden.webp",
     "background": "#ffffff",
     "url": "https://shoelace.style/components/visually-hidden",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shopify-polaris::Avatar": {
     "status": "ok",
@@ -11862,550 +11854,551 @@
   "siemens-ix::Application menu": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/application-menu.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/application-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Avatar": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/avatar.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/avatar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Badge": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/badge.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/badge",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Breadcrumb": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/breadcrumb.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/breadcrumb",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Button": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/button.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Card": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/card.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Chat input": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/chat-input.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/chat-input",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Checkbox": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/checkbox.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/checkbox",
-    "date": "2026-12-25"
-  },
-  "siemens-ix::Code": {
-    "status": "no-demo",
-    "url": "https://ix.siemens.io/docs/components/about-and-legal/code",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Date dropdown": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/date-dropdown.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/date-dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Date picker": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/date-picker.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/date-picker",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Date time picker": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/date-time-picker.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/date-time-picker",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Dropdown": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/dropdown.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Dropdown button": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/dropdown-button.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/dropdown-button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Empty state": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/empty-state.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/empty-state",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Event list": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/event-list.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/event-list",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Expanding search": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/expanding-search.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/expanding-search",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Funneling input": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/funneling-input.webp",
     "background": "#000028",
     "url": "https://ix.siemens.io/docs/guidelines/conversational-design/designing-conversations/funneling-input",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Grid": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/grid.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/grid",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Html grid": {
-    "status": "wrong-page",
-    "reason": "https://ix.siemens.io/docs/components/html-grid/guide",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/html-grid.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/html-grid",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Input": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/input.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/input",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Key value list": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/key-value-list.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/key-value-list",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Layout grid": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/layout-grid.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/layout-grid",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Loading modal": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/loading-modal.webp",
-    "background": "#000028",
+    "background": "#ababab",
     "url": "https://ix.siemens.io/docs/components/loading-modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Markdown page": {
     "status": "no-demo",
     "url": "https://ix.siemens.io/markdown-page",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Message modal": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/message-modal.webp",
-    "background": "#000028",
+    "background": "#ababab",
     "url": "https://ix.siemens.io/docs/components/message-modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Modal": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/modal.webp",
-    "background": "#000028",
+    "background": "#ababab",
     "url": "https://ix.siemens.io/docs/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Pagination": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/pagination.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/pagination",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Progress indicator": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/progress-indicator.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/progress-indicator",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Radio": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/radio.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/radio",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Select": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/select.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Slider": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/slider.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/slider",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Spinner": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/spinner.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/spinner",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Split button": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/split-button.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/split-button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Tabs": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/tabs.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/tabs",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Tile": {
-    "status": "no-demo",
+    "status": "ok",
+    "image": "/component-covers/siemens-ix/tile.webp",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/tile",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Time picker": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/time-picker.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/time-picker",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Toast": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/toast.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/toast",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Toggle": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/toggle.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/toggle",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Toggle button": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/toggle-button.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/toggle-button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "siemens-ix::Tooltip": {
     "status": "ok",
     "image": "/component-covers/siemens-ix/tooltip.webp",
-    "background": "#000028",
+    "background": "#f5f5f5",
     "url": "https://ix.siemens.io/docs/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Accordion": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/accordion.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/accordion",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Alert": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/alert.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/alert",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Badge": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/badge.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/badge",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Breadcrumb": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/breadcrumb.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/breadcrumb",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Button": {
     "status": "no-demo",
     "url": "https://www.designsystem.tech.gov.sg/components/action/button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Card": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/card.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Checkbox": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/checkbox.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/checkbox",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Close button": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/close-button.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/close-button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Combo box": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/combo-box.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/combo-box",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Description list": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/description-list.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/description-list",
-    "date": "2026-12-25"
-  },
-  "singapore-government-design-system::Design tokens": {
-    "status": "no-demo",
-    "url": "https://www.designsystem.tech.gov.sg/foundations/design-tokens",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Divider": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/divider.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/divider",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Drawer": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/drawer.webp",
-    "background": "#f7f7f7",
+    "background": "#ffffff",
     "url": "https://www.designsystem.tech.gov.sg/components/drawer",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Dropdown": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/dropdown.webp",
-    "background": "#f7f7f7",
+    "background": "#ffffff",
     "url": "https://www.designsystem.tech.gov.sg/components/dropdown",
-    "date": "2026-12-25"
-  },
-  "singapore-government-design-system::Figma to code": {
-    "status": "no-demo",
-    "url": "https://www.designsystem.tech.gov.sg/ai/figma-to-code",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::File upload": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/file-upload.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/file-upload",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Form": {
-    "status": "ok",
-    "image": "/component-covers/singapore-government-design-system/form.webp",
-    "background": "#f7f7f7",
+    "status": "rejected",
+    "reason": "review",
     "url": "https://www.designsystem.tech.gov.sg/templates/block-templates/form",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Header page header": {
-    "status": "wrong-page",
-    "reason": "https://www.designsystem.tech.gov.sg/blocks/preview/header-page-header",
+    "status": "no-demo",
     "url": "https://www.designsystem.tech.gov.sg/blocks/preview/header-page-header",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Heading": {
     "status": "no-demo",
     "url": "https://www.designsystem.tech.gov.sg/foundations/typography/heading",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Hero background image": {
     "status": "no-demo",
     "url": "https://www.designsystem.tech.gov.sg/blocks/preview/hero-background-image",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Hero image": {
     "status": "no-demo",
     "url": "https://www.designsystem.tech.gov.sg/blocks/preview/hero-image",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Icon": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/icon.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/icon",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Input": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/input.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/input",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Link": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/link.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/link",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::List": {
     "status": "no-demo",
     "url": "https://www.designsystem.tech.gov.sg/foundations/typography/list",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Modal": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/modal.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Multi step form": {
-    "status": "ok",
-    "image": "/component-covers/singapore-government-design-system/multi-step-form.webp",
-    "background": "#f7f7f7",
+    "status": "rejected",
+    "reason": "review",
     "url": "https://www.designsystem.tech.gov.sg/templates/page-templates/multi-step-form",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Overflow menu": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/overflow-menu.webp",
-    "background": "#f7f7f7",
+    "background": "#ffffff",
     "url": "https://www.designsystem.tech.gov.sg/components/overflow-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Pagination": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/pagination.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/pagination",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Progress bar": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/progress-bar.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/progress-bar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Quantity toggle": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/quantity-toggle.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/quantity-toggle",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Radio": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/radio.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/radio",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Responsive grid": {
     "status": "no-demo",
     "url": "https://www.designsystem.tech.gov.sg/foundations/layout/responsive-grid",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Select": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/select.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Skeleton": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/skeleton.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/skeleton",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Spinner": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/spinner.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/spinner",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Stepper": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/stepper.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/stepper",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Switch": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/switch.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/switch",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::System banner": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/system-banner.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/system-banner",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Table": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/table.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/table",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Thumbnail card": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/thumbnail-card.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/thumbnail-card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Toast": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/toast.webp",
     "background": "#f7f7f7",
     "url": "https://www.designsystem.tech.gov.sg/components/toast",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "singapore-government-design-system::Tooltip": {
     "status": "ok",
     "image": "/component-covers/singapore-government-design-system/tooltip.webp",
-    "background": "#f7f7f7",
+    "background": "#ffffff",
     "url": "https://www.designsystem.tech.gov.sg/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "talend-coral::Accordion": {
     "status": "ok",
@@ -14894,216 +14887,216 @@
     "image": "/component-covers/zendesk-garden/accordion.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/accordion/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Anchor": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/anchor.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/anchor/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Avatar": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/avatar.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/avatar/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Breadcrumbs": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/breadcrumbs.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/breadcrumbs/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Button": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/button.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Checkbox": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/checkbox.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/checkbox/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Code": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/code.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/code/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Combobox": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/combobox.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/combobox/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Date picker": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/date-picker.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/date-picker/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Drawer": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/drawer.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/drawer/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::File upload": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/file-upload.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/file-upload/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Global alert": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/global-alert.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/global-alert/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Grid": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/grid.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/grid/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Input": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/input.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/input/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Menu": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/menu.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/menu/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Modal": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/modal.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Pagination": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/pagination.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/pagination/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Progress": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/progress.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/progress/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Radio": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/radio.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/radio/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Range": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/range.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/range/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Select": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/select.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/select/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Skeleton": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/skeleton.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/skeleton/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Spinner": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/spinner.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/spinner/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Split button": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/split-button.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/split-button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Stepper": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/stepper.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/stepper/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Table": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/table.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/table/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Tabs": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/tabs.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/tabs/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Toggle": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/toggle.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/toggle/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Toggle button": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/toggle-button.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/toggle-button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Toggle icon button": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/toggle-icon-button.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/toggle-icon-button/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "zendesk-garden::Tooltip": {
     "status": "ok",
     "image": "/component-covers/zendesk-garden/tooltip.webp",
     "background": "#ffffff",
     "url": "https://garden.zendesk.com/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   }
 }

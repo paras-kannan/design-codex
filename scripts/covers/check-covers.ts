@@ -35,6 +35,13 @@ async function main() {
   const { info } = await sharp(cover!.webp).trim({ threshold: 40 }).toBuffer({ resolveWithObject: true });
   assert.ok(Math.abs(info.width - 80) <= 2 && Math.abs(info.height - 32) <= 2, `shape was cut: ${info.width}x${info.height}`);
 
+  // The quality check that runs on every new cover.
+  const problemsAt = async (left: number, width = 80) =>
+    (await normalizeCover(await canvas(400, 200).composite([{ input: await sharp(shape).resize(width, 32, { fit: "fill" }).toBuffer(), left, top: 84 }]).png().toBuffer()))!.problems;
+  assert.deepEqual(await problemsAt(160), []);
+  assert.deepEqual(await problemsAt(320), ["may be cut off (right)"]);
+  assert.deepEqual(await problemsAt(160, 32), ["very small"]);
+
   const robots = "User-agent: BadBot\nDisallow: /\n\nUser-agent: *\nDisallow: /private\nAllow: /private/docs";
   assert.equal(robotsAllows(robots, "https://x.dev/components/button"), true);
   assert.equal(robotsAllows(robots, "https://x.dev/private/a"), false);

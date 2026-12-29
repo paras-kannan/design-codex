@@ -5,7 +5,7 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { parseArgs } from "node:util";
-import { chromium, type Browser, type BrowserContext, type ElementHandle, type Frame, type Page } from "playwright";
+import { chromium, type Browser, type BrowserContext, type ElementHandle, type Frame, type Locator, type Page } from "playwright";
 import sharp, { type OverlayOptions } from "sharp";
 import validationJson from "../output/component-url-validation.json";
 import { isRightPage, robotsAllows } from "./checks";
@@ -15,6 +15,8 @@ import { SITES, type SiteRule } from "./sites";
 type Link = { systemId: string; canonicalComponentId: string; matchedComponentName: string; componentUrl: string };
 type Status = "ok" | "wrong-page" | "dead" | "blocked" | "no-demo" | "rejected";
 type Outcome = { status: Status; reason?: string; image?: string; background?: string };
+// Things a person should look at, printed after the run.
+const doubts: string[] = [];
 type CoverRecord = Outcome & { url: string; date: string };
 
 const ROOT = process.cwd();
@@ -62,7 +64,18 @@ async function visit(page: Page, url: string) {
 // Anything inside a demo box is left alone.
 async function hideOverlays(target: Page | Frame, demo: string, css?: string) {
   const frames = "frames" in target ? target.frames() : [target, ...target.childFrames()];
-  if (css) await Promise.all(frames.map((frame) => frame.addStyleTag({ content: css }).catch(() => undefined)));
+  if (css) {
+    await Promise.all(frames.map((frame) => frame.evaluate((css) => {
+      // Web components keep page styles out, so each one gets its own copy.
+      const add = (root: Document | ShadowRoot) => {
+        const style = document.createElement("style");
+        style.textContent = css;
+        (root instanceof Document ? root.head : root).append(style);
+        for (const element of root.querySelectorAll("*")) if (element.shadowRoot) add(element.shadowRoot);
+      };
+      add(document);
+    }, css).catch(() => undefined)));
+  }
   await target.evaluate((demo) => {
     for (const element of document.querySelectorAll<HTMLElement>("body *")) {
       if (!["fixed", "sticky"].includes(getComputedStyle(element).position)) continue;
@@ -72,7 +85,52 @@ async function hideOverlays(target: Page | Frame, demo: string, css?: string) {
   }, demo);
 }
 
-function store(link: Link, cover: Cover): Outcome {
+// The last match on screen, so a backdrop can be listed before the element that
+// sits on it. Closed popups of later examples are often there but see-through.
+async function openPopup(popups: Locator, page: Page) {
+  const { width, height } = page.viewportSize()!;
+  for (let i = (await popups.count()) - 1; i >= 0; i--) {
+    const popup = popups.nth(i);
+    if (!(await popup.evaluate((element) => element.checkVisibility({ opacityProperty: true, visibilityProperty: true })))) continue;
+    const box = await popup.boundingBox();
+    if (box && box.width > 0 && box.height > 0 && box.x < width && box.y < height && box.x + box.width > 0 && box.y + box.height > 0) return box;
+  }
+  return null;
+}
+
+// Leaves only the popup on the page. Works on elements instead of a stylesheet,
+// because a popup inside a web component can hold content from outside of it.
+async function isolate(popups: Locator, hide: boolean) {
+  await popups.evaluateAll((all, hide) => {
+    const shots = new Set<Element>(all);
+    const up = (element: Element): Element | null => element.assignedSlot ?? element.parentElement ?? (element.getRootNode() as ShadowRoot).host ?? null;
+    const around = new Set<Element>();
+    for (const shot of shots) for (let node = up(shot); node; node = up(node)) around.add(node);
+    const inside = (element: Element) => {
+      for (let node: Element | null = element; node; node = up(node)) if (shots.has(node)) return true;
+      return false;
+    };
+    const visit = (elements: Iterable<Element>) => {
+      for (const element of elements) {
+        const { style } = element as HTMLElement;
+        const set = (name: string, value: string) => style?.setProperty(name, value, "important");
+        if (inside(element)) { if (hide || style?.visibility === "hidden") set("visibility", "visible"); }
+        else if (hide) set("visibility", "hidden");
+        else if (around.has(element)) { set("border-color", "transparent"); set("background", "none"); }
+        // Some menus close when their trigger is hidden, so only fade it.
+        else set("opacity", "0");
+        if (element.shadowRoot) visit(element.shadowRoot.querySelectorAll("*"));
+      }
+    };
+    visit(document.querySelectorAll("body *"));
+  }, hide);
+}
+
+const POPUP = /\b(dialog|modal|drawer|tooltip|popover|dropdown|menu)\b/i;
+
+function store(link: Link, cover: Cover, opened: boolean): Outcome {
+  const problems = [...cover.problems, ...(!opened && POPUP.test(link.matchedComponentName) ? ["popup may be closed"] : [])];
+  if (problems.length > 0) doubts.push(`${keyOf(link)}: ${problems.join(", ")}`);
   const image = imagePath(link);
   const file = path.join(ROOT, "public", image);
   mkdirSync(path.dirname(file), { recursive: true });
@@ -164,33 +222,29 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
       }
       let png: Buffer;
       if (shot) {
-        // The last match, so a backdrop can be listed before the element that sits on it.
-        const bounds = (await target.locator(shot).filter({ visible: true }).last().boundingBox({ timeout: 5000 }))!;
+        const bounds = await openPopup(target.locator(shot), page);
+        if (!bounds) return { status: "no-demo", reason: "popup did not open" };
         const { width, height } = page.viewportSize()!;
-        // Marked by hand, because :has() misses a popup named together with its own parent.
-        await target.locator(shot).evaluateAll((all) => all.forEach((element) => element.setAttribute("data-cover-shot", "")));
-        const popup = "[data-cover-shot]";
         const wide = bounds.width >= width;
         // Some drawers float with a small gap around them.
         const tall = bounds.height >= height * 0.95;
         if (wide || tall) {
-          await target.addStyleTag({ content: `body * { visibility: hidden !important; } ${popup}, ${popup} * { visibility: visible !important; }` });
+          await isolate(target.locator(shot), true);
           // Some popups fade between the two.
           await page.waitForTimeout(400);
           // An overlay with its dimmed page around it already has the cover's shape.
           const x = wide && tall ? (width - PANEL.width) / 2 : wide ? 0 : Math.max(0, bounds.x + bounds.width - PANEL.width);
           const y = wide && tall ? (height - PANEL.height) / 2 : wide && bounds.y > 0 ? height - PANEL.height : 0;
-          return store(link, await fullCover(await page.screenshot({ clip: { x, y, ...PANEL } })));
+          return store(link, await fullCover(await page.screenshot({ clip: { x, y, ...PANEL } })), true);
         }
-        // Some menus close when their trigger is hidden, so only fade it.
-        const around = `body *:not(${popup}, ${popup} *)`;
-        await target.addStyleTag({ content: `${around} { border-color: transparent !important; background: none !important; } ${around}:not(:has(${popup})) { opacity: 0 !important; }` });
+        await isolate(target.locator(shot), false);
+        await page.waitForTimeout(400);
         png = await page.screenshot({ clip: { x: bounds.x - 32, y: bounds.y - 32, width: bounds.width + 64, height: bounds.height + 64 } });
       } else png = await box.screenshot({ animations: freezeAt === undefined ? "disabled" : "allow", timeout: 10000 });
       const cover = await normalizeCover(png, rule.threshold);
       if (!cover) { reason = "blank"; continue; }
 
-      return store(link, cover);
+      return store(link, cover, Boolean(open));
     }
     return { status: "rejected", reason };
   } catch (error) {
@@ -221,6 +275,8 @@ async function runSystem(browser: Browser, systemId: string, links: Link[]) {
   const robots = await fetch(new URL("/robots.txt", links[0].componentUrl), { headers: { "user-agent": USER_AGENT_ROBOTS }, signal: AbortSignal.timeout(8000) })
     .then((response) => (response.ok ? response.text() : ""), () => "");
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, locale: "en-US", deviceScaleFactor: 3, reducedMotion: "reduce" });
+  // tsx wraps named functions in this helper, which pages do not have.
+  await context.addInitScript("globalThis.__name ??= (value) => value");
   if (rule.visitTwice) {
     const page = await context.newPage();
     await visit(page, links[0].componentUrl).catch(() => undefined);
@@ -278,6 +334,8 @@ async function main() {
   await inBatches([...bySystem], SITES_AT_ONCE, ([id, links]) => runSystem(browser, id, [...links.values()]));
   await browser.close();
 
+  // Runs for every system, new ones included. These still need a person to look.
+  if (doubts.length > 0) console.log(`\nCheck by eye (${doubts.length}):\n${doubts.sort().join("\n")}\n`);
   for (const [id, links] of bySystem) {
     const good = [...links.keys()].filter((key) => records[key]?.status === "ok").length;
     console.log(`${id}: ${good}/${links.size}`);
