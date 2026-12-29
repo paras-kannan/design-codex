@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type SyntheticEvent } from "react";
 import { createPortal } from "react-dom";
 import { CloudOff, GitCommitHorizontal } from "lucide-react";
+import type { RepoHost } from "@/lib/repo";
 import type { CommitWeek } from "@/lib/types";
 import { PanelEmptyState } from "./PanelEmptyState";
 import styles from "./MaintenanceTrend.module.css";
@@ -24,7 +25,7 @@ function levelFor(commits: number, max: number) {
 
 const DAY_LABELS = ["", "Mon", "", "Wed", "", "Fri", ""];
 
-export function MaintenanceTrend({ commits: rawCommits }: { commits: CommitWeek[] | null }) {
+export function MaintenanceTrend({ commits: rawCommits, host }: { commits: CommitWeek[] | null; host: RepoHost }) {
   const scrollerRef = useRef<HTMLDivElement>(null);
   const [tip, setTip] = useState<{ text: string; x: number; y: number } | null>(null);
 
@@ -64,7 +65,7 @@ export function MaintenanceTrend({ commits: rawCommits }: { commits: CommitWeek[
         <p className={styles.caption}>Commit activity, last 12 months</p>
         {commits && commits.length > 0
           ? <PanelEmptyState icon={GitCommitHorizontal} title="No commits in the last 12 months" reason="The main branch hasn't changed in a year. The project may be finished, paused, or moved somewhere else, so check before you adopt it." />
-          : <PanelEmptyState icon={CloudOff} title="Couldn't load commit history" reason="GitHub didn't return commit data for this repository at the last refresh. It may have moved, become private, or still be processing. We check again every day." />}
+          : <PanelEmptyState icon={CloudOff} title="Couldn't load commit history" reason={`${host} didn't return commit data for this repository at the last refresh. It may have moved, become private, or still be processing. We check again every day.`} />}
       </div>
     );
   }

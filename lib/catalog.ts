@@ -3,6 +3,7 @@ import listingsJson from "@/data/awesome-design-systems.json";
 import enrichmentJson from "@/data/catalog-enrichment.json";
 import liveJson from "@/data/live.json";
 import { computeHealthLabel } from "./health";
+import { repoLink } from "./repo";
 import { computeRecommendationScore } from "./recommendation";
 import type { CuratedSystem, DesignSystem, LiveData } from "./types";
 
@@ -138,7 +139,7 @@ export function getCatalog(): DesignSystem[] {
     });
   return systems.map((system) => {
     const live = { ...EMPTY_LIVE, ...liveData[system.id] };
-    const health = computeHealthLabel(live);
+    const health = computeHealthLabel(live, Boolean(repoLink(system) || system.npm_package));
     return {
       ...system,
       live,

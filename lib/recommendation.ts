@@ -13,6 +13,7 @@ const maintenanceScores: Record<HealthLabel, number> = {
   Slowing: 0.6,
   Stale: 0.2,
   Archived: 0.2,
+  NoCode: 0,
   Unknown: 0,
 };
 

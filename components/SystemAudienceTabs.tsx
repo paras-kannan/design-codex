@@ -8,6 +8,7 @@ import type { EditorialProfile } from "@/lib/editorial-profiles";
 import styles from "./CarbonAudienceTabs.module.css";
 
 type Metrics = {
+  starsLabel: string;
   stars: string;
   contributors: string;
   openIssues: string;
@@ -33,7 +34,7 @@ export function SystemAudienceTabs({ systemName, audience, metrics }: {
         <div><h3>{panel.title}</h3><p>{panel.description}</p></div>
         {active === "developer" && (
           <div className={styles.health}>
-            <div><span>GitHub stars</span><strong>{metrics.stars}</strong></div>
+            <div><span>{metrics.starsLabel}</span><strong>{metrics.stars}</strong></div>
             <div><span>Contributors</span><strong>{metrics.contributors}</strong></div>
             <div><span>Open issues</span><strong>{metrics.openIssues}</strong></div>
             <div><span>npm / week</span><strong>{metrics.weeklyDownloads}</strong></div>

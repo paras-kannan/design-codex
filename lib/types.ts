@@ -21,7 +21,7 @@ export type ProductFit =
   | "data-heavy-products"
   | "multi-brand-products";
 
-export type HealthLabel = "Active" | "Slowing" | "Stale" | "Archived" | "Unknown";
+export type HealthLabel = "Active" | "Slowing" | "Stale" | "Archived" | "NoCode" | "Unknown";
 
 // Hand-curated once, edited rarely. See docs/data-schema.md.
 export interface CuratedSystem {
@@ -31,6 +31,7 @@ export interface CuratedSystem {
   description: string;
   site_url: string;
   github_repo: string | null; // "owner/repo"
+  repo_url?: string | null; // public repo on GitLab or Bitbucket; leave unset when github_repo is set
   figma_url: string | null;
   sketch_url?: string | null;
   storybook_url: string | null;
@@ -66,8 +67,8 @@ export interface TopIssue {
   labels: string[];
 }
 
-// Fetched on a schedule from GitHub/npm. Null when the source doesn't apply
-// (e.g. no github_repo) or the fetch failed.
+// Fetched on a schedule from GitHub, GitLab, Bitbucket and npm. Null when the source doesn't apply
+// (e.g. no public repo) or the fetch failed.
 export interface LiveData {
   stars: number | null;
   archived: boolean | null; // true = the GitHub repo is read-only
@@ -75,7 +76,7 @@ export interface LiveData {
   issues_enabled: boolean | null; // false = repo has GitHub Issues turned off
   last_commit_at: string | null; // ISO date
   contributors_count: number | null;
-  latest_release_tag: string | null;
+  latest_release_tag: string | null; // from npm when there is no public repo
   latest_release_at: string | null; // ISO date
   npm_weekly_downloads: number | null;
   npm_package_size_kb: number | null;
