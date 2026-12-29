@@ -77,6 +77,8 @@ async function hideOverlays(target: Page | Frame, demo: string, css?: string) {
     }, css).catch(() => undefined)));
   }
   await target.evaluate((demo) => {
+    // An open dialog, such as a cookie notice, blocks every click behind it. Closing it makes no choice.
+    for (const dialog of document.querySelectorAll<HTMLDialogElement>("dialog:modal")) if (!dialog.closest(demo)) dialog.close();
     for (const element of document.querySelectorAll<HTMLElement>("body *")) {
       if (!["fixed", "sticky"].includes(getComputedStyle(element).position)) continue;
       if (element.closest(demo) || element.querySelector(demo)) continue;
@@ -116,7 +118,7 @@ async function isolate(popups: Locator, hide: boolean) {
         const set = (name: string, value: string) => style?.setProperty(name, value, "important");
         if (inside(element)) { if (hide || style?.visibility === "hidden") set("visibility", "visible"); }
         else if (hide) set("visibility", "hidden");
-        else if (around.has(element)) { set("border-color", "transparent"); set("background", "none"); }
+        else if (around.has(element)) { set("border-color", "transparent"); set("background", "none"); set("box-shadow", "none"); }
         // Some menus close when their trigger is hidden, so only fade it.
         else set("opacity", "0");
         if (element.shadowRoot) visit(element.shadowRoot.querySelectorAll("*"));
@@ -203,12 +205,14 @@ async function capture(context: BrowserContext, link: Link, rule: SiteRule): Pro
         // Menus close when the page scrolls, so let it settle before opening one.
         await page.waitForTimeout(400);
       }
+      // Some demo boxes are a frame, and the button is in there.
+      const inside = (await (await box.elementHandle())?.contentFrame())?.locator("body") ?? box;
       if (open === "rightclick") await box.click({ button: "right" });
-      else if (open === "focus") await box.locator("a, button, input").first().focus();
+      else if (open === "focus") await inside.locator(trigger ?? "a, button, input").first().focus();
       else if (open) {
         // Some tooltips ignore the first pointer event, because it only tells them a mouse is in use.
         await page.mouse.move(5, 5);
-        await box.locator(trigger ?? "button, [role=button]").filter({ visible: true }).first()[open]();
+        await inside.locator(trigger ?? "button, [role=button]").filter({ visible: true }).first()[open]();
       }
       if (open) await page.waitForTimeout(800 + (rule.wait ?? 0));
       // A closed popup already on the page was hidden with the other overlays above.
