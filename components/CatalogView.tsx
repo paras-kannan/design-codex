@@ -14,10 +14,10 @@ import styles from "./CatalogView.module.css";
 
 const EMPTY_FILTERS: Filters = {
   query: "",
-  resources: [],
   technology: [],
-  guidance: [],
-  bestFor: [],
+  includes: [],
+  guidelines: [],
+  status: [],
   sort: "recommended",
 };
 

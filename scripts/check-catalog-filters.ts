@@ -19,11 +19,14 @@ assert.equal(computeHealthLabel({ ...sample, archived: null, last_commit_at: nul
 assert.deepEqual(systems.filter((system) => system.repo_url).map((system) => [system.id, repoLink(system)?.host]).sort(), [["atlassian-design-system", "Bitbucket"], ["gitlab-design-system-pajamas", "GitLab"]]);
 assert.deepEqual(systems.filter((system) => system.repo_url && system.github_repo).map((system) => system.id), []);
 const technologies = new Set(systems.flatMap((system) => system.frameworks));
-const filters: CatalogFilters = { query: "", resources: ["figma"], technology: ["React"], guidance: ["accessibility"], bestFor: ["enterprise"], sort: "recommended" };
+const filters: CatalogFilters = { query: "", technology: ["React", "Flutter"], includes: ["design-kit", "code"], guidelines: ["accessibility", "motion"], status: ["Active", "Stale"], sort: "recommended" };
 
 assert.ok(systems.length > 100);
 assert.ok(systems.filter((system) => system.github_repo).length > 100);
 assert.equal(matchesFilters(systems.find((system) => system.id === "carbon")!, filters), true);
+const carbon = systems.find((system) => system.id === "carbon")!;
+assert.equal(matchesFilters({ ...carbon, npm_package: null }, { ...filters, includes: ["design-kit", "package"] }), false);
+assert.equal(matchesFilters({ ...carbon, health: "Archived" }, filters), false);
 assert.deepEqual(systems.filter((system) => system.health === "NoCode" && (repoLink(system) || system.npm_package)).map((system) => system.id), []);
 assert.equal(sortSystems(systems, "name")[0].name, [...systems].sort((a, b) => a.name.localeCompare(b.name))[0].name);
 const recommended = sortSystems(systems, "recommended");

@@ -2,10 +2,11 @@ import { Check, ChevronDown, LayoutGrid, List, Search } from "lucide-react";
 import { useRef, useState } from "react";
 import { useCloseDetailsOnOutsideClick } from "@/lib/use-close-details-outside";
 import { Button } from "@/components/Button";
+import { HEALTH_FLAG } from "@/components/HealthFlag";
 import { MobileFilters, type MobileFilterGroup } from "@/components/MobileFilters";
-import type { DesignSystem } from "@/lib/types";
+import type { DesignSystem, HealthLabel } from "@/lib/types";
 import {
-  BEST_FOR_OPTIONS, GUIDANCE_OPTIONS, RESOURCE_OPTIONS, systemValues,
+  GUIDELINES_OPTIONS, INCLUDES_OPTIONS, TECHNOLOGY_OPTIONS, systemValues,
   type CatalogFilters, type FilterGroup, type SortOption,
 } from "@/lib/catalog-filters";
 import styles from "./FilterBar.module.css";
@@ -16,6 +17,8 @@ const SORT_OPTIONS: [SortOption, string][] = [
   ["recommended", "Recommended"], ["updated", "Recently updated"], ["name", "Name A–Z"],
   ["stars", "Most GitHub stars"], ["downloads", "Most downloaded"],
 ];
+
+const SEARCHABLE_FROM = 12; // shorter lists are quicker to read than to search
 
 function FilterMenu({ label, group, options, systems, filters, onChange }: {
   label: string; group: FilterGroup; options: readonly (readonly [string, string])[];
@@ -32,14 +35,16 @@ function FilterMenu({ label, group, options, systems, filters, onChange }: {
       <summary>{label}{selected.length > 0 && <span className={styles.count}>{selected.length}</span>}<ChevronDown size={15} aria-hidden="true" /></summary>
       <fieldset className={styles.menu}>
         <legend className={styles.srOnly}>{label}</legend>
-        <input
-          className={styles.menuSearch}
-          type="search"
-          aria-label={`Search ${label.toLowerCase()} filters`}
-          placeholder={`Search ${label.toLowerCase()}`}
-          value={query}
-          onChange={(event) => setQuery(event.target.value)}
-        />
+        {options.length >= SEARCHABLE_FROM && (
+          <input
+            className={styles.menuSearch}
+            type="search"
+            aria-label={`Search ${label.toLowerCase()} filters`}
+            placeholder={`Search ${label.toLowerCase()}`}
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+          />
+        )}
         {visibleOptions.length === 0 && (
           <div className={styles.noResults}>
             <Search size={18} aria-hidden="true" />
@@ -75,14 +80,17 @@ export function FilterBar({ systems, filters, onChange, view, onViewChange, resu
   view?: "grid" | "list"; onViewChange?: (view: "grid" | "list") => void;
 }) {
   const toolbarRef = useRef<HTMLDivElement>(null);
-  const technology = Array.from(new Set(systems.flatMap((system) => system.frameworks))).sort().map((value) => [value, value] as const);
-  const activeCount = filters.resources.length + filters.technology.length + filters.guidance.length + filters.bestFor.length;
+  const status = (Object.keys(HEALTH_FLAG) as HealthLabel[])
+    .filter((health) => systems.some((system) => system.health === health))
+    .map((health) => [health, HEALTH_FLAG[health].text] as const);
+  const groups: [string, FilterGroup, readonly (readonly [string, string])[]][] = [
+    ["Technology", "technology", TECHNOLOGY_OPTIONS], ["What's included", "includes", INCLUDES_OPTIONS],
+    ["Guidelines", "guidelines", GUIDELINES_OPTIONS], ["Status", "status", status],
+  ];
+  const activeCount = groups.reduce((total, [, group]) => total + filters[group].length, 0);
   const sortLabel = SORT_OPTIONS.find(([value]) => value === filters.sort)?.[1];
-  const clearFilters = () => onChange({ ...filters, resources: [], technology: [], guidance: [], bestFor: [] });
-  const mobileGroups: MobileFilterGroup[] = ([
-    ["Resources", "resources", RESOURCE_OPTIONS], ["Technology", "technology", technology],
-    ["Guidance", "guidance", GUIDANCE_OPTIONS], ["Best suited for", "bestFor", BEST_FOR_OPTIONS],
-  ] as const).map(([label, group, options]) => ({
+  const clearFilters = () => onChange({ ...filters, technology: [], includes: [], guidelines: [], status: [] });
+  const mobileGroups: MobileFilterGroup[] = groups.map(([label, group, options]) => ({
     label,
     options: options.map(([value, optionLabel]) => ({
       value, label: optionLabel, count: systems.filter((system) => systemValues(system, group).includes(value)).length,
@@ -102,10 +110,9 @@ export function FilterBar({ systems, filters, onChange, view, onViewChange, resu
         sort={{ value: filters.sort, options: SORT_OPTIONS, onChange: (sort) => onChange({ ...filters, sort }) }}
       />
       <div className={styles.filters}>
-        <FilterMenu label="Resources" group="resources" options={RESOURCE_OPTIONS} systems={systems} filters={filters} onChange={onChange} />
-        <FilterMenu label="Technology" group="technology" options={technology} systems={systems} filters={filters} onChange={onChange} />
-        <FilterMenu label="Guidance" group="guidance" options={GUIDANCE_OPTIONS} systems={systems} filters={filters} onChange={onChange} />
-        <FilterMenu label="Best suited for" group="bestFor" options={BEST_FOR_OPTIONS} systems={systems} filters={filters} onChange={onChange} />
+        {groups.map(([label, group, options]) => (
+          <FilterMenu key={group} label={label} group={group} options={options} systems={systems} filters={filters} onChange={onChange} />
+        ))}
         {activeCount > 0 && (
           <Button
             hierarchy="tertiaryGray"
