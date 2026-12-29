@@ -185,7 +185,9 @@ async function verifyUrl(url: string, ignoreStatus?: number): Promise<boolean> {
     clearTimeout(timeout);
     // A dead page that redirects to the site's homepage still answers 200.
     const landedOnHome = res.redirected && new URL(res.url).pathname.replace(/\/$/, "") === "" && new URL(url).pathname.replace(/\/$/, "") !== "";
-    return (res.ok || res.status === ignoreStatus) && !landedOnHome;
+    // Some sites answer 200 on any address and only say "not found" in the page itself.
+    const saysMissing = /<(h1|h2)[^>]*>[^<]*(component|page) not found/i.test(await res.text());
+    return (res.ok || res.status === ignoreStatus) && !landedOnHome && !saysMissing;
   } catch {
     return false;
   }
