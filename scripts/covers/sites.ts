@@ -118,6 +118,7 @@ export const SITES: Record<string, SiteRule> = {
     css: "body:not(:has(uxdot-demo)) { box-sizing: border-box; width: 640px; padding: 24px !important; } rh-tile img { display: none; }",
     wait: 1500,
     components: {
+      "Menu dropdown": { open: "click", shot: "rh-menu-dropdown #menu-list", css: "body:not(:has(uxdot-demo)) { padding: 48px !important; }" },
       "Code block": { demo: "rh-code-block" },
       Dialog: { open: "click", shot: "rh-dialog, rh-dialog dialog" },
       "Skip link": { open: "focus" },
@@ -247,6 +248,7 @@ export const SITES: Record<string, SiteRule> = {
     css: ".seeCode { display: none !important; } .preview { border-color: transparent !important; } .preview:has(fw-tooltip) { padding: 72px 96px 24px !important; } .preview:has(fw-list-options) { min-height: 280px; }",
     wait: 1500,
     components: {
+      "Kebab menu": { open: "click", trigger: "fw-kebab-menu", shot: "fw-kebab-menu fw-popover .popper-content" },
       Modal: { open: "click", shot: "fw-modal, fw-modal .modal" },
       Toast: { open: "click", shot: "fw-toast, fw-toast-message, fw-toast-message .toast" },
       "Country phone": { demo: ".preview fw-country-phone", css: "fw-country-phone { display: block; width: 420px; min-height: 96px; padding: 8px; }" },
@@ -407,6 +409,7 @@ export const SITES: Record<string, SiteRule> = {
     // Wide demos scroll sideways inside their box, which cuts them off.
     css: "#examples .cd-visible-scrollbar, #examples :has(> .cd-visible-scrollbar) { overflow: visible !important; } #examples :has(.cd-visible-scrollbar) { background: #ffffff !important; border-color: transparent !important; box-shadow: none !important; }",
     components: {
+      Dropdown: { open: "click", shot: "#examples [role=menu]", css: "#examples :has([role=menu]) { overflow: visible !important; }" },
       Drawer: { open: "click", shot: ".ux4g-fixed[role=dialog]" },
       "Mega menu": { demo: "#examples .cd-visible-scrollbar > div" },
       Tooltip: { open: "hover" },
@@ -417,11 +420,23 @@ export const SITES: Record<string, SiteRule> = {
     demo: ".playground-preview iframe",
     docsUrl: "https://spectrum.adobe.com/",
     allowPaths: ["/web/rsp/components/"],
+    components: {
+      "Standard dialog": { open: "click" },
+      "Takeover dialog": { open: "click" },
+      Toast: { open: "click" },
+      Tooltip: { open: "focus" },
+    },
   },
   "alibaba-ant-design": {
     demo: ".code-box-demo",
     css: ".code-box-meta { visibility: hidden !important; }",
     allowPaths: ["/components/"],
+    components: {
+      Drawer: { open: "click", shot: ".ant-drawer-section" },
+      Dropdown: { open: "hover", trigger: "a", shot: ".ant-dropdown-menu" },
+      Modal: { open: "click", shot: ".ant-modal-container" },
+      Tooltip: { open: "hover", trigger: "span", shot: ".ant-tooltip" },
+    },
   },
   "braid-design-system": {
     docsUrl: "https://seek-oss.github.io/braid-design-system/components/",
@@ -434,6 +449,12 @@ export const SITES: Record<string, SiteRule> = {
   "github-primer": {
     demo: "[class*='ComponentExample__preview']",
     allowPaths: ["/product/components/"],
+    components: {
+      "Action menu": { open: "click", shot: "[class*='prc-Overlay-Overlay']" },
+      "Confirmation dialog": { open: "click", shot: "[class*='prc-Dialog-Dialog-']" },
+      Dialog: { open: "click", shot: "[class*='prc-Dialog-Dialog-']" },
+      Tooltip: { open: "hover", shot: "[role=tooltip]" },
+    },
   },
   "gov-uk-design-system": {
     demo: "iframe.app-example__frame",
@@ -465,6 +486,14 @@ export const SITES: Record<string, SiteRule> = {
     docsUrl: "https://mantine.dev/",
     allowPaths: ["/core/", "/dates/", "/charts/"],
     demo: ".m_a3c6e060",
+    components: {
+      Dialog: { open: "click", shot: ".mantine-Dialog-root" },
+      Drawer: { open: "click", shot: ".mantine-Drawer-content" },
+      "Hover card": { open: "hover", shot: ".mantine-HoverCard-dropdown" },
+      Menu: { open: "click", shot: ".mantine-Menu-dropdown" },
+      Modal: { open: "click", shot: ".mantine-Modal-content" },
+      Tooltip: { open: "hover", shot: ".mantine-Tooltip-tooltip" },
+    },
   },
   "mesh-design-system": {
     demo: "[class*='CodeBlock_Preview']",
@@ -497,8 +526,21 @@ export const SITES: Record<string, SiteRule> = {
     // Its preview frame is too short and cuts these off.
     reject: ["Banner", "Section message", "Flag"],
     allowPaths: ["/components/"],
+    components: {
+      Dialog: { open: "click" },
+      "Dropdown menu": { open: "click" },
+      "Navigation drawer": { open: "click" },
+      Panel: { open: "click" },
+      Tooltip: { open: "hover" },
+    },
   },
-  "semrush-intergalactic-design-system": { demo: ".canvas-runtime" },
+  "semrush-intergalactic-design-system": {
+    demo: ".canvas-runtime",
+    components: {
+      Dropdown: { open: "click", shot: "[data-ui-name='Dropdown.Popper']" },
+      Tooltip: { open: "hover", shot: "[data-ui-name='Tooltip.Popper']" },
+    },
+  },
   // Templates and CSS examples are whole pages, not components.
   nordhealth: {
     demo: ".example-preview",
@@ -528,8 +570,29 @@ export const SITES: Record<string, SiteRule> = {
       Tooltip: { open: "hover", trigger: "sgds-button", shot: "sgds-tooltip [role=tooltip], sgds-tooltip .tooltip" },
     },
   },
-  reshaped: { demo: "[class*='ComponentPreview-module'][class*='__root']" },
-  "shadcn-ui": { demo: "[data-slot='preview']" },
+  reshaped: {
+    demo: "[class*='ComponentPreview-module'][class*='__root']",
+    components: {
+      "Building a dropdown": { open: "click", shot: "[class*='Flyout-module'][class*='__content']" },
+      "Context menu": { open: "rightclick", shot: "[class*='Flyout-module'][class*='__content']" },
+      "Dropdown menu": { open: "click", shot: "[class*='Flyout-module'][class*='__content']" },
+      Modal: { open: "click", shot: "[class*='Overlay-module'] [role=dialog]" },
+      Toast: { open: "click", shot: "[class*='Toast-module'][class*='__container']" },
+      Tooltip: { open: "hover", shot: "[class*='Flyout-module'][class*='__content']" },
+    },
+  },
+  "shadcn-ui": {
+    demo: "[data-slot='preview']",
+    components: {
+      "Context menu": { open: "rightclick", shot: "[data-slot=context-menu-content]" },
+      Dialog: { open: "click", shot: "[data-slot=dialog-content]" },
+      Drawer: { open: "click", shot: "[data-slot=drawer-content]" },
+      "Dropdown menu": { open: "click", shot: "[data-slot=dropdown-menu-content]" },
+      "Hover card": { open: "hover", shot: "[data-slot=hover-card-content]" },
+      // The page places this one far below the screen.
+      Tooltip: { open: "hover", shot: "[data-slot=tooltip-content]", css: "[data-slot=tooltip-content] { position: fixed !important; inset: 400px auto auto 400px !important; }" },
+    },
+  },
   "scottish-government-design-system": { demo: ".mg_preview__iframe, .mg_preview__illustration" },
   "gitlab-design-system-pajamas": {
     demo: ".background-example-pattern .live-example-preview",
@@ -552,7 +615,14 @@ export const SITES: Record<string, SiteRule> = {
       Tooltip: { open: "hover", trigger: "sl-button", shot: ".code-preview__preview sl-tooltip .tooltip__body" },
     },
   },
-  "u-s-cms-gov-design-system": { demo: ".c-storybook-example__iframe" },
+  "u-s-cms-gov-design-system": {
+    demo: ".c-storybook-example__iframe",
+    components: {
+      Drawer: { open: "click" },
+      "Modal dialog": { open: "click" },
+      Tooltip: { open: "hover", css: ".c-storybook-example__iframe { position: relative; z-index: 9; height: 260px !important; background: #ffffff; }" },
+    },
+  },
   kolibri: {
     demo: ".preview > div:first-child",
     css: ".preview > div:first-child { padding: 16px !important; } .kol-tooltip__floating { display: none !important; } .kol-modal { width: 480px !important; }",
@@ -564,7 +634,13 @@ export const SITES: Record<string, SiteRule> = {
     },
   },
   // Visually hidden has nothing to show.
-  duet: { reject: ["Visually hidden"], demo: ".component-iframe iframe", css: ".component-iframe > :not(iframe), html::after { display: none !important; }" },
+  duet: {
+    reject: ["Visually hidden"], demo: ".component-iframe iframe", css: ".component-iframe > :not(iframe), html::after { display: none !important; }",
+    components: {
+      "Notification drawer": { open: "click" },
+      "Popup menu": { open: "click" },
+    },
+  },
   "aws-cloudscape-design-system": {
     // The box around the demo has its own "Preview" heading and a button.
     demo: "#playground .playground__custom-preview, #playground > div > [class*='awsui_content_']:not(:has(.playground__custom-preview))",
@@ -590,11 +666,37 @@ export const SITES: Record<string, SiteRule> = {
       Tooltip: { open: "hover", shot: "[class*='CodeExample___StyledDiv2-'] [role=tooltip]" },
     },
   },
-  "nsw-design-system": { demo: ".nsw-docs__example" },
+  "nsw-design-system": {
+    demo: ".nsw-docs__example",
+    components: {
+      Dialog: { open: "click", shot: ".nsw-dialog.active .nsw-dialog__wrapper" },
+      Tooltip: { demo: ".nsw-docs__example", open: "hover", trigger: ".js-tooltip", shot: ".nsw-tooltip__element.active" },
+    },
+  },
   // The top demo is a props panel with code; the examples below show the component alone.
-  "amplify-ui": { demo: ".example", css: ".example-code { display: none !important; }" },
-  patternfly: { demo: "[class^='ws-react-']" },
-  "contentful-forma-36": { demo: ".css-1tuyv8s" },
+  "amplify-ui": {
+    demo: ".example", css: ".example-code { display: none !important; }",
+    components: {
+      Menu: { open: "click", shot: "[role=menu]" },
+    },
+  },
+  patternfly: {
+    demo: "[class^='ws-react-']",
+    components: {
+      "About modal": { open: "click", shot: ".pf-v6-c-about-modal-box" },
+      Modal: { open: "click", shot: ".pf-v6-c-modal-box", css: ".pf-v6-c-modal-box { width: 560px !important; }" },
+      Tooltip: { open: "hover", shot: ".pf-v6-c-tooltip" },
+      "Warning modal": { open: "click", shot: ".pf-v6-c-modal-box" },
+    },
+  },
+  "contentful-forma-36": {
+    demo: ".css-1tuyv8s",
+    components: {
+      Menu: { open: "click", shot: "[role=menu]" },
+      Modal: { open: "click", shot: "[data-test-id=cf-ui-modal]" },
+      Tooltip: { open: "hover", trigger: "[aria-describedby]", shot: "[role=tooltip]", demo: ".css-1tuyv8s:has(b[aria-describedby])", css: ".css-1tuyv8s p { color: transparent !important; }" },
+    },
+  },
   // The guide pages only have numbered drawings. The live examples have a page of their own.
   "siemens-ix": {
     demo: "[class*='img_']",
@@ -613,15 +715,40 @@ export const SITES: Record<string, SiteRule> = {
       Tooltip: { open: "hover", trigger: "ix-button", shot: "ix-tooltip dialog" },
     }),
   },
-  "u-s-web-design-standards": { demo: ".site-component-preview .usa-accordion__content" },
+  "u-s-web-design-standards": {
+    demo: ".site-component-preview .usa-accordion__content",
+    components: {
+      Modal: { open: "click", trigger: "a.usa-button", shot: ".usa-modal" },
+      Tooltip: { open: "hover", shot: ".usa-tooltip__body.is-visible" },
+    },
+  },
   "just-eat-takeaway-com-pie-design-system": { demo: ".c-contentPage-img" },
   "michelin-motion": { demo: ".intro img" },
   "dell-design-system": { demo: ".visualCue" },
   cedar: { frame: ".storybook-demo__iframe >> #storybook-preview-iframe", demo: ".docs-story", wait: 1500 },
   "nhs-uk-service-manual": { demo: ".app-design-example__frame" },
-  "new-york-state-design-system": { demo: ".code-preview__preview" },
-  "priceline-design-system": { demo: ".react-live-preview" },
-  kontur: { demo: ".yt-example" },
+  "new-york-state-design-system": {
+    demo: ".code-preview__preview",
+    css: "html, body { background: #ffffff !important; }",
+    components: {
+      Modal: { open: "click", trigger: "nys-button", shot: "nys-modal .nys-modal" },
+      Tooltip: { open: "hover", trigger: "nys-button", css: ".code-preview__preview { width: 260px !important; background: #ffffff !important; border-color: transparent !important; } .code-preview__resizer { display: none !important; }" },
+    },
+  },
+  "priceline-design-system": {
+    demo: ".react-live-preview",
+    components: {
+      Modal: { open: "click", shot: "[role=dialog]", css: "[role=dialog] { box-shadow: 0 2px 12px rgb(0 0 0 / 0.2) !important; }" },
+    },
+  },
+  kontur: {
+    demo: ".yt-example",
+    components: {
+      Modal: { open: "click", shot: "[data-tid=modal-content]" },
+      Toast: { open: "click", shot: "[data-tid=ToastView__root]" },
+      Tooltip: { open: "click", trigger: "a", shot: "[data-tid=Tooltip__root]" },
+    },
+  },
   "lemon-squeezy-wedges": {
     demo: ".preview > div:first-child",
     threshold: 4,
@@ -632,14 +759,44 @@ export const SITES: Record<string, SiteRule> = {
       Tooltip: { open: "hover", trigger: "span", shot: "[data-radix-popper-content-wrapper] > div" },
     },
   },
-  "mozilla-protocol": { demo: ".Preview-iframe" },
-  "denmark-common-design-system": { demo: ".component-example" },
-  "enigma-boundless": { demo: ".demo-section-example" },
+  "mozilla-protocol": {
+    demo: ".Preview-iframe",
+    components: {
+      Menu: { open: "hover", trigger: "[aria-haspopup=true]" },
+      Modal: { open: "click" },
+    },
+  },
+  "denmark-common-design-system": {
+    demo: ".component-example",
+    components: {
+      Modal: { open: "click", shot: "#modal-example .modal-content" },
+      Tooltip: { open: "click", shot: ".tooltip, [role=tooltip]" },
+    },
+  },
+  "enigma-boundless": {
+    demo: ".demo-section-example",
+    components: {
+      Dialog: { open: "click", shot: ".b-dialog" },
+      Modal: { open: "click", shot: ".b-dialog" },
+    },
+  },
   "wmca-design-system": { demo: ".wmcads-website-code-example__inner-wrap" },
-  "bold-bridge-design-system": { demo: ".css-am8j60" },
+  "bold-bridge-design-system": {
+    demo: ".css-am8j60",
+    components: {
+      Dropdown: { open: "click", shot: "ul[role=menu]" },
+      Modal: { open: "click", shot: "[role=dialog]" },
+      Tooltip: { open: "hover", shot: "[role=tooltip]" },
+    },
+  },
   "welcome-ui": { demo: "[class^='card_body'] > div" },
   "google-material-design": { demo: "iframe", wait: 1500 },
-  "semi-design": { demo: ".liveCodeDemoCenter" },
+  "semi-design": {
+    demo: ".liveCodeDemoCenter",
+    components: {
+      Dropdown: { open: "hover", shot: ".semi-dropdown" },
+    },
+  },
   "untitled-ui": {
     docsUrl: "https://www.untitledui.com/react/components/",
     pages: { "Avatar": "avatars", "Badge group": "badge-groups", "Badge": "badges", "Button group": "button-groups", "Button": "buttons", "Social button": "social-buttons", "Utility button": "utility-buttons", "Checkbox": "checkboxes", "Context menu": "context-menus", "Dropdown": "dropdowns", "Featured icon": "featured-icons", "Input": "inputs", "Verification code input": "verification-code-inputs", "Progress indicator": "progress-indicators", "Radio button": "radio-buttons", "Radio group": "radio-groups", "Select": "select", "Multi select": "multi-select", "Slider": "sliders", "Tag": "tags", "Textarea": "textareas", "Toggle": "toggles", "Tooltip": "tooltips", "Alert": "alerts", "Breadcrumbs": "breadcrumbs", "Calendar": "calendars", "Card header": "card-headers", "Code snippet": "code-snippets", "Command menu": "command-menus", "Content divider": "content-dividers", "Date picker": "date-pickers", "Empty state": "empty-states", "File uploader": "file-uploaders", "Header navigation": "header-navigations", "Loading indicator": "loading-indicators", "Modal": "modals", "Notification": "notifications", "Page header": "page-headers", "Pagination": "pagination", "Progress steps": "progress-steps", "Section header": "section-headers", "Sidebar navigation": "sidebar-navigations", "Drawer": "drawers", "Table": "tables", "Tabs": "tabs" },

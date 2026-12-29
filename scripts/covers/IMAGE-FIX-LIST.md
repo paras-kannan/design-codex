@@ -1,45 +1,20 @@
 # Component image fix list
 
-Checked by eye on 29 December 2026. 2,034 component images exist. 315 need work and 272 components have no image. An image can be in more than one group.
+Checked by eye on 29 December 2026. 2,035 component images exist. 246 need work and 269 components have no image. An image can be in more than one group.
 
 | Problem | Images | Fix |
 |---|---|---|
-| Popup is closed, so only its button shows | 74 | Open the popup before the picture is taken. |
+| Popup is closed, so only its button shows | 1 | Open the popup before the picture is taken. |
 | Blank, broken or not showing the component | 34 | Pick another example, or drop the image. |
 | Cut off at an edge | 40 | Give the example more room. |
 | Docs page extras are in the picture | 2 | One hiding rule per system fixes the whole group. |
-| Too small to read | 161 | Narrow the example or choose a simpler one. |
+| Too small to read | 165 | Narrow the example or choose a simpler one. |
 | Zoomed in too far | 4 | Retake at normal size. |
-| No image | 272 | Find a live example, or keep the wireframe. |
+| No image | 269 | Find a live example, or keep the wireframe. |
 
 ## Popup is closed, so only its button shows
 
-- **adobe-spectrum** (4): Standard dialog, Takeover dialog, Toast, Tooltip
-- **alibaba-ant-design** (4): Drawer, Dropdown, Modal, Tooltip
-- **amplify-ui** (1): Menu
-- **bold-bridge-design-system** (3): Dropdown, Modal, Tooltip
-- **contentful-forma-36** (3): Menu, Modal, Tooltip
-- **denmark-common-design-system** (2): Modal, Tooltip
-- **duet** (2): Notification drawer, Popup menu
-- **enigma-boundless** (2): Dialog, Modal
-- **freshworks-crayons** (1): Kebab menu
-- **github-primer** (4): Action menu, Confirmation dialog, Dialog, Tooltip
-- **kontur** (3): Modal, Toast, Tooltip
-- **mantine** (6): Dialog, Drawer, Hover card, Menu, Modal, Tooltip
-- **mozilla-protocol** (2): Menu, Modal
-- **new-york-state-design-system** (2): Modal, Tooltip
-- **nsw-design-system** (2): Dialog, Tooltip
-- **patternfly** (4): About modal, Modal, Tooltip, Warning modal
-- **priceline-design-system** (1): Modal
-- **red-hat-design-system** (2): Menu dropdown, Scheme dropdown
-- **reshaped** (6): Building a dropdown, Context menu, Dropdown menu, Modal, Toast, Tooltip
-- **semi-design** (1): Dropdown
-- **semrush-intergalactic-design-system** (2): Dropdown, Tooltip
-- **shadcn-ui** (6): Context menu, Dialog, Drawer, Dropdown menu, Hover card, Tooltip
-- **u-s-cms-gov-design-system** (3): Drawer, Modal dialog, Tooltip
-- **u-s-web-design-standards** (2): Modal, Tooltip
-- **ux4g** (1): Dropdown
-- **visa-product-design-system** (5): Dialog, Dropdown menu, Navigation drawer, Panel, Tooltip
+- **red-hat-design-system** (1): Scheme dropdown
 
 ## Blank, broken or not showing the component
 
@@ -104,12 +79,12 @@ Checked by eye on 29 December 2026. 2,034 component images exist. 315 need work 
 - **instructure-ui** (15): Breadcrumb, Date time input, Grid, Number input, Range input, Select, Side nav bar, Simple select, Source code editor, Table, Tabs, Text area, Time select, Toggle details, Top nav bar
 - **kolibri** (1): Icon
 - **mesh-design-system** (2): Form, Product card
-- **mozilla-protocol** (1): Error list
+- **mozilla-protocol** (2): Error list, Menu
 - **new-york-state-design-system** (2): Button, Combobox
 - **newskit** (2): Grid, Text area
 - **nhs-uk-service-manual** (4): A to z page, Confirmation page, Hub page, Start page
 - **nordhealth** (4): Banner, Combobox, Pagination, Tab
-- **patternfly** (25): Accordion, Button, Catalog tile, Data list, Description list, Divider, Drawer, Empty state, Filter side panel, Form, Grid, Menu, Multi content card, Multiple file upload, Notification drawer, Page, Progress stepper, Properties side panel, Simple file upload, Simple list, Slider, Spinner, Table, Tabs, Vertical tabs
+- **patternfly** (26): About modal, Accordion, Button, Catalog tile, Data list, Description list, Divider, Drawer, Empty state, Filter side panel, Form, Grid, Menu, Multi content card, Multiple file upload, Notification drawer, Page, Progress stepper, Properties side panel, Simple file upload, Simple list, Slider, Spinner, Table, Tabs, Vertical tabs
 - **priceline-design-system** (1): Flag
 - **scottish-government-design-system** (3): Button, Cookies page, Question page
 - **siemens-ix** (3): Expanding search, Funneling input, Tabs
@@ -121,7 +96,7 @@ Checked by eye on 29 December 2026. 2,034 component images exist. 315 need work 
 - **ux4g** (4): Context alert, Input, Range slider, Tabs
 - **vaadin** (1): Tabs
 - **vercel** (1): Load more button
-- **visa-product-design-system** (7): Accordion, Combobox, Content card, Input, Select, Table, Tabs
+- **visa-product-design-system** (9): Accordion, Combobox, Content card, Input, Navigation drawer, Panel, Select, Table, Tabs
 - **web-awesome** (1): Data grid
 - **wonderflow-wanda** (2): Accordion, Product card
 - **zendesk-garden** (2): Grid, Spinner
@@ -155,7 +130,7 @@ Checked by eye on 29 December 2026. 2,034 component images exist. 315 need work 
 - **hashicorp-helios** (4): Advanced table, Badge, Table, Tag
 - **hudl-design-system** (2): Code, Tabs
 - **kontur** (4): Calendar, Grid, Kebab menu, Progress bar
-- **mantine** (2): Grid, Visually hidden
+- **mantine** (1): Visually hidden
 - **marvel-styleguide** (2): Card, Pagination
 - **mesh-design-system** (1): Drawer
 - **mongodb-design-system** (2): Control list, Grid
@@ -179,7 +154,7 @@ Checked by eye on 29 December 2026. 2,034 component images exist. 315 need work 
 - **siemens-ix** (1): Markdown page
 - **singapore-government-design-system** (9): Button, Form, Header page header, Heading, Hero background image, Hero image, List, Multi step form, Responsive grid
 - **talend-coral** (1): Icon
-- **u-s-cms-gov-design-system** (7): Article page, Date picker, Healthcare logo, Html table, Layout grid, Medicare logo, Search
+- **u-s-cms-gov-design-system** (5): Article page, Date picker, Html table, Layout grid, Search
 - **u-s-web-design-standards** (8): 404 page, Breadcrumb, Complete a complex form, Form, Improvements banner, Layout grid, Process list, Site alert
 - **vercel** (40): Address input, Avatar, Badge, Banner, Breadcrumbs, Calendar, Checkbox, Clearable input, Code, Combobox, Command menu, Context card, Context menu, Destructive action modal, Destructive confirmation input, Dots menu, Drawer, Empty state, Error card, Grid, Input, Keyboard input, Menu, Modal, Multi select, Pagination, Progress, Project banner, Radio, Relative time card, Select, Skeleton, Slider, Spinner, Switch, Table, Tabs, Toast, Toggle, Tooltip
 - **visa-product-design-system** (4): Banner, Flag, Section message, Slider

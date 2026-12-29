@@ -142,9 +142,9 @@
   "adobe-spectrum::Standard dialog": {
     "status": "ok",
     "image": "/component-covers/adobe-spectrum/standard-dialog.webp",
-    "background": "#ffffff",
+    "background": "#8f8f8f",
     "url": "https://spectrum.adobe.com/web/rsp/components/standard-dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "adobe-spectrum::Switch": {
     "status": "ok",
@@ -186,7 +186,7 @@
     "image": "/component-covers/adobe-spectrum/takeover-dialog.webp",
     "background": "#ffffff",
     "url": "https://spectrum.adobe.com/web/rsp/components/takeover-dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "adobe-spectrum::Text area": {
     "status": "ok",
@@ -207,14 +207,14 @@
     "image": "/component-covers/adobe-spectrum/toast.webp",
     "background": "#ffffff",
     "url": "https://spectrum.adobe.com/web/rsp/components/toast",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "adobe-spectrum::Tooltip": {
     "status": "ok",
     "image": "/component-covers/adobe-spectrum/tooltip.webp",
     "background": "#ffffff",
     "url": "https://spectrum.adobe.com/web/rsp/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "alibaba-ant-design::Alert": {
     "status": "ok",
@@ -298,14 +298,14 @@
     "image": "/component-covers/alibaba-ant-design/drawer.webp",
     "background": "#ffffff",
     "url": "https://ant.design/components/drawer",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "alibaba-ant-design::Dropdown": {
     "status": "ok",
     "image": "/component-covers/alibaba-ant-design/dropdown.webp",
     "background": "#ffffff",
     "url": "https://ant.design/components/dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "alibaba-ant-design::Float button": {
     "status": "ok",
@@ -368,7 +368,7 @@
     "image": "/component-covers/alibaba-ant-design/modal.webp",
     "background": "#ffffff",
     "url": "https://ant.design/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "alibaba-ant-design::Pagination": {
     "status": "ok",
@@ -382,13 +382,6 @@
     "image": "/component-covers/alibaba-ant-design/progress.webp",
     "background": "#ffffff",
     "url": "https://ant.design/components/progress",
-    "date": "2026-12-25"
-  },
-  "alibaba-ant-design::Qr code": {
-    "status": "ok",
-    "image": "/component-covers/alibaba-ant-design/qr-code.webp",
-    "background": "#ffffff",
-    "url": "https://ant.design/components/qr-code",
     "date": "2026-12-25"
   },
   "alibaba-ant-design::Radio": {
@@ -457,9 +450,9 @@
   "alibaba-ant-design::Tooltip": {
     "status": "ok",
     "image": "/component-covers/alibaba-ant-design/tooltip.webp",
-    "background": "#ffffff",
+    "background": "#fefefe",
     "url": "https://ant.design/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "alibaba-ant-design::Tree select": {
     "status": "ok",
@@ -571,7 +564,7 @@
     "image": "/component-covers/amplify-ui/menu.webp",
     "background": "#ffffff",
     "url": "https://ui.docs.amplify.aws/react/components/menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "amplify-ui::Pagination": {
     "status": "ok",
@@ -1792,7 +1785,7 @@
   "bold-bridge-design-system::Accordion": {
     "status": "no-demo",
     "url": "http://bold.bridge.ufsc.tech/components/accordion/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "bold-bridge-design-system::Alert": {
     "status": "ok",
@@ -1841,7 +1834,7 @@
     "image": "/component-covers/bold-bridge-design-system/dropdown.webp",
     "background": "#ffffff",
     "url": "http://bold.bridge.ufsc.tech/components/dropdown/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "bold-bridge-design-system::Form": {
     "status": "ok",
@@ -1853,7 +1846,7 @@
   "bold-bridge-design-system::Grid": {
     "status": "no-demo",
     "url": "http://bold.bridge.ufsc.tech/design-guidelines/grid/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "bold-bridge-design-system::Link": {
     "status": "ok",
@@ -1867,7 +1860,7 @@
     "image": "/component-covers/bold-bridge-design-system/modal.webp",
     "background": "#ffffff",
     "url": "http://bold.bridge.ufsc.tech/components/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "bold-bridge-design-system::Multi select": {
     "status": "ok",
@@ -1935,14 +1928,14 @@
   "bold-bridge-design-system::Toast": {
     "status": "no-demo",
     "url": "http://bold.bridge.ufsc.tech/en/components/toast/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "bold-bridge-design-system::Tooltip": {
     "status": "ok",
     "image": "/component-covers/bold-bridge-design-system/tooltip.webp",
     "background": "#ffffff",
     "url": "http://bold.bridge.ufsc.tech/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "braid-design-system::Accordion": {
     "status": "ok",
@@ -2635,14 +2628,14 @@
     "image": "/component-covers/contentful-forma-36/menu.webp",
     "background": "#ffffff",
     "url": "https://f36.contentful.com/components/menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "contentful-forma-36::Modal": {
     "status": "ok",
     "image": "/component-covers/contentful-forma-36/modal.webp",
     "background": "#ffffff",
     "url": "https://f36.contentful.com/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "contentful-forma-36::Pagination": {
     "status": "ok",
@@ -2747,7 +2740,7 @@
     "image": "/component-covers/contentful-forma-36/tooltip.webp",
     "background": "#ffffff",
     "url": "https://f36.contentful.com/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "contentful-forma-36::Usage card": {
     "status": "ok",
@@ -3014,20 +3007,20 @@
   "denmark-common-design-system::Grid": {
     "status": "no-demo",
     "url": "https://designsystem.dk/styleguide/grid/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "denmark-common-design-system::Modal": {
     "status": "ok",
     "image": "/component-covers/denmark-common-design-system/modal.webp",
     "background": "#ffffff",
     "url": "https://designsystem.dk/komponenter/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "denmark-common-design-system::Search": {
     "status": "wrong-page",
     "reason": "https://designsystem.dk/komponenter/search/",
     "url": "https://designsystem.dk/komponenter/search/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "denmark-common-design-system::Skip link": {
     "status": "ok",
@@ -3062,7 +3055,7 @@
     "image": "/component-covers/denmark-common-design-system/tooltip.webp",
     "background": "#ffffff",
     "url": "https://designsystem.dk/komponenter/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "deque-cauldron::Accordion": {
     "status": "ok",
@@ -3578,7 +3571,7 @@
   "duet::Popup menu": {
     "status": "ok",
     "image": "/component-covers/duet/popup-menu.webp",
-    "background": "#fefefe",
+    "background": "#fcfdfd",
     "url": "https://www.duetds.com/components/popup-menu/",
     "date": "2026-12-29"
   },
@@ -3765,9 +3758,9 @@
   "enigma-boundless::Dialog": {
     "status": "ok",
     "image": "/component-covers/enigma-boundless/dialog.webp",
-    "background": "#3f454e",
+    "background": "#272b33",
     "url": "https://boundless.js.org/Dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "enigma-boundless::Image": {
     "status": "ok",
@@ -3786,9 +3779,9 @@
   "enigma-boundless::Modal": {
     "status": "ok",
     "image": "/component-covers/enigma-boundless/modal.webp",
-    "background": "#3f454e",
+    "background": "#272b33",
     "url": "https://boundless.js.org/Modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "enigma-boundless::Pagination": {
     "status": "ok",
@@ -4187,7 +4180,7 @@
     "image": "/component-covers/freshworks-crayons/kebab-menu.webp",
     "background": "#ffffff",
     "url": "https://crayons.freshworks.com/components/core/kebab-menu/",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "freshworks-crayons::Modal": {
     "status": "ok",
@@ -4306,7 +4299,7 @@
     "image": "/component-covers/github-primer/action-menu.webp",
     "background": "#ffffff",
     "url": "https://primer.style/product/components/action-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "github-primer::Avatar": {
     "status": "ok",
@@ -4362,7 +4355,7 @@
     "image": "/component-covers/github-primer/confirmation-dialog.webp",
     "background": "#ffffff",
     "url": "https://primer.style/product/components/confirmation-dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "github-primer::Data table": {
     "status": "ok",
@@ -4376,7 +4369,7 @@
     "image": "/component-covers/github-primer/dialog.webp",
     "background": "#ffffff",
     "url": "https://primer.style/product/components/dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "github-primer::Heading": {
     "status": "ok",
@@ -4467,7 +4460,7 @@
     "image": "/component-covers/github-primer/tooltip.webp",
     "background": "#ffffff",
     "url": "https://primer.style/product/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "gitlab-design-system-pajamas::Accordion": {
     "status": "ok",
@@ -6647,7 +6640,7 @@
     "status": "wrong-page",
     "reason": "https://guides.kontur.ru/components/input-fields/calendar/",
     "url": "https://guides.kontur.ru/components/input-fields/calendar/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kontur::Checkbox": {
     "status": "ok",
@@ -6667,7 +6660,7 @@
     "status": "wrong-page",
     "reason": "https://guides.kontur.ru/principles/base/grid/",
     "url": "https://guides.kontur.ru/principles/base/grid/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kontur::Input": {
     "status": "ok",
@@ -6679,20 +6672,20 @@
   "kontur::Kebab menu": {
     "status": "no-demo",
     "url": "https://guides.kontur.ru/components/actions/kebab-menu/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kontur::Modal": {
     "status": "ok",
     "image": "/component-covers/kontur/modal.webp",
-    "background": "#f1f2f3",
+    "background": "#ffffff",
     "url": "https://guides.kontur.ru/components/popup-elements/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kontur::Progress bar": {
     "status": "wrong-page",
     "reason": "https://guides.kontur.ru/components/progress-indicators/progress-bar/",
     "url": "https://guides.kontur.ru/components/progress-indicators/progress-bar/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kontur::Radio": {
     "status": "ok",
@@ -6725,9 +6718,9 @@
   "kontur::Toast": {
     "status": "ok",
     "image": "/component-covers/kontur/toast.webp",
-    "background": "#f1f2f3",
+    "background": "#ffffff",
     "url": "https://guides.kontur.ru/components/popup-elements/toast/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "kontur::Toggle": {
     "status": "ok",
@@ -6739,9 +6732,9 @@
   "kontur::Tooltip": {
     "status": "ok",
     "image": "/component-covers/kontur/tooltip.webp",
-    "background": "#f1f2f3",
+    "background": "#ffffff",
     "url": "https://guides.kontur.ru/components/popup-elements/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "lemon-squeezy-wedges::Alert": {
     "status": "ok",
@@ -7035,7 +7028,7 @@
     "image": "/component-covers/mantine/dialog.webp",
     "background": "#ffffff",
     "url": "https://mantine.dev/core/dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Divider": {
     "status": "ok",
@@ -7049,7 +7042,7 @@
     "image": "/component-covers/mantine/drawer.webp",
     "background": "#ffffff",
     "url": "https://mantine.dev/core/drawer",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Empty state": {
     "status": "ok",
@@ -7073,17 +7066,18 @@
     "date": "2026-12-25"
   },
   "mantine::Grid": {
-    "status": "rejected",
-    "reason": "text",
+    "status": "ok",
+    "image": "/component-covers/mantine/grid.webp",
+    "background": "#ffffff",
     "url": "https://mantine.dev/core/grid",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Hover card": {
     "status": "ok",
     "image": "/component-covers/mantine/hover-card.webp",
     "background": "#ffffff",
     "url": "https://mantine.dev/core/hover-card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Hue slider": {
     "status": "ok",
@@ -7146,7 +7140,7 @@
     "image": "/component-covers/mantine/menu.webp",
     "background": "#ffffff",
     "url": "https://mantine.dev/core/menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Mini calendar": {
     "status": "ok",
@@ -7160,7 +7154,7 @@
     "image": "/component-covers/mantine/modal.webp",
     "background": "#ffffff",
     "url": "https://mantine.dev/core/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Month picker input": {
     "status": "ok",
@@ -7244,13 +7238,6 @@
     "image": "/component-covers/mantine/progress.webp",
     "background": "#ffffff",
     "url": "https://mantine.dev/core/progress",
-    "date": "2026-12-25"
-  },
-  "mantine::Qr code": {
-    "status": "ok",
-    "image": "/component-covers/mantine/qr-code.webp",
-    "background": "#ffffff",
-    "url": "https://mantine.dev/core/qr-code",
     "date": "2026-12-25"
   },
   "mantine::Quarter picker input": {
@@ -7398,7 +7385,7 @@
     "image": "/component-covers/mantine/tooltip.webp",
     "background": "#ffffff",
     "url": "https://mantine.dev/core/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Tree select": {
     "status": "ok",
@@ -7417,7 +7404,7 @@
   "mantine::Visually hidden": {
     "status": "no-demo",
     "url": "https://mantine.dev/core/visually-hidden",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mantine::Week picker input": {
     "status": "ok",
@@ -8007,11 +7994,6 @@
     "url": "https://protocol.mozilla.org/components/detail/data-table",
     "date": "2026-12-25"
   },
-  "mozilla-protocol::Design tokens": {
-    "status": "no-demo",
-    "url": "https://protocol.mozilla.org/docs/fundamentals/design-tokens",
-    "date": "2026-12-25"
-  },
   "mozilla-protocol::Error list": {
     "status": "ok",
     "image": "/component-covers/mozilla-protocol/error-list.webp",
@@ -8045,14 +8027,14 @@
     "image": "/component-covers/mozilla-protocol/menu.webp",
     "background": "#ffffff",
     "url": "https://protocol.mozilla.org/components/detail/menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mozilla-protocol::Modal": {
     "status": "ok",
     "image": "/component-covers/mozilla-protocol/modal.webp",
-    "background": "#ffffff",
+    "background": "#262626",
     "url": "https://protocol.mozilla.org/components/detail/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "mozilla-protocol::Section heading": {
     "status": "ok",
@@ -8157,7 +8139,7 @@
     "image": "/component-covers/new-york-state-design-system/modal.webp",
     "background": "#ffffff",
     "url": "https://designsystem.ny.gov/components/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "new-york-state-design-system::Pagination": {
     "status": "ok",
@@ -8169,7 +8151,7 @@
   "new-york-state-design-system::Search": {
     "status": "no-demo",
     "url": "https://designsystem.ny.gov/search/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "new-york-state-design-system::Select": {
     "status": "ok",
@@ -8204,7 +8186,7 @@
     "image": "/component-covers/new-york-state-design-system/tooltip.webp",
     "background": "#ffffff",
     "url": "https://designsystem.ny.gov/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "newskit::Accordion": {
     "status": "ok",
@@ -9093,7 +9075,7 @@
     "image": "/component-covers/nsw-design-system/dialog.webp",
     "background": "#ffffff",
     "url": "https://designsystem.nsw.gov.au/components/dialog/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "nsw-design-system::File upload": {
     "status": "ok",
@@ -9154,7 +9136,7 @@
   "nsw-design-system::Logo": {
     "status": "no-demo",
     "url": "https://designsystem.nsw.gov.au/core/logo/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "nsw-design-system::Pagination": {
     "status": "ok",
@@ -9210,7 +9192,7 @@
     "image": "/component-covers/nsw-design-system/tooltip.webp",
     "background": "#ffffff",
     "url": "https://designsystem.nsw.gov.au/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "nsw-design-system::Utility list": {
     "status": "ok",
@@ -9410,9 +9392,9 @@
   "patternfly::About modal": {
     "status": "ok",
     "image": "/component-covers/patternfly/about-modal.webp",
-    "background": "#ffffff",
+    "background": "#a1a1a1",
     "url": "https://www.patternfly.org/components/about-modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "patternfly::Accordion": {
     "status": "ok",
@@ -9435,11 +9417,6 @@
     "url": "https://www.patternfly.org/components/alert",
     "date": "2026-12-25"
   },
-  "patternfly::All design tokens": {
-    "status": "no-demo",
-    "url": "https://www.patternfly.org/foundations-and-styles/design-tokens/all-design-tokens",
-    "date": "2026-12-25"
-  },
   "patternfly::Avatar": {
     "status": "ok",
     "image": "/component-covers/patternfly/avatar.webp",
@@ -9450,7 +9427,7 @@
   "patternfly::Background image": {
     "status": "no-demo",
     "url": "https://www.patternfly.org/components/background-image",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "patternfly::Badge": {
     "status": "ok",
@@ -9525,7 +9502,7 @@
   "patternfly::Context menu": {
     "status": "no-demo",
     "url": "https://www.patternfly.org/extensions/topology/context-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "patternfly::Data list": {
     "status": "ok",
@@ -9621,7 +9598,7 @@
   "patternfly::Inline edit": {
     "status": "no-demo",
     "url": "https://www.patternfly.org/components/inline-edit",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "patternfly::List": {
     "status": "ok",
@@ -9633,7 +9610,7 @@
   "patternfly::Login page": {
     "status": "no-demo",
     "url": "https://www.patternfly.org/components/login-page",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "patternfly::Menu": {
     "status": "ok",
@@ -9652,9 +9629,9 @@
   "patternfly::Modal": {
     "status": "ok",
     "image": "/component-covers/patternfly/modal.webp",
-    "background": "#ffffff",
+    "background": "#a1a1a1",
     "url": "https://www.patternfly.org/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "patternfly::Multi content card": {
     "status": "ok",
@@ -9715,7 +9692,7 @@
   "patternfly::Page header": {
     "status": "no-demo",
     "url": "https://www.patternfly.org/extensions/component-groups/page-header",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "patternfly::Pagination": {
     "status": "ok",
@@ -9869,7 +9846,7 @@
     "image": "/component-covers/patternfly/tooltip.webp",
     "background": "#ffffff",
     "url": "https://www.patternfly.org/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "patternfly::Vertical tabs": {
     "status": "ok",
@@ -9881,9 +9858,9 @@
   "patternfly::Warning modal": {
     "status": "ok",
     "image": "/component-covers/patternfly/warning-modal.webp",
-    "background": "#ffffff",
+    "background": "#a1a1a1",
     "url": "https://www.patternfly.org/extensions/component-groups/warning-modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "priceline-design-system::Badge": {
     "status": "ok",
@@ -9902,7 +9879,7 @@
   "priceline-design-system::Button": {
     "status": "no-demo",
     "url": "https://priceline.github.io/design-system/Button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "priceline-design-system::Card": {
     "status": "ok",
@@ -9970,9 +9947,9 @@
   "priceline-design-system::Modal": {
     "status": "ok",
     "image": "/component-covers/priceline-design-system/modal.webp",
-    "background": "#edf0f3",
+    "background": "#ffffff",
     "url": "https://priceline.github.io/design-system/Modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "priceline-design-system::Radio": {
     "status": "ok",
@@ -10091,7 +10068,7 @@
     "image": "/component-covers/red-hat-design-system/menu-dropdown.webp",
     "background": "#ffffff",
     "url": "https://ux.redhat.com/elements/menu-dropdown/",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "red-hat-design-system::Navigation link": {
     "status": "ok",
@@ -10140,7 +10117,7 @@
     "image": "/component-covers/red-hat-design-system/scheme-dropdown.webp",
     "background": "#ffffff",
     "url": "https://ux.redhat.com/elements/scheme-dropdown/",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "red-hat-design-system::Scheme toggle": {
     "status": "ok",
@@ -10266,7 +10243,7 @@
     "image": "/component-covers/reshaped/building-a-dropdown.webp",
     "background": "#ffffff",
     "url": "https://reshaped.so/blog/building-a-dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "reshaped::Button": {
     "status": "ok",
@@ -10308,7 +10285,7 @@
     "image": "/component-covers/reshaped/context-menu.webp",
     "background": "#ffffff",
     "url": "https://reshaped.so/docs/components/context-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "reshaped::Divider": {
     "status": "ok",
@@ -10322,7 +10299,7 @@
     "image": "/component-covers/reshaped/dropdown-menu.webp",
     "background": "#ffffff",
     "url": "https://reshaped.so/docs/components/dropdown-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "reshaped::File upload": {
     "status": "ok",
@@ -10371,7 +10348,7 @@
     "image": "/component-covers/reshaped/modal.webp",
     "background": "#ffffff",
     "url": "https://reshaped.so/docs/components/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "reshaped::Pagination": {
     "status": "ok",
@@ -10404,7 +10381,7 @@
   "reshaped::React hook form": {
     "status": "no-demo",
     "url": "https://reshaped.so/docs/getting-started/guidelines/react-hook-form",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "reshaped::Select": {
     "status": "ok",
@@ -10451,7 +10428,7 @@
   "reshaped::Tanstack table": {
     "status": "no-demo",
     "url": "https://reshaped.so/docs/getting-started/guidelines/tanstack-table",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "reshaped::Text area": {
     "status": "ok",
@@ -10472,7 +10449,7 @@
     "image": "/component-covers/reshaped/toast.webp",
     "background": "#ffffff",
     "url": "https://reshaped.so/docs/components/toast",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "reshaped::Toggle button": {
     "status": "ok",
@@ -10486,7 +10463,7 @@
     "image": "/component-covers/reshaped/tooltip.webp",
     "background": "#ffffff",
     "url": "https://reshaped.so/docs/components/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "reshaped::Use toggle": {
     "status": "ok",
@@ -10725,7 +10702,7 @@
   "semi-design::Anchor": {
     "status": "no-demo",
     "url": "https://semi.design/design/zh-CN/navigation/anchor",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Avatar": {
     "status": "ok",
@@ -10751,18 +10728,18 @@
   "semi-design::Breadcrumb": {
     "status": "no-demo",
     "url": "https://semi.design/design/zh-CN/navigation/breadcrumb",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Button": {
     "status": "wrong-page",
     "reason": "https://semi.design/design/zh-CN/handbook/intro",
     "url": "https://semi.design/design/zh-CN/input/button",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Calendar": {
     "status": "no-demo",
     "url": "https://semi.design/design/zh-CN/show/calendar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Card": {
     "status": "ok",
@@ -10781,19 +10758,19 @@
   "semi-design::Collapsible": {
     "status": "no-demo",
     "url": "https://semi.design/en-US/show/collapsible",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Divider": {
     "status": "no-demo",
     "url": "https://semi.design/en-US/basic/divider",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Dropdown": {
     "status": "ok",
     "image": "/component-covers/semi-design/dropdown.webp",
     "background": "#ffffff",
     "url": "https://semi.design/design/zh-CN/show/dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Form": {
     "status": "ok",
@@ -10806,17 +10783,17 @@
     "status": "wrong-page",
     "reason": "https://semi.design/design/zh-CN/handbook/intro",
     "url": "https://semi.design/design/zh-CN/visual/grid",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Icon": {
     "status": "no-demo",
     "url": "https://semi.design/en-US/basic/icon",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Image": {
     "status": "no-demo",
     "url": "https://semi.design/en-US/show/image",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Input": {
     "status": "ok",
@@ -10835,17 +10812,18 @@
   "semi-design::Mark icon": {
     "status": "no-demo",
     "url": "https://semi.design/code/en-US/d2c/mark-icon",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Mark table": {
     "status": "no-demo",
+    "reason": "page.goto: Timeout 25000ms exceeded.",
     "url": "https://semi.design/code/en-US/d2c/mark-table",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Modal": {
     "status": "no-demo",
     "url": "https://semi.design/design/zh-CN/show/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Pagination": {
     "status": "ok",
@@ -10878,7 +10856,7 @@
   "semi-design::Skeleton": {
     "status": "no-demo",
     "url": "https://semi.design/design/zh-CN/feedback/skeleton",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Slider": {
     "status": "ok",
@@ -10891,7 +10869,7 @@
     "status": "wrong-page",
     "reason": "https://semi.design/code/en-US/d2c/support-list",
     "url": "https://semi.design/code/en-US/d2c/support-list",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Switch": {
     "status": "ok",
@@ -10903,7 +10881,7 @@
   "semi-design::Table": {
     "status": "no-demo",
     "url": "https://semi.design/design/zh-CN/show/table",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Tabs": {
     "status": "ok",
@@ -10915,12 +10893,12 @@
   "semi-design::Tag": {
     "status": "no-demo",
     "url": "https://semi.design/design/zh-CN/show/tag",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Toast": {
     "status": "no-demo",
     "url": "https://semi.design/design/zh-CN/feedback/toast",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semi-design::Tooltip": {
     "status": "ok",
@@ -10930,15 +10908,15 @@
     "date": "2026-12-25"
   },
   "semi-design::Translate page": {
-    "status": "wrong-page",
-    "reason": "https://semi.design/code/en-US/d2c/translate-page",
+    "status": "no-demo",
+    "reason": "page.goto: Timeout 25000ms exceeded.",
     "url": "https://semi.design/code/en-US/d2c/translate-page",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Accordion": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/accordion/accordion",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Badge": {
     "status": "ok",
@@ -10964,7 +10942,7 @@
   "semrush-intergalactic-design-system::Card": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/card/card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Checkbox": {
     "status": "ok",
@@ -10974,26 +10952,20 @@
     "date": "2026-12-25"
   },
   "semrush-intergalactic-design-system::Confirm dialog": {
-    "status": "wrong-page",
-    "reason": "https://developer.semrush.com/intergalactic/patterns/confirm-dialog/confirm-dialog",
+    "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/patterns/confirm-dialog/confirm-dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Data table": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/table-group/data-table/data-table",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Date picker": {
     "status": "ok",
     "image": "/component-covers/semrush-intergalactic-design-system/date-picker.webp",
     "background": "#ffffff",
     "url": "https://developer.semrush.com/intergalactic/components/date-picker/date-picker",
-    "date": "2026-12-25"
-  },
-  "semrush-intergalactic-design-system::Design tokens": {
-    "status": "no-demo",
-    "url": "https://developer.semrush.com/intergalactic/style/design-tokens/design-tokens",
     "date": "2026-12-25"
   },
   "semrush-intergalactic-design-system::Divider": {
@@ -11008,58 +10980,57 @@
     "image": "/component-covers/semrush-intergalactic-design-system/dropdown.webp",
     "background": "#ffffff",
     "url": "https://developer.semrush.com/intergalactic/components/dropdown/dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Dropdown menu": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/dropdown-menu/dropdown-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Empty page": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/patterns/empty-page/empty-page",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Export dropdown": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/patterns/export-dropdown/export-dropdown",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Feedback form": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/feedback-form/feedback-form",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Filter custom range": {
-    "status": "wrong-page",
-    "reason": "https://developer.semrush.com/intergalactic/filter-group/filter-custom-range/filter-custom-range",
+    "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/filter-group/filter-custom-range/filter-custom-range",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Filter search": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/filter-group/filter-search/filter-search",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Form": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/patterns/form/form",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Fullscreen modal": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/fullscreen-modal/fullscreen-modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Icon": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/style/icon/icon",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Inline edit": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/inline-edit/inline-edit",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Inline input": {
     "status": "ok",
@@ -11085,7 +11056,7 @@
   "semrush-intergalactic-design-system::Modal": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/modal/modal",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Pagination": {
     "status": "ok",
@@ -11104,7 +11075,7 @@
   "semrush-intergalactic-design-system::Project select": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/patterns/project-select/project-select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Radio": {
     "status": "ok",
@@ -11116,22 +11087,22 @@
   "semrush-intergalactic-design-system::Select": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/select/select",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Side panel": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/side-panel/side-panel",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Skeleton": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/skeleton/skeleton",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Slider": {
     "status": "no-demo",
     "url": "https://developer.semrush.com/intergalactic/components/slider/slider",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Switch": {
     "status": "ok",
@@ -11166,31 +11137,31 @@
     "image": "/component-covers/semrush-intergalactic-design-system/tooltip.webp",
     "background": "#ffffff",
     "url": "https://developer.semrush.com/intergalactic/components/tooltip/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "semrush-intergalactic-design-system::Validation form": {
     "status": "wrong-page",
     "reason": "https://developer.semrush.com/intergalactic/patterns/validation-form/validation-form",
     "url": "https://developer.semrush.com/intergalactic/patterns/validation-form/validation-form",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::2025 06 calendar": {
     "status": "wrong-page",
     "reason": "https://ui.shadcn.com/docs/changelog/2025-06-calendar",
     "url": "https://ui.shadcn.com/docs/changelog/2025-06-calendar",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::2026 07 dynamic search": {
     "status": "wrong-page",
     "reason": "https://ui.shadcn.com/docs/changelog/2026-07-dynamic-search",
     "url": "https://ui.shadcn.com/docs/changelog/2026-07-dynamic-search",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::2026 07 toast": {
     "status": "wrong-page",
     "reason": "https://ui.shadcn.com/docs/changelog/2026-07-toast",
     "url": "https://ui.shadcn.com/docs/changelog/2026-07-toast",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::Accordion": {
     "status": "ok",
@@ -11274,7 +11245,7 @@
     "image": "/component-covers/shadcn-ui/context-menu.webp",
     "background": "#ffffff",
     "url": "https://ui.shadcn.com/docs/components/aria/context-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::Data table": {
     "status": "ok",
@@ -11295,33 +11266,33 @@
     "image": "/component-covers/shadcn-ui/dialog.webp",
     "background": "#ffffff",
     "url": "https://ui.shadcn.com/docs/components/aria/dialog",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::Drawer": {
     "status": "ok",
     "image": "/component-covers/shadcn-ui/drawer.webp",
     "background": "#ffffff",
     "url": "https://ui.shadcn.com/docs/components/aria/drawer",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::Dropdown menu": {
     "status": "ok",
     "image": "/component-covers/shadcn-ui/dropdown-menu.webp",
     "background": "#ffffff",
     "url": "https://ui.shadcn.com/docs/components/aria/dropdown-menu",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::Dynamic search": {
     "status": "no-demo",
     "url": "https://ui.shadcn.com/docs/registry/dynamic-search",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::Hover card": {
     "status": "ok",
     "image": "/component-covers/shadcn-ui/hover-card.webp",
     "background": "#ffffff",
     "url": "https://ui.shadcn.com/docs/components/aria/hover-card",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::Input": {
     "status": "ok",
@@ -11424,7 +11395,7 @@
   "shadcn-ui::Toast": {
     "status": "no-demo",
     "url": "https://ui.shadcn.com/docs/components/aria/toast",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shadcn-ui::Toggle": {
     "status": "ok",
@@ -11438,7 +11409,7 @@
     "image": "/component-covers/shadcn-ui/tooltip.webp",
     "background": "#ffffff",
     "url": "https://ui.shadcn.com/docs/components/aria/tooltip",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "shoelace::Alert": {
     "status": "ok",
@@ -12802,7 +12773,7 @@
     "status": "wrong-page",
     "reason": "https://design.cms.gov/layouts/article-page/?theme=core",
     "url": "https://design.cms.gov/layouts/article-page/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Badge": {
     "status": "ok",
@@ -12836,14 +12807,14 @@
     "status": "wrong-page",
     "reason": "https://design.cms.gov/components/date-field/date-picker/?theme=core",
     "url": "https://design.cms.gov/components/date-field/date-picker/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Drawer": {
     "status": "ok",
     "image": "/component-covers/u-s-cms-gov-design-system/drawer.webp",
     "background": "#ffffff",
     "url": "https://design.cms.gov/components/drawer/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Dropdown": {
     "status": "ok",
@@ -12853,10 +12824,11 @@
     "date": "2026-12-25"
   },
   "u-s-cms-gov-design-system::Healthcare logo": {
-    "status": "wrong-page",
-    "reason": "https://design.cms.gov/components/logos/healthcare-logo/?theme=core",
+    "status": "ok",
+    "image": "/component-covers/u-s-cms-gov-design-system/healthcare-logo.webp",
+    "background": "#ffffff",
     "url": "https://design.cms.gov/components/logos/healthcare-logo/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Hhs logo": {
     "status": "ok",
@@ -12869,7 +12841,7 @@
     "status": "wrong-page",
     "reason": "https://design.cms.gov/patterns/html-table/?theme=core",
     "url": "https://design.cms.gov/patterns/html-table/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Icon": {
     "status": "ok",
@@ -12881,20 +12853,21 @@
   "u-s-cms-gov-design-system::Layout grid": {
     "status": "no-demo",
     "url": "https://design.cms.gov/foundation/layout-grid/layout-grid/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Medicare logo": {
-    "status": "wrong-page",
-    "reason": "https://design.cms.gov/components/logos/medicare-logo/?theme=core",
+    "status": "ok",
+    "image": "/component-covers/u-s-cms-gov-design-system/medicare-logo.webp",
+    "background": "#ffffff",
     "url": "https://design.cms.gov/components/logos/medicare-logo/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Modal dialog": {
     "status": "ok",
     "image": "/component-covers/u-s-cms-gov-design-system/modal-dialog.webp",
-    "background": "#ffffff",
+    "background": "#7f7f7f",
     "url": "https://design.cms.gov/components/modal-dialog/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Pagination": {
     "status": "ok",
@@ -12913,7 +12886,7 @@
   "u-s-cms-gov-design-system::Search": {
     "status": "no-demo",
     "url": "https://design.cms.gov/search/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Spinner": {
     "status": "ok",
@@ -12962,7 +12935,7 @@
     "image": "/component-covers/u-s-cms-gov-design-system/tooltip.webp",
     "background": "#ffffff",
     "url": "https://design.cms.gov/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-cms-gov-design-system::Usa banner": {
     "status": "ok",
@@ -12975,7 +12948,7 @@
     "status": "wrong-page",
     "reason": "https://designsystem.digital.gov/templates/404-page/",
     "url": "https://designsystem.digital.gov/templates/404-page/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Accordion": {
     "status": "ok",
@@ -13009,7 +12982,7 @@
     "status": "rejected",
     "reason": "text",
     "url": "https://designsystem.digital.gov/components/breadcrumb/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Button": {
     "status": "ok",
@@ -13042,18 +13015,13 @@
   "u-s-web-design-standards::Complete a complex form": {
     "status": "no-demo",
     "url": "https://designsystem.digital.gov/patterns/complete-a-complex-form/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Date picker": {
     "status": "ok",
     "image": "/component-covers/u-s-web-design-standards/date-picker.webp",
     "background": "#ffffff",
     "url": "https://designsystem.digital.gov/components/date-picker/",
-    "date": "2026-12-25"
-  },
-  "u-s-web-design-standards::Design tokens": {
-    "status": "no-demo",
-    "url": "https://designsystem.digital.gov/design-tokens/",
     "date": "2026-12-25"
   },
   "u-s-web-design-standards::Documentation page": {
@@ -13073,7 +13041,7 @@
   "u-s-web-design-standards::Form": {
     "status": "no-demo",
     "url": "https://designsystem.digital.gov/components/form/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Icon": {
     "status": "ok",
@@ -13083,10 +13051,9 @@
     "date": "2026-12-25"
   },
   "u-s-web-design-standards::Improvements banner": {
-    "status": "wrong-page",
-    "reason": "https://designsystem.digital.gov/whats-new/updates/2020/09/08/Improvements-banner/",
+    "status": "no-demo",
     "url": "https://designsystem.digital.gov/whats-new/updates/2020/09/08/Improvements-banner/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Landing page": {
     "status": "ok",
@@ -13098,7 +13065,7 @@
   "u-s-web-design-standards::Layout grid": {
     "status": "no-demo",
     "url": "https://designsystem.digital.gov/utilities/layout-grid/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Link": {
     "status": "ok",
@@ -13117,9 +13084,9 @@
   "u-s-web-design-standards::Modal": {
     "status": "ok",
     "image": "/component-covers/u-s-web-design-standards/modal.webp",
-    "background": "#ffffff",
+    "background": "#fcfcfc",
     "url": "https://designsystem.digital.gov/components/modal/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Name form": {
     "status": "ok",
@@ -13146,7 +13113,7 @@
     "status": "rejected",
     "reason": "text",
     "url": "https://designsystem.digital.gov/components/process-list/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Range slider": {
     "status": "ok",
@@ -13180,7 +13147,7 @@
     "status": "rejected",
     "reason": "text",
     "url": "https://designsystem.digital.gov/components/site-alert/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "u-s-web-design-standards::Table": {
     "status": "ok",
@@ -13213,9 +13180,9 @@
   "u-s-web-design-standards::Tooltip": {
     "status": "ok",
     "image": "/component-covers/u-s-web-design-standards/tooltip.webp",
-    "background": "#ffffff",
+    "background": "#fcfcfc",
     "url": "https://designsystem.digital.gov/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "untitled-ui::Alert": {
     "status": "ok",
@@ -13626,9 +13593,9 @@
   "ux4g::Dropdown": {
     "status": "ok",
     "image": "/component-covers/ux4g/dropdown.webp",
-    "background": "#ffffff",
+    "background": "#fafafa",
     "url": "https://www.ux4g.gov.in/components/dropdown",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "ux4g::Empty state": {
     "status": "ok",
@@ -14089,7 +14056,7 @@
     "status": "rejected",
     "reason": "review",
     "url": "https://design.visa.com/components/banner/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "visa-product-design-system::Breadcrumbs": {
     "status": "ok",
@@ -14112,12 +14079,6 @@
     "url": "https://design.visa.com/components/checkbox/",
     "date": "2026-12-25"
   },
-  "visa-product-design-system::Code": {
-    "status": "wrong-page",
-    "reason": "https://design.visa.com/components/icons-illustrations/code/?code_library=angular&version=7.0.0",
-    "url": "https://design.visa.com/components/icons-illustrations/code/",
-    "date": "2026-12-25"
-  },
   "visa-product-design-system::Combobox": {
     "status": "ok",
     "image": "/component-covers/visa-product-design-system/combobox.webp",
@@ -14135,9 +14096,9 @@
   "visa-product-design-system::Dialog": {
     "status": "ok",
     "image": "/component-covers/visa-product-design-system/dialog.webp",
-    "background": "#f5f5f5",
+    "background": "#e5e5e5",
     "url": "https://design.visa.com/components/dialog/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "visa-product-design-system::Divider": {
     "status": "ok",
@@ -14151,13 +14112,13 @@
     "image": "/component-covers/visa-product-design-system/dropdown-menu.webp",
     "background": "#ffffff",
     "url": "https://design.visa.com/components/dropdown-menu/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "visa-product-design-system::Flag": {
     "status": "rejected",
     "reason": "review",
     "url": "https://design.visa.com/components/flag/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "visa-product-design-system::Input": {
     "status": "ok",
@@ -14176,9 +14137,9 @@
   "visa-product-design-system::Navigation drawer": {
     "status": "ok",
     "image": "/component-covers/visa-product-design-system/navigation-drawer.webp",
-    "background": "#f5f5f5",
+    "background": "#ffffff",
     "url": "https://design.visa.com/components/navigation-drawer/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "visa-product-design-system::Pagination": {
     "status": "ok",
@@ -14192,7 +14153,7 @@
     "image": "/component-covers/visa-product-design-system/panel.webp",
     "background": "#ffffff",
     "url": "https://design.visa.com/components/panel/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "visa-product-design-system::Progress": {
     "status": "ok",
@@ -14212,7 +14173,7 @@
     "status": "rejected",
     "reason": "review",
     "url": "https://design.visa.com/components/section-message/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "visa-product-design-system::Select": {
     "status": "ok",
@@ -14224,7 +14185,7 @@
   "visa-product-design-system::Slider": {
     "status": "no-demo",
     "url": "https://design.visa.com/components/slider/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "visa-product-design-system::Switch": {
     "status": "ok",
@@ -14259,7 +14220,7 @@
     "image": "/component-covers/visa-product-design-system/tooltip.webp",
     "background": "#ffffff",
     "url": "https://design.visa.com/components/tooltip/",
-    "date": "2026-12-25"
+    "date": "2026-12-29"
   },
   "web-awesome::Accordion": {
     "status": "ok",
