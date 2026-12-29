@@ -60,7 +60,7 @@ assert.deepEqual(searchComponents(components, "carbon"), []);
 assert.equal(systems.find((system) => system.id === "shopify-polaris")?.npm_package, "@shopify/polaris-types");
 assert.deepEqual(systems.filter((system) => system.successor).map((system) => system.id).sort(), ["aragon-ui", "cloudflare", "hubspot-canvas", "salesforce-lightning-design-system", "shoelace"]);
 assert.equal(systems.find((system) => system.id === "vmware-clarity-design-system")?.github_repo, "vmware-clarity/ng-clarity");
-assert.equal(systems.length, 176);
+assert.equal(systems.length, 177);
 // Component cards show the system logo next to its name.
 assert.deepEqual(systems.filter((system) => !existsSync(`public${systemLogo(system)}`)).map((system) => system.id), []);
 assert.deepEqual(systems.filter((system) => { const icon = systemIcon(system); return icon && !existsSync(`public${icon}`); }).map((system) => system.id), []);
@@ -131,7 +131,8 @@ assert.equal(systems.find((system) => system.id === "autoguru-overdrive")?.githu
 assert.equal(systems.some((system) => system.github_repo === "eBay/skin"), false);
 assert.equal(systems.some((system) => system.github_repo === "grommet/grommet"), false);
 assert.equal(systems.some((system) => system.github_repo === "SAP/fundamental"), false);
-assert.equal(systems.some((system) => system.github_repo === "okta/odyssey"), false);
+// The old docs address opens a staff login, so link to the public Storybook.
+assert.equal(systems.find((system) => system.id === "okta-odyssey")?.site_url, "https://odyssey-storybook.okta.design/");
 assert.equal(systems.some((system) => system.github_repo === "vimeo/iris"), false);
 assert.equal(systems.find((system) => system.company === "Decathlon")?.name, "Vitamin");
 assert.equal(systems.find((system) => system.id === "dell-design-system")?.name, "DDS");

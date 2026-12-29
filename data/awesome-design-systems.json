@@ -1414,5 +1414,13 @@
     "has_voice_and_tone": false,
     "has_designers_kit": false,
     "source_url": "https://github.com/zendeskgarden"
+  },
+  {
+    "name": "Okta Odyssey",
+    "site_url": "https://odyssey-storybook.okta.design/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/okta/odyssey"
   }
 ]
