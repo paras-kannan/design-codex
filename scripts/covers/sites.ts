@@ -62,6 +62,8 @@ const storyPages = (base: string, stories: Record<string, string>, suffix: strin
 
 const MOMENTUM = { Accordion: "accordion-accordion", "App header": "appheader", Avatar: "avatar-avatar", Badge: "badge", Banner: "banner", Button: "button", "Link button": "linkbutton", Calendar: "calendar", Card: "card-card", Checkbox: "checkbox", Chip: "chip-chip", Combobox: "combobox", "Date picker": "datepicker", Dialog: "dialog", "Empty state": "emptystate", Icon: "icon", Input: "input", Link: "link", List: "list", "List box": "listbox", "Menu popover": "menupopover-menupopover", "Number input": "numberinput", "Progress bar": "progressbar", "Progress spinner": "progressspinner", Radio: "radio", "Search field": "searchfield", Select: "select-select", "Side navigation": "sidenavigation-sidenavigation", Skeleton: "skeleton", Slider: "slider", Spinner: "spinner", Stepper: "stepper-stepper", "Tab list": "tablist", Textarea: "textarea", "Time picker": "timepicker", Toast: "toast", Toggle: "toggle", Toggletip: "toggletip", Tooltip: "tooltip" };
 
+const CMS_STORY = "body { box-sizing: border-box; width: 640px; padding: 24px !important; }";
+
 // Siemens iX examples whose file name differs from the component's.
 const IX_EXAMPLES: Record<string, string> = {
   "Application menu": "vertical-tabs", Button: "buttons", Checkbox: "form-checkbox", "Date picker": "datepicker", "Date time picker": "datetimepicker",
@@ -99,6 +101,8 @@ export const SITES: Record<string, SiteRule> = {
     threshold: 3,
     wait: 800,
     components: {
+      // The first example is a code for the mobile app.
+      Disclosure: { demo: ".component-preview-container .preview:has(.max-w-sm .disclosure)", open: "click" },
       "Alert dialog": { open: "click", shot: ".alert-dialog__backdrop" },
       Drawer: { open: "click", shot: ".drawer__backdrop, .drawer__dialog" },
       Dropdown: { open: "click", shot: ".dropdown__popover" },
@@ -118,6 +122,9 @@ export const SITES: Record<string, SiteRule> = {
     css: "body:not(:has(uxdot-demo)) { box-sizing: border-box; width: 640px; padding: 24px !important; } rh-tile img { display: none; }",
     wait: 1500,
     components: {
+      // The docs frame is too short for these, so open the example itself.
+      "Navigation vertical": { page: "https://ux.redhat.com/elements/navigation-vertical/demo/", demo: "body" },
+      Table: { page: "https://ux.redhat.com/elements/table/demo/", demo: "body", css: "body:not(:has(uxdot-demo)) { width: 860px !important; }" },
       "Menu dropdown": { open: "click", shot: "rh-menu-dropdown #menu-list", css: "body:not(:has(uxdot-demo)) { padding: 48px !important; }" },
       "Code block": { demo: "rh-code-block" },
       Dialog: { open: "click", shot: "rh-dialog, rh-dialog dialog" },
@@ -205,6 +212,10 @@ export const SITES: Record<string, SiteRule> = {
     allowPaths: ["/components/"],
     demo: ".docs-live-example-card__stage",
     wait: 1000,
+    components: {
+      // Wider than the example box, which cuts them off.
+      ...Object.fromEntries(Object.entries({ "Data table": 1010, Stepper: 900 }).map(([name, width]) => [name, { css: `.docs-live-example-card__stage { box-sizing: border-box; width: ${width}px !important; }` }])),
+    },
     aliases: { search: ["search field"], alert: ["banner"], "text-field": ["text input"], "text-area": ["textarea"], "date-picker": ["date input"], switch: ["toggle"] },
   },
   "innovaccer-masala": {
@@ -215,6 +226,10 @@ export const SITES: Record<string, SiteRule> = {
     css: ".live-provider { box-sizing: border-box; width: 640px; } :has(.live-provider) { border-color: transparent !important; } .overflow-scroll:has(> .live-provider), [class*=Card]:has(.live-provider) { overflow: visible !important; }",
     wait: 1000,
     components: {
+      Avatar: { css: ".live-provider { width: 460px !important; } .live-provider .d-flex { flex-wrap: wrap; row-gap: 16px; }" },
+      // The picture in this example no longer loads.
+      "Empty state": { css: ".live-provider img { display: none !important; }" },
+      "Inline editable fields": { open: "click", trigger: "[role=button]" },
       Chips: { demo: ".gatsby-resp-image-wrapper:has(img[alt='with icon on left'])" },
       Dropdown: { open: "click", shot: "[data-test='DesignSystem-Popover']" },
       Card: { demo: ".live-provider:has([class*=Badge])" },
@@ -357,6 +372,7 @@ export const SITES: Record<string, SiteRule> = {
     demo: "[class*=playground] [class*=preview]",
     wait: 1500,
     components: {
+      "Close button": { demo: "[class*=playground] [class*=preview]:has(h2)", css: "[class*=playground] [class*=preview] { width: 480px !important; }" },
       Menu: { open: "click", shot: "[role=menu]" },
       Modal: { open: "click", shot: "[role=dialog]" },
       Popover: { open: "click" },
@@ -376,6 +392,8 @@ export const SITES: Record<string, SiteRule> = {
     css: "[class*=_topControls_] { display: none !important; } .code-example, .code-example [class*=_render_] { border-color: transparent !important; } [class*=_render_]:has(tooltip-basic-tsx-imported) { min-height: 140px !important; }",
     wait: 2000,
     components: {
+      // Leaves out the panel of options beside the card.
+      Card: { demo: ".code-example [class*=_render_]:has(card-features-ts-imported)", css: "vaadin-checkbox-group, vaadin-checkbox, vaadin-select { display: none !important; }" },
       "Context menu": { open: "rightclick" },
       // Shown in a frame on the docs page, where it opens by itself.
       Notification: { page: "https://vaadin.com/docs/latest/example?embed=notification-basic-wc.js&import=component/notification/notification-basic.ts,component/notification/react/notification-basic.tsx&theme=lumo", demo: "body", shot: "vaadin-notification-card" },
@@ -409,6 +427,7 @@ export const SITES: Record<string, SiteRule> = {
     // Wide demos scroll sideways inside their box, which cuts them off.
     css: "#examples .cd-visible-scrollbar, #examples :has(> .cd-visible-scrollbar) { overflow: visible !important; } #examples :has(.cd-visible-scrollbar) { background: #ffffff !important; border-color: transparent !important; box-shadow: none !important; }",
     components: {
+      Checkbox: { demo: "#examples .cd-visible-scrollbar > div", css: "#examples .cd-visible-scrollbar > div { box-sizing: border-box; width: 1000px; padding: 24px; position: relative; z-index: 9999; background: #ffffff; }" },
       Dropdown: { open: "click", shot: "#examples [role=menu]", css: "#examples :has([role=menu]) { overflow: visible !important; }" },
       Drawer: { open: "click", shot: ".ux4g-fixed[role=dialog]" },
       "Mega menu": { demo: "#examples .cd-visible-scrollbar > div" },
@@ -498,6 +517,8 @@ export const SITES: Record<string, SiteRule> = {
   "mesh-design-system": {
     demo: "[class*='CodeBlock_Preview']",
     allowPaths: ["/components/"],
+    // The page only shows the paging buttons, not a table.
+    reject: ["Table"],
     // The frame leaves a white strip under demos that have their own background.
     components: {
       ...Object.fromEntries(["Alert", "Banner", "Card", "Feature panel", "Product card", "Switch toggle"].map((name) => [name, { demo: "[class*='CodeBlock_Preview'] > :first-child" }])),
@@ -527,6 +548,7 @@ export const SITES: Record<string, SiteRule> = {
     reject: ["Banner", "Section message", "Flag"],
     allowPaths: ["/components/"],
     components: {
+      Progress: { page: "https://design.visa.com/angular/version/7.0.0/examples/components/progress/completed-progress-bar", demo: "body", css: "body { box-sizing: border-box; width: 480px; padding: 24px !important; } .checkerboard { background: #ffffff !important; }" },
       Dialog: { open: "click" },
       "Dropdown menu": { open: "click" },
       "Navigation drawer": { open: "click" },
@@ -537,6 +559,7 @@ export const SITES: Record<string, SiteRule> = {
   "semrush-intergalactic-design-system": {
     demo: ".canvas-runtime",
     components: {
+      Breadcrumbs: { css: ".canvas-runtime { width: 480px !important; } :has(> .canvas-runtime) { overflow: visible !important; }" },
       Dropdown: { open: "click", shot: "[data-ui-name='Dropdown.Popper']" },
       Tooltip: { open: "hover", shot: "[data-ui-name='Tooltip.Popper']" },
     },
@@ -548,6 +571,7 @@ export const SITES: Record<string, SiteRule> = {
     // Room for the open menu inside the example box.
     css: ".example-preview:has(nord-dropdown, nord-popout) { min-height: 220px; }",
     components: {
+      Resizable: { page: "https://nordhealth.design/playground/iframe.html?viewMode=story&id=components-resizable--overview", demo: "body", css: "body { box-sizing: border-box; width: 760px; padding: 24px !important; }" },
       Dropdown: { open: "click" },
       Popout: { open: "click" },
       Toast: { open: "click", shot: "nord-toast:last-child" },
@@ -563,6 +587,7 @@ export const SITES: Record<string, SiteRule> = {
     // Each demo ends with a sentence about the chosen variant.
     css: ".interactive-demo [role=tabpanel] > div > p, .interactive-demo > div > p { display: none !important; }",
     components: {
+      Divider: { css: ".interactive-demo [role=tabpanel] { width: 360px !important; flex: none !important; }" },
       Drawer: { open: "click", trigger: "sgds-button", shot: "sgds-drawer .drawer-panel, sgds-drawer [role=dialog]" },
       Modal: { demo: ".interactive-demo .portal-modal-preview" },
       Dropdown: { open: "click", trigger: "sgds-button", shot: "sgds-dropdown .dropdown-menu" },
@@ -573,6 +598,7 @@ export const SITES: Record<string, SiteRule> = {
   reshaped: {
     demo: "[class*='ComponentPreview-module'][class*='__root']",
     components: {
+      Accordion: { demo: "[class*='ComponentPreview-module'][class*='__root']:has([class*='radius-module'] [aria-expanded])" },
       "Building a dropdown": { open: "click", shot: "[class*='Flyout-module'][class*='__content']" },
       "Context menu": { open: "rightclick", shot: "[class*='Flyout-module'][class*='__content']" },
       "Dropdown menu": { open: "click", shot: "[class*='Flyout-module'][class*='__content']" },
@@ -618,6 +644,12 @@ export const SITES: Record<string, SiteRule> = {
   "u-s-cms-gov-design-system": {
     demo: ".c-storybook-example__iframe",
     components: {
+      // The preview frames are too short for these, so take them from the story itself.
+      ...storyPages("https://design.cms.gov/storybook/", { Accordion: "accordion--default", Alert: "alert--default", Icon: "icons--available-icons", Radio: "choicelist--default-radio", Table: "table--default" }, "&globals=theme:core", {
+        Accordion: { css: CMS_STORY }, Alert: { css: CMS_STORY }, Radio: { css: CMS_STORY },
+        Icon: { css: `${CMS_STORY} tbody tr:nth-child(n+7) { display: none; }` },
+        Table: { css: `${CMS_STORY} body { width: 1000px !important; } tbody tr:nth-child(n+4) { display: none; }` },
+      }, "components-", "body"),
       Drawer: { open: "click" },
       "Modal dialog": { open: "click" },
       Tooltip: { open: "hover", css: ".c-storybook-example__iframe { position: relative; z-index: 9; height: 260px !important; background: #ffffff; }" },
@@ -637,6 +669,11 @@ export const SITES: Record<string, SiteRule> = {
   duet: {
     reject: ["Visually hidden"], demo: ".component-iframe iframe", css: ".component-iframe > :not(iframe), html::after { display: none !important; }",
     components: {
+      // The preview frames are too short for these, so open the example itself.
+      "Hero area image": { page: "https://www.duetds.com/templates/examples/image-hero-area-template/", demo: "duet-hero" },
+      Link: { page: "https://www.duetds.com/components/examples/various-link-style/", demo: "duet-grid" },
+      Panel: { page: "https://www.duetds.com/components/examples/panel-in-different-styles/", demo: "duet-grid", css: "duet-panel:nth-child(n+4) { display: none !important; }" },
+      "Status icon": { page: "https://www.duetds.com/components/examples/all-varitations/", demo: "table" },
       "Notification drawer": { open: "click" },
       "Popup menu": { open: "click" },
     },
@@ -668,7 +705,11 @@ export const SITES: Record<string, SiteRule> = {
   },
   "nsw-design-system": {
     demo: ".nsw-docs__example",
+    // The example box fits tightly, so without room the crop eats into the component.
+    css: ".nsw-docs__example { box-sizing: border-box; padding: 24px !important; }",
     components: {
+      Grid: { demo: ".nsw-docs__example:has(.nsw-col-lg-4)" },
+      "Progress indicator": { css: ".nsw-docs__example { width: 480px !important; }" },
       Dialog: { open: "click", shot: ".nsw-dialog.active .nsw-dialog__wrapper" },
       Tooltip: { demo: ".nsw-docs__example", open: "hover", trigger: ".js-tooltip", shot: ".nsw-tooltip__element.active" },
     },
@@ -682,7 +723,13 @@ export const SITES: Record<string, SiteRule> = {
   },
   patternfly: {
     demo: "[class^='ws-react-']",
+    // The example box fits tightly, so without room the crop eats into the component.
+    css: "[class^='ws-react-'] { box-sizing: border-box; padding: 24px !important; }",
     components: {
+      ...Object.fromEntries(["Alert", "Date picker", "Text area", "Text input", "Time picker"].map((name) => [name, { css: "[class^='ws-react-'] { width: 480px !important; }" }])),
+      Dropdown: { open: "click", shot: ".pf-v6-c-menu" },
+      "Options menu": { open: "click", shot: ".pf-v6-c-menu" },
+      Panel: { demo: "#ws-react-c-panel-header-and-footer", css: "[class^='ws-react-'] { width: 480px !important; }" },
       "About modal": { open: "click", shot: ".pf-v6-c-about-modal-box" },
       Modal: { open: "click", shot: ".pf-v6-c-modal-box", css: ".pf-v6-c-modal-box { width: 560px !important; }" },
       Tooltip: { open: "hover", shot: ".pf-v6-c-tooltip" },
@@ -705,6 +752,8 @@ export const SITES: Record<string, SiteRule> = {
     css: "body:not(:has(#__docusaurus)) { box-sizing: border-box; width: 640px; padding: 24px !important; }",
     components: ixPages({
       "Application menu": { css: "body { height: 340px !important; overflow: hidden; }" },
+      // Shorter, so the last row shows in full.
+      Grid: { css: "body { width: 1280px !important; } #grid-container { height: 219px !important; }" },
       Dropdown: { open: "click", trigger: "ix-button", shot: "ix-dropdown" },
       "Dropdown button": { open: "click", trigger: "ix-dropdown-button", shot: "ix-dropdown" },
       "Date dropdown": { open: "click", trigger: "ix-date-dropdown", shot: "ix-dropdown" },
@@ -718,15 +767,39 @@ export const SITES: Record<string, SiteRule> = {
   "u-s-web-design-standards": {
     demo: ".site-component-preview .usa-accordion__content",
     components: {
+      Icon: { demo: "#icon-preview-content", css: "#icon-preview-content > [role=region], .icon-example:nth-of-type(n+25) { display: none !important; }" },
       Modal: { open: "click", trigger: "a.usa-button", shot: ".usa-modal" },
       Tooltip: { open: "hover", shot: ".usa-tooltip__body.is-visible" },
     },
   },
-  "just-eat-takeaway-com-pie-design-system": { demo: ".c-contentPage-img" },
+  "just-eat-takeaway-com-pie-design-system": {
+    demo: ".c-contentPage-img",
+    components: { Divider: { demo: ".c-contentPage-img:has(img[src*='default-label'])" } },
+  },
   "michelin-motion": { demo: ".intro img" },
   "dell-design-system": { demo: ".visualCue" },
-  cedar: { frame: ".storybook-demo__iframe >> #storybook-preview-iframe", demo: ".docs-story", wait: 1500 },
-  "nhs-uk-service-manual": { demo: ".app-design-example__frame" },
+  cedar: {
+    frame: ".storybook-demo__iframe >> #storybook-preview-iframe",
+    demo: ".docs-story",
+    wait: 1500,
+    // The docs frame cuts these off, so take them from the story itself.
+    css: "body:not(:has(.docs-story, .storybook-demo__iframe)) { box-sizing: border-box; width: 640px; padding: 48px 24px !important; }",
+    components: storyPages("https://rei.github.io/rei-cedar/", {
+      Accordion: "accordion--opened", Grid: "grid--three-columns", Modal: "modal--default", Pagination: "pagination--default", Radio: "radio--default",
+      Skeleton: "skeleton--card-layout", Table: "table--default", Toast: "toast--default", Tooltip: "tooltip--default",
+    }, "", {
+      Modal: { open: "click", shot: "[role=dialog]" },
+      Skeleton: { css: "body { width: 360px !important; }" },
+      Toast: { open: "click" },
+      Tooltip: { open: "hover" },
+    }, "components-", "body"),
+  },
+  "nhs-uk-service-manual": {
+    demo: ".app-design-example__frame",
+    components: {
+      "Skip link": { page: "https://service-manual.nhs.uk/design-example/components/skip-link/default", demo: "body", open: "focus", trigger: ".nhsuk-skip-link", shot: ".nhsuk-skip-link" },
+    },
+  },
   "new-york-state-design-system": {
     demo: ".code-preview__preview",
     css: "html, body { background: #ffffff !important; }",
@@ -738,6 +811,7 @@ export const SITES: Record<string, SiteRule> = {
   "priceline-design-system": {
     demo: ".react-live-preview",
     components: {
+      Tooltip: { css: ".react-live-preview { padding: 24px 24px 72px !important; }" },
       Modal: { open: "click", shot: "[role=dialog]", css: "[role=dialog] { box-shadow: 0 2px 12px rgb(0 0 0 / 0.2) !important; }" },
     },
   },
@@ -783,6 +857,8 @@ export const SITES: Record<string, SiteRule> = {
   "wmca-design-system": { demo: ".wmcads-website-code-example__inner-wrap" },
   "bold-bridge-design-system": {
     demo: ".css-am8j60",
+    // Without room below, the bottom border of a field is taken for the border of the box.
+    css: ".css-am8j60 { box-sizing: border-box; width: 640px !important; padding: 32px !important; }",
     components: {
       Dropdown: { open: "click", shot: "ul[role=menu]" },
       Modal: { open: "click", shot: "[role=dialog]" },
@@ -790,7 +866,13 @@ export const SITES: Record<string, SiteRule> = {
     },
   },
   "welcome-ui": { demo: "[class^='card_body'] > div" },
-  "google-material-design": { demo: "iframe", wait: 1500 },
+  "google-material-design": {
+    demo: "iframe",
+    wait: 1500,
+    components: {
+      "Buttons floating action button": { page: "https://m2.material.io/inline-tools/fab/", demo: ".stage-transition-container-variant--show" },
+    },
+  },
   "semi-design": {
     demo: ".liveCodeDemoCenter",
     components: {
