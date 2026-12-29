@@ -47,6 +47,10 @@ assert.ok(searchComponents(components, "date picker").some((component) => compon
 assert.ok(searchComponents(components, "modal").some((component) => component.slug === "dialog"));
 assert.deepEqual(searchComponents(components, "carbon"), []);
 assert.equal(systems.find((system) => system.id === "shopify-polaris")?.npm_package, null);
+assert.deepEqual(systems.filter((system) => system.successor).map((system) => system.id).sort(), ["aragon-ui", "cloudflare", "hubspot-canvas", "salesforce-lightning-design-system", "shoelace"]);
+assert.equal(systems.find((system) => system.id === "vmware-clarity-design-system")?.github_repo, "vmware-clarity/ng-clarity");
+assert.equal(systems.length, 155);
+assert.equal(systems.find((system) => system.id === "aragon-ui")?.license, "MIT");
 assert.deepEqual([...technologies].filter((technology) => !TECHNOLOGY_ICONS[technology]), []);
 assert.equal(Object.keys(EDITORIAL_PROFILES).length, systems.length - 1);
 assert.deepEqual(Object.keys(EDITORIAL_PROFILES).filter((id) => !systems.some((system) => system.id === id)), []);

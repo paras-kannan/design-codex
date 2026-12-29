@@ -57,7 +57,7 @@ export const NEXT_EDITORIAL_PROFILES: Record<string, EditorialProfile> = {
   "hudl-design-system": profile("Hudl sports product experiences", "https://uniform.hudl.com/", "React, HTML, Sass, and JavaScript"),
   "dell-design-system": profile("Dell digital product experiences", "https://www.delldesignsystem.com/", "Token-led foundations and components"),
   "adjust-atlas": profile("Adjust product-suite experiences", "https://atlas.adeven.com", "React, Sass, and JavaScript"),
-  "hubspot-canvas": profile("HubSpot product and brand experiences", "https://canvas.hubspot.com/", "Interface foundations and patterns"),
+  "hubspot-canvas": profile("HubSpot product and brand experiences", "https://developers.hubspot.com/docs/apps/developer-platform/add-features/ui-extensions/ui-components/overview", "Interface foundations and patterns"),
   ratio: profile("Rambler digital products", "https://ui-kit.rambler.ru/", "React", "rambler-ui"),
   "enigma-boundless": profile("themeable React application interfaces", "https://boundless.js.org/", "React", "boundless"),
   "vue-design-system": profile("Vue design-system documentation workflows", "https://vueds.com/", "Vue and Sass"),
