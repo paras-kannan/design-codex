@@ -2307,5 +2307,45 @@
     "license": "MIT",
     "theming": "multi-brand",
     "logo_path": "/system-logos/servicenow-symbol.png"
+  },
+  "Base UI": {
+    "company": "MUI",
+    "description": "Unstyled React components from the creators of Radix, Floating UI, and Material UI. They handle keyboard, focus, and ARIA, and leave the look to you.",
+    "github_repo": "mui/base-ui",
+    "npm_package": "@base-ui/react",
+    "frameworks": ["React", "TypeScript"],
+    "guidance": ["accessibility", "forms", "motion"],
+    "best_for": ["developer-tools", "consumer-products", "multi-brand-products"],
+    "license": "MIT",
+    "logo_path": "/system-logos/base-ui.svg"
+  },
+  "Grafana Saga": {
+    "company": "Grafana Labs",
+    "description": "Grafana Labs’ open source system for dashboards, alerts, and data tools, shared by its own products and by plugin developers.",
+    "github_repo": "grafana/grafana",
+    "npm_package": "@grafana/ui",
+    "storybook_url": "https://developers.grafana.com/ui/latest/index.html",
+    "tokens_url": "https://developers.grafana.com/ui/latest/index.html?path=/story/foundations-theme--theme-demo",
+    "frameworks": ["React", "TypeScript"],
+    "guidance": ["accessibility", "content", "forms", "data-visualization", "dark-mode", "navigation"],
+    "best_for": ["developer-tools", "data-heavy-products", "enterprise"],
+    "license": "Apache-2.0",
+    "token_format": "TypeScript theme object",
+    "theming": "single-brand",
+    "logo_path": "/system-logos/grafana.svg"
+  },
+  "NVIDIA Elements": {
+    "company": "NVIDIA",
+    "description": "NVIDIA’s web components for AI and machine learning tools, robotics consoles, and autonomous vehicle software, usable in any framework.",
+    "github_repo": "NVIDIA/elements",
+    "npm_package": "@nvidia-elements/core",
+    "tokens_url": "https://nvidia.github.io/elements/docs/foundations/themes/tokens/",
+    "frameworks": ["Web Components", "TypeScript"],
+    "guidance": ["accessibility", "forms", "data-visualization", "internationalization", "dark-mode", "navigation", "responsive-design"],
+    "best_for": ["enterprise", "developer-tools", "data-heavy-products"],
+    "license": "Apache-2.0",
+    "token_format": "JSON and CSS custom properties",
+    "theming": "single-brand",
+    "logo_path": "/system-logos/nvidia.svg"
   }
 }

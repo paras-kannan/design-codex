@@ -1,6 +1,6 @@
 # Component image fix list
 
-Checked by eye on 30 December 2026. 2,074 component images exist. 99 need work and 271 components have no image. An image can be in more than one group.
+Checked by eye on 30 December 2026. 2,209 component images exist. 99 need work and 272 components have no image. An image can be in more than one group.
 
 | Problem | Images | Fix |
 |---|---|---|
@@ -9,7 +9,7 @@ Checked by eye on 30 December 2026. 2,074 component images exist. 99 need work a
 | Cut off at an edge | 5 | The system's own pictures are cropped this way. Keep, or drop the image. |
 | Too small to read | 88 | Narrow the example or choose a simpler one. |
 | Zoomed in too far | 3 | Retake at normal size. |
-| No image | 271 | Find a live example, or keep the wireframe. |
+| No image | 272 | Find a live example, or keep the wireframe. |
 
 ## Popup is closed, so only its button shows
 
@@ -99,6 +99,7 @@ Checked by eye on 30 December 2026. 2,074 component images exist. 99 need work a
 - **morningstar-design-system** (4): Avatar, Button, Icon, Layout grid
 - **new-york-state-design-system** (1): Search
 - **nsw-design-system** (1): Logo
+- **nvidia-elements** (1): Page loader
 - **ons-design-system** (1): Document list
 - **patternfly** (5): Background image, Context menu, Inline edit, Login page, Page header
 - **porsche-design-system** (2): Admin panel, Landing page

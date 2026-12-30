@@ -88,7 +88,95 @@ const ixPages = (extra: Overrides): Overrides =>
 const ODYSSEY: Record<string, [string, string]> = { Accordion: ["components-accordion", "multi"], Button: ["components-button", "all-variants"], Callout: ["components-callout", "all-variants"], Card: ["components-card", "default"], "Circular progress": ["components-circularprogress", "indeterminate"], "Data table": ["components-data-visualizations-datatable", "default"], "Data view": ["components-data-visualizations-dataview", "default"], "Empty state": ["components-data-visualizations-emptystate", "default"], Autocomplete: ["components-fields-autocomplete", "playground"], Checkbox: ["components-fields-checkbox", "all-states"], "Checkbox group": ["components-fields-checkboxgroup", "playground"], "Date picker": ["components-fields-datepicker", "default"], "Date time picker": ["components-fields-datetimepicker", "default"], "File uploader": ["components-fields-fileuploader", "drag-and-drop-with-icon"], Form: ["components-fields-form", "simple"], "Radio group": ["components-fields-radiogroup", "playground"], "Search field": ["components-fields-searchfield", "playground"], Select: ["components-fields-select", "playground"], Switch: ["components-fields-switch", "all-states"], "Text field": ["components-fields-textfield", "playground"], Link: ["components-link", "all-variants"], Dialog: ["components-overlays-dialog", "default"], Drawer: ["components-overlays-drawer", "overlay"], "Menu button": ["components-overlays-menubutton", "simple"], Toast: ["components-overlays-toast", "playground"], Tooltip: ["components-overlays-tooltip", "default"], "Breadcrumb list": ["components-page-structures-breadcrumbs-breadcrumblist", "default"], Status: ["components-status", "all-variants"], Tabs: ["components-tabs", "icons"], Tag: ["components-tag", "all-variants"], "Side nav": ["unified-ui-shell-sidenav", "default"], "Top nav": ["unified-ui-shell-topnav", "default"], "Page template": ["components-page-structures-pagetemplate", "form"] };
 const ODYSSEY_URL = "https://odyssey-storybook.okta.design/odyssey-core-storybook/";
 
+// Base UI ships no styles, so its pictures show the plain styling of the docs examples.
+const BASE_UI = ["accordion", "alert-dialog", "autocomplete", "avatar", "button", "checkbox", "checkbox-group", "collapsible", "combobox", "context-menu", "dialog", "drawer", "form", "input", "listbox", "menu", "menubar", "navigation-menu", "number-field", "otp-field", "password-field", "progress", "radio-group", "select", "separator", "slider", "switch", "tabs", "toast", "toggle", "tooltip"];
+// Room under the trigger for the list it opens.
+const BASE_UI_ROOM = ".DemoPlaygroundInner { box-sizing: border-box; min-height: 340px !important; padding-top: 48px !important; align-items: flex-start !important; }";
+
+// Grafana Saga: the id of each component's docs, and the story that shows it best.
+const GRAFANA: Record<string, [string, string]> = { Alert: ["information-alert", "basic"], Avatar: ["iconography-avatar", "basic"], "Users indicator": ["iconography-usersindicator", "basic"], Badge: ["information-badge", "examples"], Banner: ["information-banner", "basic"], Button: ["inputs-button", "examples"], "Icon button": ["inputs-iconbutton", "basic"], "Inline button": ["inputs-inlinebutton", "inline"], "Clipboard button": ["inputs-clipboardbutton", "clipboard-button"], "Toolbar button": ["navigation-toolbarbutton", "basic-with-text"], Card: ["layout-card", "basic"], Checkbox: ["inputs-checkbox", "stacked-list"], Collapse: ["layout-collapse", "basic"], "Collapsable section": ["layout-collapsablesection", "basic"], Combobox: ["inputs-combobox", "basic"], "Multi combobox": ["inputs-multicombobox", "basic"], "Date picker with input": ["date-time-pickers-datepickerwithinput", "basic"], "Date time picker": ["date-time-pickers-datetimepicker", "basic"], "Time range picker": ["date-time-pickers-timerangepicker", "basic"], "Time of day picker": ["date-time-pickers-timeofdaypicker", "basic"], Divider: ["layout-divider", "basic"], Drawer: ["overlays-drawer", "global"], Dropdown: ["overlays-dropdown", "examples"], "Empty state": ["information-emptystate", "basic"], "File dropzone": ["inputs-filedropzone", "basic"], "File upload": ["inputs-fileupload", "basic"], Grid: ["layout-grid", "columns-number"], Icon: ["iconography-icon", "icons-overview"], Input: ["inputs-input", "simple"], "Secret input": ["inputs-secretinput", "basic"], "Filter input": ["inputs-filterinput", "basic"], "Text link": ["foundations-textlink", "example"], Menu: ["overlays-menu", "examples"], "Context menu": ["overlays-contextmenu", "basic"], Modal: ["overlays-modal", "basic"], "Confirm modal": ["overlays-confirmmodal", "basic"], Pagination: ["navigation-pagination", "with-pages"], "Panel chrome": ["plugins-panelchrome", "examples"], "Radio button group": ["inputs-radiobuttongroup", "radio-buttons"], "Radio button list": ["inputs-radiobuttonlist", "default"], Slider: ["inputs-slider", "basic"], "Range slider": ["inputs-rangeslider", "basic"], Spinner: ["information-spinner", "basic"], Switch: ["inputs-switch", "controlled"], "Interactive table": ["layout-interactivetable", "basic"], Tabs: ["navigation-tabs", "simple"], Tag: ["information-tag", "single"], "Tag list": ["information-taglist", "list"], "Text area": ["inputs-textarea", "basic"], Tooltip: ["overlays-tooltip", "basic"], Toggletip: ["overlays-toggletip", "basic"] };
+const GRAFANA_URL = "https://developers.grafana.com/ui/latest/";
+
+const NVIDIA = ["accordion", "alert", "avatar", "badge", "breadcrumb", "button", "copy-button", "icon-button", "sort-button", "card", "checkbox", "combobox", "data-grid", "date", "datetime", "month", "week", "dialog", "divider", "drawer", "dropdown", "dropzone", "file", "forms", "icon", "input", "list", "listbox", "logo", "menu", "notification", "page", "page-header", "page-loader", "pagination", "panel", "password", "progress-bar", "progress-ring", "radio", "range", "search", "select", "skeleton", "steps", "switch", "tabs", "tag", "textarea", "time", "toast", "toggletip", "tooltip"];
+const pageNames = (slugs: string[], folder: string, end = "") =>
+  Object.fromEntries(slugs.map((slug) => [slug[0].toUpperCase() + slug.slice(1).replaceAll("-", " "), `${folder}${slug}${end}`]));
+
 export const SITES: Record<string, SiteRule> = {
+  "base-ui": {
+    docsUrl: "https://base-ui.com/",
+    pages: pageNames(BASE_UI, "react/components/"),
+    demo: ".DemoPlaygroundInner",
+    // The site refuses quick visits.
+    pause: 3000,
+    components: {
+      Accordion: { open: "click" },
+      Collapsible: { open: "click" },
+      Dialog: { open: "click", shot: "[role=dialog]" },
+      "Alert dialog": { open: "click", shot: "[role=alertdialog]" },
+      Drawer: { open: "click", shot: "[role=dialog]" },
+      Toast: { open: "click", shot: "[role=dialog]" },
+      "Context menu": { open: "rightclick", shot: "[role=menu]" },
+      Tooltip: { open: "focus", trigger: "button", css: BASE_UI_ROOM },
+      ...Object.fromEntries(["Select", "Menu", "Menubar", "Navigation menu"].map((name) => [name, { open: "click" as const, css: BASE_UI_ROOM }])),
+      Combobox: { open: "click", css: `${BASE_UI_ROOM} .DemoPlaygroundInner { min-height: 480px !important; }` },
+    },
+    aliases: { combobox: ["autocomplete"], checkbox: ["checkbox group"], list: ["listbox"], menu: ["menubar", "navigation menu", "context menu"], "text-field": ["number field", "otp field", "password field"], radio: ["radio group"], divider: ["separator"], button: ["toggle"], dialog: ["alert dialog"] },
+  },
+  "grafana-saga": {
+    docsUrl: GRAFANA_URL,
+    pages: Object.fromEntries(Object.entries(GRAFANA).map(([name, [id]]) => [name, `index.html?path=/docs/${id}--docs`])),
+    demo: "body",
+    css: "body { box-sizing: border-box; width: 640px; padding: 24px !important; }",
+    wait: 1200,
+    components: storyPages(GRAFANA_URL, Object.fromEntries(Object.entries(GRAFANA).map(([name, [id, story]]) => [name, `${id}--${story}`])), "", {
+      ...narrow("body", { Alert: 440, Banner: 440, Card: 440, Divider: 320, "File dropzone": 400, "Filter input": 320, "Multi combobox": 360, "Secret input": 360, Grid: 480,
+        Button: [900, "#storybook-root > div > div > div:nth-child(n+2), #storybook-root > div > *:nth-child(n+2) { display: none !important; }"],
+        Icon: [660, "#storybook-root > div > div:first-child, #storybook-root > div > div:last-child > div:nth-child(n+13) { display: none !important; }"],
+        Menu: [460, "[role=menu] { box-shadow: none !important; } #storybook-root > div > div:nth-child(n+3) { display: none !important; }"],
+        "Panel chrome": [560, "#storybook-root > div > div > div:nth-child(n+2), #storybook-root > div > div > div > div:nth-child(n+3) { display: none !important; }"] }),
+      Collapse: { open: "click", css: "body { width: 440px !important; }" },
+      "Collapsable section": { open: "click", css: "body { width: 440px !important; }" },
+      "Date picker with input": { open: "click", trigger: "input", css: "body { width: 440px !important; min-height: 440px; }" },
+      Dropdown: { open: "click", shot: "[role=menu]" },
+      Drawer: { open: "click", shot: "[role=dialog]" },
+      Modal: { shot: "[role=dialog]" },
+      "Confirm modal": { shot: "[role=dialog]" },
+      "Context menu": { shot: "[role=menu]" },
+      Tooltip: { open: "hover", css: "body { padding: 90px 24px !important; }" },
+      Toggletip: { open: "click", css: "body { min-height: 300px; padding: 120px 24px !important; }" },
+      // Its still version is an hourglass, so catch the moving one.
+      Spinner: { freezeAt: 200 },
+    }, "", "body"),
+    aliases: { button: ["icon button"], "avatar-group": ["users indicator"], accordion: ["collapse", "collapsable section"], alert: ["banner"], combobox: ["multi combobox"], "date-picker": ["date picker with input", "date time picker", "time range picker"], "time-picker": ["time of day picker"], "file-upload": ["file dropzone"], search: ["filter input"], link: ["text link"], menu: ["context menu"], dialog: ["confirm modal"], panel: ["panel chrome"], radio: ["radio button group", "radio button list"], table: ["interactive table"], tag: ["tag list"], tooltip: ["toggletip"] },
+  },
+  "nvidia-elements": {
+    docsUrl: "https://nvidia.github.io/elements/",
+    pages: { ...pageNames(NVIDIA, "docs/elements/", "/"), "Code block": "docs/code/code-block/" },
+    demo: "nvd-canvas",
+    // The example alone, without the source bar and the handle that resizes it.
+    css: "nvd-canvas { width: 380px !important; } nvd-canvas, .resizer, :host(nvd-canvas) > [internal-host] { border-color: transparent !important; background: none !important; box-shadow: none !important; } nve-button.source-button, .toolbar, .code, .preview-resize-handle { display: none !important; }",
+    // Its badge is almost as pale as the page.
+    threshold: 4,
+    // A still picture of the loader shows only part of its ring.
+    reject: ["Page loader"],
+    // Toasts close by themselves after a moment.
+    wait: 300,
+    components: {
+      ...narrow("nvd-canvas", { "Data grid": 640, Page: 640, "Page header": 640, Steps: 640, Listbox: 460, Forms: [460, "nvd-canvas > div > div > *:nth-child(n+5) { display: none !important; }"] }),
+      Accordion: { open: "click", trigger: "nve-accordion-header" },
+      Combobox: { open: "click", trigger: "input", css: ".resizer { min-height: 280px !important; }" },
+      // The first ring spins and is only a dot when it stands still.
+      "Progress ring": { css: "nvd-canvas nve-progress-ring:first-child { display: none !important; }" },
+      Dialog: { open: "click", trigger: "nve-button", shot: "nve-dialog" },
+      Drawer: { open: "click", trigger: "nve-button", shot: "nve-drawer" },
+      Notification: { open: "click", trigger: "nve-button", shot: "nve-notification" },
+      Dropdown: { open: "click", trigger: "nve-button", css: ".resizer { min-height: 160px !important; }" },
+      Toast: { open: "click", trigger: "nve-button", css: ".resizer { padding: 72px 64px 24px !important; }" },
+      Toggletip: { open: "click", trigger: "nve-button", css: ".resizer { padding-top: 72px !important; }" },
+      Tooltip: { open: "hover", trigger: "nve-button", css: ".resizer { padding-top: 72px !important; }" },
+    },
+    aliases: { button: ["icon button"], breadcrumbs: ["breadcrumb"], table: ["data grid"], "date-picker": ["date", "datetime", "month", "week"], "file-upload": ["dropzone", "file"], form: ["forms"], list: ["listbox"], toast: ["notification"], spinner: ["page loader"], "text-field": ["password"], "progress-bar": ["progress ring"], "progress-indicator": ["steps"], "text-area": ["textarea"], "time-picker": ["time"], tooltip: ["toggletip"], "code-block": ["code block"] },
+  },
   "okta-odyssey": {
     docsUrl: ODYSSEY_URL,
     pages: Object.fromEntries(Object.entries(ODYSSEY).map(([name, [id]]) => [name, `index.html?path=/docs/${id}--docs`])),

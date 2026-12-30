@@ -1430,5 +1430,29 @@
     "has_voice_and_tone": false,
     "has_designers_kit": true,
     "source_url": "https://horizon.servicenow.com/workspace/overview"
+  },
+  {
+    "name": "Base UI",
+    "site_url": "https://base-ui.com/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/mui/base-ui"
+  },
+  {
+    "name": "Grafana Saga",
+    "site_url": "https://grafana.com/developers/saga/",
+    "has_components": true,
+    "has_voice_and_tone": true,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/grafana/grafana/tree/main/packages/grafana-ui"
+  },
+  {
+    "name": "NVIDIA Elements",
+    "site_url": "https://nvidia.github.io/elements/",
+    "has_components": true,
+    "has_voice_and_tone": false,
+    "has_designers_kit": false,
+    "source_url": "https://github.com/NVIDIA/elements"
   }
 ]
