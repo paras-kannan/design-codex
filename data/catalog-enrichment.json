@@ -2306,6 +2306,6 @@
     "best_for": ["enterprise", "data-heavy-products"],
     "license": "MIT",
     "theming": "multi-brand",
-    "logo_path": "/system-logos/servicenow.png"
+    "logo_path": "/system-logos/servicenow-symbol.png"
   }
 }
