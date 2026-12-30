@@ -2293,7 +2293,7 @@
     "license": "Apache-2.0",
     "token_format": "JavaScript and Sass design tokens",
     "theming": "single-brand",
-    "logo_path": "/system-logos/okta.svg"
+    "logo_path": "/system-logos/okta-symbol.png"
   },
   "ServiceNow Horizon": {
     "company": "ServiceNow",
