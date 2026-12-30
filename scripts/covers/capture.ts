@@ -65,7 +65,8 @@ async function visit(page: Page, url: string) {
 async function hideOverlays(target: Page | Frame, demo: string, css?: string) {
   const frames = "frames" in target ? target.frames() : [target, ...target.childFrames()];
   if (css) {
-    await Promise.all(frames.map((frame) => frame.evaluate((css) => {
+    // A frame that never finishes loading would keep this waiting forever.
+    await Promise.all(frames.map((frame) => Promise.race([new Promise((resolve) => setTimeout(resolve, 5000)), frame.evaluate((css) => {
       // Web components keep page styles out, so each one gets its own copy.
       const add = (root: Document | ShadowRoot) => {
         const style = document.createElement("style");
@@ -74,7 +75,7 @@ async function hideOverlays(target: Page | Frame, demo: string, css?: string) {
         for (const element of root.querySelectorAll("*")) if (element.shadowRoot) add(element.shadowRoot);
       };
       add(document);
-    }, css).catch(() => undefined)));
+    }, css).catch(() => undefined)])));
   }
   await target.evaluate((demo) => {
     // An open dialog, such as a cookie notice, blocks every click behind it. Closing it makes no choice.

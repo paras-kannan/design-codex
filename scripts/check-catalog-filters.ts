@@ -60,7 +60,7 @@ assert.deepEqual(searchComponents(components, "carbon"), []);
 assert.equal(systems.find((system) => system.id === "shopify-polaris")?.npm_package, "@shopify/polaris-types");
 assert.deepEqual(systems.filter((system) => system.successor).map((system) => system.id).sort(), ["aragon-ui", "cloudflare", "hubspot-canvas", "salesforce-lightning-design-system", "shoelace"]);
 assert.equal(systems.find((system) => system.id === "vmware-clarity-design-system")?.github_repo, "vmware-clarity/ng-clarity");
-assert.equal(systems.length, 178);
+assert.equal(systems.length, 181);
 // Component cards show the system logo next to its name.
 assert.deepEqual(systems.filter((system) => !existsSync(`public${systemLogo(system)}`)).map((system) => system.id), []);
 assert.deepEqual(systems.filter((system) => { const icon = systemIcon(system); return icon && !existsSync(`public${icon}`); }).map((system) => system.id), []);

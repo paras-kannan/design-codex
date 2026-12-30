@@ -1782,6 +1782,223 @@
     "url": "https://ui.backstage.io/components/visually-hidden",
     "date": "2026-12-28"
   },
+  "base-ui::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/accordion.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/accordion",
+    "date": "2026-12-30"
+  },
+  "base-ui::Alert dialog": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/alert-dialog.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/alert-dialog",
+    "date": "2026-12-30"
+  },
+  "base-ui::Autocomplete": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/autocomplete.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/autocomplete",
+    "date": "2026-12-30"
+  },
+  "base-ui::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/avatar",
+    "date": "2026-12-30"
+  },
+  "base-ui::Button": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/button.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/button",
+    "date": "2026-12-30"
+  },
+  "base-ui::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/checkbox",
+    "date": "2026-12-30"
+  },
+  "base-ui::Checkbox group": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/checkbox-group.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/checkbox-group",
+    "date": "2026-12-30"
+  },
+  "base-ui::Collapsible": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/collapsible.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/collapsible",
+    "date": "2026-12-30"
+  },
+  "base-ui::Combobox": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/combobox.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/combobox",
+    "date": "2026-12-30"
+  },
+  "base-ui::Context menu": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/context-menu.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/context-menu",
+    "date": "2026-12-30"
+  },
+  "base-ui::Dialog": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/dialog.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/dialog",
+    "date": "2026-12-30"
+  },
+  "base-ui::Drawer": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/drawer.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/drawer",
+    "date": "2026-12-30"
+  },
+  "base-ui::Form": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/form.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/form",
+    "date": "2026-12-30"
+  },
+  "base-ui::Input": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/input.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/input",
+    "date": "2026-12-30"
+  },
+  "base-ui::Listbox": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/listbox.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/listbox",
+    "date": "2026-12-30"
+  },
+  "base-ui::Menu": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/menu.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/menu",
+    "date": "2026-12-30"
+  },
+  "base-ui::Menubar": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/menubar.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/menubar",
+    "date": "2026-12-30"
+  },
+  "base-ui::Navigation menu": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/navigation-menu.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/navigation-menu",
+    "date": "2026-12-30"
+  },
+  "base-ui::Number field": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/number-field.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/number-field",
+    "date": "2026-12-30"
+  },
+  "base-ui::Otp field": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/otp-field.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/otp-field",
+    "date": "2026-12-30"
+  },
+  "base-ui::Password field": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/password-field.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/password-field",
+    "date": "2026-12-30"
+  },
+  "base-ui::Progress": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/progress.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/progress",
+    "date": "2026-12-30"
+  },
+  "base-ui::Radio group": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/radio-group.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/radio-group",
+    "date": "2026-12-30"
+  },
+  "base-ui::Select": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/select.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/select",
+    "date": "2026-12-30"
+  },
+  "base-ui::Separator": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/separator.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/separator",
+    "date": "2026-12-30"
+  },
+  "base-ui::Slider": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/slider.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/slider",
+    "date": "2026-12-30"
+  },
+  "base-ui::Switch": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/switch.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/switch",
+    "date": "2026-12-30"
+  },
+  "base-ui::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/tabs.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/tabs",
+    "date": "2026-12-30"
+  },
+  "base-ui::Toast": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/toast.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/toast",
+    "date": "2026-12-30"
+  },
+  "base-ui::Toggle": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/toggle.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/toggle",
+    "date": "2026-12-30"
+  },
+  "base-ui::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/base-ui/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://base-ui.com/react/components/tooltip",
+    "date": "2026-12-30"
+  },
   "bold-bridge-design-system::Accordion": {
     "status": "no-demo",
     "url": "http://bold.bridge.ufsc.tech/components/accordion/",
@@ -4909,6 +5126,363 @@
     "background": "#ffffff",
     "url": "https://design-system.service.gov.uk/components/text-input/",
     "date": "2026-12-25"
+  },
+  "grafana-saga::Alert": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/alert.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/information-alert--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/iconography-avatar--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Badge": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/badge.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/information-badge--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Banner": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/banner.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/information-banner--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Button": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/button.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-button--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Card": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/card.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/layout-card--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-checkbox--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Clipboard button": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/clipboard-button.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-clipboardbutton--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Collapsable section": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/collapsable-section.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/layout-collapsablesection--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Collapse": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/collapse.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/layout-collapse--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Combobox": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/combobox.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-combobox--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Confirm modal": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/confirm-modal.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/overlays-confirmmodal--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Context menu": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/context-menu.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/overlays-contextmenu--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Date picker with input": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/date-picker-with-input.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/date-time-pickers-datepickerwithinput--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Date time picker": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/date-time-picker.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/date-time-pickers-datetimepicker--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Divider": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/divider.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/layout-divider--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Drawer": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/drawer.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/overlays-drawer--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Dropdown": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/dropdown.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/overlays-dropdown--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Empty state": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/empty-state.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/information-emptystate--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::File dropzone": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/file-dropzone.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-filedropzone--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::File upload": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/file-upload.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-fileupload--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Filter input": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/filter-input.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-filterinput--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Grid": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/grid.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/layout-grid--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Icon": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/icon.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/iconography-icon--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Icon button": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/icon-button.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-iconbutton--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Inline button": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/inline-button.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-inlinebutton--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Input": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/input.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-input--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Interactive table": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/interactive-table.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/layout-interactivetable--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Menu": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/menu.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/overlays-menu--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Modal": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/modal.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/overlays-modal--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Multi combobox": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/multi-combobox.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-multicombobox--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Pagination": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/pagination.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/navigation-pagination--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Panel chrome": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/panel-chrome.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/plugins-panelchrome--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Radio button group": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/radio-button-group.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-radiobuttongroup--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Radio button list": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/radio-button-list.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-radiobuttonlist--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Range slider": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/range-slider.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-rangeslider--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Secret input": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/secret-input.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-secretinput--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Slider": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/slider.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-slider--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Spinner": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/spinner.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/information-spinner--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Switch": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/switch.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-switch--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/tabs.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/navigation-tabs--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Tag": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/tag.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/information-tag--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Tag list": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/tag-list.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/information-taglist--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Text area": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/text-area.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/inputs-textarea--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Text link": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/text-link.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/foundations-textlink--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Time of day picker": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/time-of-day-picker.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/date-time-pickers-timeofdaypicker--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Time range picker": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/time-range-picker.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/date-time-pickers-timerangepicker--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Toggletip": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/toggletip.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/overlays-toggletip--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Toolbar button": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/toolbar-button.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/navigation-toolbarbutton--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/tooltip.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/overlays-tooltip--docs",
+    "date": "2026-12-30"
+  },
+  "grafana-saga::Users indicator": {
+    "status": "ok",
+    "image": "/component-covers/grafana-saga/users-indicator.webp",
+    "background": "#ffffff",
+    "url": "https://developers.grafana.com/ui/latest/index.html?path=/docs/iconography-usersindicator--docs",
+    "date": "2026-12-30"
   },
   "hashicorp-helios::Accordion": {
     "status": "ok",
@@ -9191,6 +9765,383 @@
     "background": "#f2f2f2",
     "url": "https://designsystem.nsw.gov.au/components/utility-list/",
     "date": "2026-12-25"
+  },
+  "nvidia-elements::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/accordion.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/accordion/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Alert": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/alert.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/alert/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/avatar.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/avatar/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Badge": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/badge.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/badge/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Breadcrumb": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/breadcrumb.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/breadcrumb/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Button": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/button.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/button/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Card": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/card.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/card/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/checkbox.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/checkbox/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Code block": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/code-block.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/code/code-block/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Combobox": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/combobox.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/combobox/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Copy button": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/copy-button.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/copy-button/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Data grid": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/data-grid.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/data-grid/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Date": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/date.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/date/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Datetime": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/datetime.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/datetime/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Dialog": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/dialog.webp",
+    "background": "#757779",
+    "url": "https://nvidia.github.io/elements/docs/elements/dialog/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Divider": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/divider.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/divider/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Drawer": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/drawer.webp",
+    "background": "#ffffff",
+    "url": "https://nvidia.github.io/elements/docs/elements/drawer/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Dropdown": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/dropdown.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/dropdown/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Dropzone": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/dropzone.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/dropzone/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::File": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/file.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/file/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Forms": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/forms.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/forms/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Icon": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/icon.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/icon/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Icon button": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/icon-button.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/icon-button/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Input": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/input.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/input/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::List": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/list.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/list/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Listbox": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/listbox.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/listbox/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Logo": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/logo.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/logo/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Menu": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/menu.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/menu/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Month": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/month.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/month/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Notification": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/notification.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/notification/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Page": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/page.webp",
+    "background": "#ffffff",
+    "url": "https://nvidia.github.io/elements/docs/elements/page/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Page header": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/page-header.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/page-header/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Page loader": {
+    "status": "rejected",
+    "reason": "review",
+    "url": "https://nvidia.github.io/elements/docs/elements/page-loader/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Pagination": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/pagination.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/pagination/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Panel": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/panel.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/panel/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Password": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/password.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/password/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Progress bar": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/progress-bar.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/progress-bar/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Progress ring": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/progress-ring.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/progress-ring/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Radio": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/radio.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/radio/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Range": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/range.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/range/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Search": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/search.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/search/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Select": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/select.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/select/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Skeleton": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/skeleton.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/skeleton/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Sort button": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/sort-button.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/sort-button/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Steps": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/steps.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/steps/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Switch": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/switch.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/switch/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/tabs.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/tabs/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Tag": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/tag.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/tag/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Textarea": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/textarea.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/textarea/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Time": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/time.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/time/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Toast": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/toast.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/toast/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Toggletip": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/toggletip.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/toggletip/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/tooltip.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/tooltip/",
+    "date": "2026-12-30"
+  },
+  "nvidia-elements::Week": {
+    "status": "ok",
+    "image": "/component-covers/nvidia-elements/week.webp",
+    "background": "#ebeff2",
+    "url": "https://nvidia.github.io/elements/docs/elements/week/",
+    "date": "2026-12-30"
   },
   "okta-odyssey::Accordion": {
     "status": "ok",
