@@ -1,15 +1,15 @@
 # Component image fix list
 
-Checked by eye on 29 December 2026. 2,030 component images exist. 180 need work and 270 components have no image. An image can be in more than one group.
+Checked by eye on 29 December 2026. 2,029 component images exist. 99 need work and 271 components have no image. An image can be in more than one group.
 
 | Problem | Images | Fix |
 |---|---|---|
 | Popup is closed, so only its button shows | 1 | Open the popup before the picture is taken. |
 | Blank, broken or not showing the component | 2 | The system shows nothing better. Keep, or drop the image. |
 | Cut off at an edge | 5 | The system's own pictures are cropped this way. Keep, or drop the image. |
-| Too small to read | 168 | Narrow the example or choose a simpler one. |
-| Zoomed in too far | 4 | Retake at normal size. |
-| No image | 270 | Find a live example, or keep the wireframe. |
+| Too small to read | 88 | Narrow the example or choose a simpler one. |
+| Zoomed in too far | 3 | Retake at normal size. |
+| No image | 271 | Find a live example, or keep the wireframe. |
 
 ## Popup is closed, so only its button shows
 
@@ -29,7 +29,6 @@ Checked by eye on 29 December 2026. 2,030 component images exist. 180 need work 
 
 - **alibaba-ant-design** (5): Anchor, Calendar, List, Menu, Tabs
 - **amplify-ui** (1): Table
-- **arco-design** (9): Alert, Calendar, Collapse, Divider, Menu, Page header, Steps, Table, Tabs
 - **aws-cloudscape-design-system** (4): Help panel, Icon, Spinner, Split panel
 - **bold-bridge-design-system** (4): Alert, Date picker, Table, Tabs
 - **braid-design-system** (3): Card, Dropdown, List
@@ -37,11 +36,10 @@ Checked by eye on 29 December 2026. 2,030 component images exist. 180 need work 
 - **contentful-forma-36** (4): Card, Icon, Inline entry card, Select
 - **duet** (2): Breadcrumbs, Slideout panel
 - **enigma-boundless** (5): Checkbox, Input, Pagination, Progress, Radio
-- **freshworks-crayons** (7): Button, Form, Progress loader, Select, Skeleton, Tabs, Tag
-- **hashicorp-helios** (8): Accordion, Alert, Dropdown, Icon, Pagination, Super select, Tabs, Toast
+- **hashicorp-helios** (5): Alert, Icon, Pagination, Super select, Tabs
 - **heroui** (1): Alert
-- **innovaccer-masala** (7): Calendar, Card, Chips, Icon, Interactive card, Listbox, Navigation vertical
-- **instructure-ui** (15): Breadcrumb, Date time input, Grid, Number input, Range input, Select, Side nav bar, Simple select, Source code editor, Table, Tabs, Text area, Time select, Toggle details, Top nav bar
+- **innovaccer-masala** (4): Card, Chips, Icon, Listbox
+- **instructure-ui** (1): Grid
 - **kolibri** (1): Icon
 - **mesh-design-system** (2): Form, Product card
 - **mozilla-protocol** (2): Error list, Menu
@@ -49,19 +47,17 @@ Checked by eye on 29 December 2026. 2,030 component images exist. 180 need work 
 - **newskit** (2): Grid, Text area
 - **nhs-uk-service-manual** (4): A to z page, Confirmation page, Hub page, Start page
 - **nordhealth** (4): Banner, Combobox, Pagination, Tab
-- **patternfly** (26): About modal, Accordion, Button, Catalog tile, Data list, Description list, Divider, Drawer, Empty state, Filter side panel, Form, Grid, Menu, Multi content card, Multiple file upload, Notification drawer, Page, Progress stepper, Properties side panel, Simple file upload, Simple list, Slider, Spinner, Table, Tabs, Vertical tabs
+- **patternfly** (1): About modal
 - **priceline-design-system** (1): Flag
 - **scottish-government-design-system** (3): Button, Cookies page, Question page
 - **siemens-ix** (4): Expanding search, Funneling input, Grid, Tabs
 - **singapore-government-design-system** (1): Close button
 - **talend-coral** (2): Form, Message
 - **the-guardian-source** (2): Alerts banner, Cards
-- **u-s-web-design-standards** (10): Accordion, Address form, Card, Checkbox, Documentation page, File input, Icon, Landing page, Name form, Search
 - **untitled-ui** (5): Calendar, File uploader, Header navigation, Sidebar navigation, Table
 - **ux4g** (5): Checkbox, Context alert, Input, Range slider, Tabs
 - **vaadin** (1): Tabs
 - **vercel** (1): Load more button
-- **visa-product-design-system** (9): Accordion, Combobox, Content card, Input, Navigation drawer, Panel, Select, Table, Tabs
 - **web-awesome** (1): Data grid
 - **wonderflow-wanda** (2): Accordion, Product card
 - **zendesk-garden** (2): Grid, Spinner
@@ -69,7 +65,6 @@ Checked by eye on 29 December 2026. 2,030 component images exist. 180 need work 
 ## Zoomed in too far
 
 - **adjust-atlas** (1): Button
-- **contentful-forma-36** (1): Toggle button
 - **vercel** (2): Copy button, Text with copy button
 
 ## No image
@@ -89,6 +84,7 @@ Checked by eye on 29 December 2026. 2,030 component images exist. 180 need work 
 - **dell-design-system** (2): Ai text area, Chat input
 - **denmark-common-design-system** (2): Grid, Search
 - **duet** (2): Sub navigation with tabs, Visually hidden
+- **enigma-boundless** (1): Dialog
 - **gitlab-design-system-pajamas** (4): Core logo, Dropdown combobox, Dropdown disclosure, Progressive disclosure
 - **google-material-design** (14): Android banner, Android image list, Badge, Circular progress, Flutter navigation drawer, Flutter tabs, Icon, Ios banner, Ios image list, Ios navigation drawer, Layout grid, Linear progress, Navigation drawer, Tabs
 - **gov-uk-design-system** (1): Skip link
