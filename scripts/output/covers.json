@@ -11367,6 +11367,321 @@
     "url": "https://developer.semrush.com/intergalactic/patterns/validation-form/validation-form",
     "date": "2026-12-29"
   },
+  "servicenow-horizon::Accordion": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/accordion.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-accordion?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Alert": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/alert.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-alert?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Avatar": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/avatar.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-avatar?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Badge": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/badge.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-badge?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Breadcrumbs": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/breadcrumbs.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-breadcrumbs?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Button": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/button.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-button?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Button bare": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/button-bare.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-button-bare?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Button circular": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/button-circular.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-button-circular?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Button iconic": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/button-iconic.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-button-iconic?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Button stateful": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/button-stateful.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-button-stateful?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Card base container": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/card-base-container.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-card?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Checkbox": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/checkbox.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-checkbox?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Date time": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/date-time.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-date-time?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Date time interval": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/date-time-interval.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-date-time-interval?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Dropdown": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/dropdown.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-dropdown?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Empty state": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/empty-state.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-template-message-empty-state?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Flyout menu": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/flyout-menu.webp",
+    "background": "#f5f6f7",
+    "url": "https://horizon.servicenow.com/workspace/components/now-flyout-menu?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Form": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/form.webp",
+    "background": "#f5f6f7",
+    "url": "https://horizon.servicenow.com/workspace/components/form-record-page?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Heading": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/heading.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-heading?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Highlighted value": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/highlighted-value.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-highlighted-value?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Icon": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/icon.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-icon?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Image": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/image.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-image?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Input": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/input.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-input?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Input password": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/input-password.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-input-password?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Input phone": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/input-phone.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-input-phone?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Input URL": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/input-url.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-input-url?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Loader": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/loader.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-loader?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Modal": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/modal.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-modal?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Modeless dialog": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/modeless-dialog.webp",
+    "background": "#f5f6f7",
+    "url": "https://horizon.servicenow.com/workspace/components/now-modeless-dialog?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Pagination control": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/pagination-control.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-pagination-control?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Pill": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/pill.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-pill?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Progress bar": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/progress-bar.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-progress-bar?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Radio buttons": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/radio-buttons.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-radio-buttons?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Record list": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/record-list.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/record-list?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Search input": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/search-input.webp",
+    "background": "#f5f6f7",
+    "url": "https://horizon.servicenow.com/workspace/components/sn-search-combobox?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Select": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/select.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-select?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Split button": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/split-button.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-split-button?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Stepper": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/stepper.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-stepper?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Tabs": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/tabs.webp",
+    "background": "#f5f6f7",
+    "url": "https://horizon.servicenow.com/workspace/components/now-tabs?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Text link": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/text-link.webp",
+    "background": "#f5f6f7",
+    "url": "https://horizon.servicenow.com/workspace/components/now-text-link?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Textarea": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/textarea.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-textarea?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Toggle": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/toggle.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-toggle?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Tooltip": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/tooltip.webp",
+    "background": "#f5f6f7",
+    "url": "https://horizon.servicenow.com/workspace/components/now-tooltip?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Typeahead": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/typeahead.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-typeahead?release=brazil",
+    "date": "2026-12-30"
+  },
+  "servicenow-horizon::Typeahead multi": {
+    "status": "ok",
+    "image": "/component-covers/servicenow-horizon/typeahead-multi.webp",
+    "background": "#ffffff",
+    "url": "https://horizon.servicenow.com/workspace/components/now-typeahead-multi?release=brazil",
+    "date": "2026-12-30"
+  },
   "shadcn-ui::2025 06 calendar": {
     "status": "wrong-page",
     "reason": "https://ui.shadcn.com/docs/changelog/2025-06-calendar",

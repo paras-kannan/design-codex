@@ -1,6 +1,6 @@
 # Component image fix list
 
-Checked by eye on 29 December 2026. 2,029 component images exist. 99 need work and 271 components have no image. An image can be in more than one group.
+Checked by eye on 30 December 2026. 2,074 component images exist. 99 need work and 271 components have no image. An image can be in more than one group.
 
 | Problem | Images | Fix |
 |---|---|---|
