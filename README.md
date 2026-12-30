@@ -8,7 +8,7 @@
 
 **[Visit the live site](https://designcodex.dev)**
 
-A free, open catalog of 170+ public design systems. Compare their components side by side, see real screenshots from each system's docs, and find out which systems are still alive before you build on them.
+A free, open catalog of 180+ public design systems. Compare their components side by side, see real screenshots from each system's docs, and find out which systems are still alive before you build on them.
 
 ![Design Codex homepage](docs/screenshots/home.png)
 
@@ -29,17 +29,23 @@ Design Codex answers those on one page. It is built for designers and developers
 
 ## Features
 
-### Browse 170+ design systems
+### Browse 180+ design systems
 
-Filter by resources (Figma, React, tokens, GitHub), technology, guidance and what each system is best suited for. Every card shows a maintenance signal, so abandoned systems are easy to spot.
+Search by system or component name, then filter by technology, what's included (such as design kits and code), guidelines and maintenance status. Every card shows a maintenance signal, so abandoned systems are easy to spot.
 
 ![Design systems catalog](docs/screenshots/systems.png)
 
 ### Compare components across systems
 
-52 common components, each with real screenshots captured from 46 design systems' own documentation. Open Button and see how 44 systems build it, then jump straight to their docs.
+52 common components, with over 2,200 real screenshots from the documentation of 74 design systems. Open Button to see how 72 systems build it, then jump straight to their docs.
 
 ![Button across design systems](docs/screenshots/component-covers.png)
+
+### Designer and developer views
+
+Each system has its own page with a summary, standout components and links to its docs. Switch between "I'm a designer" and "I'm a developer" to see design guidance, or repo health and install commands.
+
+![PatternFly page in the developer view](docs/screenshots/system-detail.png)
 
 ### Live health data
 
@@ -65,7 +71,7 @@ Tried Design Codex? [Share what you think](https://tally.so/r/xVZLLy). It takes 
 
 ## Disclaimer
 
-Design Codex is an independent project. It is not affiliated with or endorsed by any company or design system listed. All product names, logos and screenshots belong to their respective owners and are shown for reference and comparison only. If you own a listed system and want something changed or removed, please [open an issue](https://github.com/paras-kannan/design-codex/issues) and it will be handled quickly.
+Design Codex is an independent project. It is not affiliated with or endorsed by any company or design system listed. All product names, logos and screenshots belong to their respective owners and are shown for reference and comparison only. If you own a listed system and want something changed or removed, please [send a message through the feedback form](https://tally.so/r/xVZLLy) and it will be handled quickly.
 
 ## License
 
